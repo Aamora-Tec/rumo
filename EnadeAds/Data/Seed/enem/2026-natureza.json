@@ -1,0 +1,1356 @@
+{
+  "year": 2026,
+  "track": "enem",
+  "questions": [
+    {
+      "key": "enem-2026-natureza-q91",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 91 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "O modelo de Rutherford para o átomo consiste em um núcleo bastante denso, pequeno e carregado positivamente, ao redor do qual orbitam partículas negativas. A interação atrativa entre o núcleo e os elétrons foi explicada posteriormente pela existência de uma força centrípeta de origem elétrica, cujo módulo, segundo a lei de Coulomb, é proporcional à constante eletrostática e ao quadrado da carga elementar, e inversamente proporcional ao quadrado da distância entre o núcleo e os elétrons. No entanto, o modelo planetário proposto por Rutherford não concorda com a teoria eletromagnética clássica, segundo a qual os elétrons descreveriam um movimento em espiral e se chocariam com o núcleo, o que não corresponde à realidade.\n\n![Esquema de um núcleo (ponto preto central) com um elétron e que descreve uma trajetória em espiral, aproximando-se do núcleo a cada volta.](img/enem/2026/natureza/q91-1.png)\n\nQual gráfico apresenta a força de atração entre o núcleo e o elétron, em função do tempo para o átomo de hidrogênio, levando em consideração a teoria eletromagnética clássica?",
+      "options": [
+        {
+          "text": "![Gráfico de força elétrica em função do tempo: reta horizontal, força constante.](img/enem/2026/natureza/q91-a.png)",
+          "explanation": "Força constante corresponderia a uma órbita circular de raio fixo, que é o modelo de Rutherford sem a perda de energia por radiação. A teoria clássica prevê que o elétron espirala, então o raio muda."
+        },
+        {
+          "text": "![Gráfico de força elétrica em função do tempo: reta decrescente.](img/enem/2026/natureza/q91-b.png)",
+          "explanation": "A força diminuiria se o elétron se afastasse do núcleo. Na espiral clássica ele se aproxima, e pela lei de Coulomb a força cresce quando a distância diminui."
+        },
+        {
+          "text": "![Gráfico de força elétrica em função do tempo: reta crescente a partir de um valor positivo.](img/enem/2026/natureza/q91-c.png)",
+          "explanation": "A força até cresce, mas pela lei de Coulomb ela é proporcional a 1/r², não varia linearmente no tempo. Com r diminuindo cada vez mais rápido, o crescimento da força é acelerado, e não uma reta."
+        },
+        {
+          "text": "![Gráfico de força elétrica em função do tempo: curva crescente que sobe cada vez mais rápido e tende a um valor muito grande no final.](img/enem/2026/natureza/q91-d.png)",
+          "explanation": "Correta. Ao perder energia, o elétron espirala em direção ao núcleo e r diminui. Como F = k·e²/r², a força aumenta cada vez mais depressa e tende a infinito quando r → 0, no instante da colisão."
+        },
+        {
+          "text": "![Gráfico de força elétrica em função do tempo: curva que começa em um valor alto e cai até zero.](img/enem/2026/natureza/q91-e.png)",
+          "explanation": "Esse gráfico mostra a força diminuindo até zero, o que exigiria o elétron se afastando indefinidamente. Na espiral clássica o elétron se aproxima do núcleo e a força aumenta."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-natureza-q92",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 92 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "O quadro lista o resultado da simulação feita por uma engenheira para dimensionar as fontes de calor no interior de um escritório onde trabalham 20 pessoas. Todos os equipamentos e as pessoas dissipam calor de acordo com os valores no quadro. Para manter constante a temperatura do escritório, ela precisa de um aparelho de ar-condicionado o mais econômico possível. Considere as paredes isolantes e o fator de conversão 1 Btu/h = 0,3 W.\n\n```\nFonte de calor   Quantidade   Potência individual (W)\nLâmpada                  10                       100\nComputador               20                       150\nGeladeira                 2                       500\nPessoa adulta            20                       200\n```\n\nQual é a capacidade de refrigeração, em British thermal unit por hora, do aparelho selecionado?",
+      "options": [
+        {
+          "text": "7 000 Btu/h",
+          "explanation": "7 000 Btu/h equivalem a 2 100 W, bem menos que os 9 000 W dissipados no escritório. O aparelho não daria conta do calor e a temperatura subiria."
+        },
+        {
+          "text": "10 000 Btu/h",
+          "explanation": "10 000 Btu/h equivalem a 3 000 W, o que cobre só os computadores (20 × 150 W). Faltam lâmpadas, geladeiras e pessoas."
+        },
+        {
+          "text": "12 000 Btu/h",
+          "explanation": "12 000 Btu/h equivalem a 3 600 W, muito abaixo dos 9 000 W de calor gerado no ambiente."
+        },
+        {
+          "text": "24 000 Btu/h",
+          "explanation": "24 000 Btu/h equivalem a 7 200 W, ainda menos que os 9 000 W. Para manter a temperatura constante, o aparelho precisa retirar toda a potência dissipada."
+        },
+        {
+          "text": "30 000 Btu/h",
+          "explanation": "Correta. Potência dissipada: lâmpadas 10 × 100 = 1 000 W; computadores 20 × 150 = 3 000 W; geladeiras 2 × 500 = 1 000 W; pessoas 20 × 200 = 4 000 W. Total: 9 000 W. Como 1 Btu/h = 0,3 W, 9 000 / 0,3 = 30 000 Btu/h."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-natureza-q93",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 93 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "**Resíduos sólidos urbanos**\n\nSegundo a Associação Brasileira de Resíduos e Meio Ambiente, em 2022, foram geradas cerca de 211 mil toneladas de resíduos sólidos urbanos (RSU) por dia no país. Aproximadamente 93% desses resíduos são coletados, o que equivale a 196 mil toneladas de RSU por dia. Desse montante, os resíduos secos recicláveis representam 34%, e os resíduos orgânicos são a maioria e representam 45% do total coletado. A situação parece sob controle, se desconsiderarmos que 40% dos RSU coletados são dispostos irregularmente em lixões ou a céu aberto, enquanto 60% é encaminhado para aterros sanitários.\n\nNos aterros sanitários, parte dos RSU podem ser utilizados na produção de biogás para alimentar usinas termelétricas. Cerca de 20 kg de resíduos orgânicos produzem 1 metro cúbico de biogás, o qual pode gerar 1,2 kWh de energia elétrica.\n\nDisponível em: www.abrema.org.br. Acesso em: 9 abr. 2026 (adaptado).\n\nSe todos os resíduos orgânicos coletados fossem utilizados para geração de biogás, aproximadamente quanta energia elétrica, em quilowatt-hora, poderia ser gerada por dia?",
+      "options": [
+        {
+          "text": "1,2 × 10⁷ kWh",
+          "explanation": "Resulta de tratar todo o RSU coletado (196 mil t) como se fosse orgânico: 1,96 × 10⁸ kg / 20 × 1,2 ≈ 1,2 × 10⁷ kWh. Só 45% do total é orgânico."
+        },
+        {
+          "text": "7,1 × 10⁶ kWh",
+          "explanation": "Vem de usar 60% (a fração enviada a aterros) no lugar de 45%: 196 000 t × 0,60 = 117 600 t, o que dá cerca de 7,1 × 10⁶ kWh. A porcentagem de resíduos orgânicos é 45%."
+        },
+        {
+          "text": "5,3 × 10⁶ kWh",
+          "explanation": "Correta. Resíduos orgânicos coletados: 0,45 × 196 000 t = 88 200 t = 8,82 × 10⁷ kg. Biogás: 8,82 × 10⁷ / 20 = 4,41 × 10⁶ m³. Energia: 4,41 × 10⁶ × 1,2 ≈ 5,3 × 10⁶ kWh."
+        },
+        {
+          "text": "3,2 × 10⁶ kWh",
+          "explanation": "Vem de aplicar também os 60% de aterros sobre os orgânicos (0,45 × 0,60 × 196 000 t), o que dá cerca de 3,2 × 10⁶ kWh. O enunciado pede o uso de todos os resíduos orgânicos coletados."
+        },
+        {
+          "text": "2,1 × 10⁶ kWh",
+          "explanation": "Valor menor que o obtido ao usar 45% dos 196 mil t/dia (5,3 × 10⁶ kWh). Não corresponde às porcentagens do texto aplicadas ao total coletado."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q94",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 94 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "Em um reator de fusão nuclear, é necessário produzir plasma a um milhão de graus centígrados para desencadear reações de fusão nuclear controladas. O plasma é formado por um gás ionizado que contém inicialmente deutério D⁺ e trítio T⁺ (isótopos do hidrogênio, com um e dois nêutrons, respectivamente). Nesse plasma, a energia térmica é suficientemente alta para desencadear uma reação de fusão nuclear na qual o núcleo do deutério, partícula D⁺, e o núcleo de trítio, partícula T⁺, colidem para formar uma partícula α e um nêutron n. A representação dessa reação de fusão é\n\nD⁺ + T⁺ → α + n\n\nA partícula α é formada por dois prótons e dois nêutrons. A energia liberada pela fusão é dividida na forma de energia cinética entre a partícula α e o nêutron n. Considere as massas do próton e do nêutron iguais, que o momento linear total das partículas reagentes é nulo e também que a energia cinética dos produtos é de 20 MeV.\n\nDisponível em: www.scientificamerican.com. Acesso em: 11 nov. 2019 (adaptado).\n\nNessa reação de fusão, a energia cinética do nêutron, em megaelétron-volt, é",
+      "options": [
+        {
+          "text": "4,0 MeV.",
+          "explanation": "É a energia cinética da partícula α (20 / 5), não a do nêutron. A partícula mais pesada fica com a menor parte da energia."
+        },
+        {
+          "text": "10 MeV.",
+          "explanation": "Seria a divisão igual da energia (20 / 2). Como os momentos são iguais e opostos, a energia não se divide igualmente: ela depende da massa."
+        },
+        {
+          "text": "13 MeV.",
+          "explanation": "Não decorre da conservação do momento. Com massas 4 (α) e 1 (n), a razão entre as energias cinéticas é 4 : 1."
+        },
+        {
+          "text": "15 MeV.",
+          "explanation": "Corresponderia a uma razão de 3 : 1 entre as energias, mas as massas estão na razão 4 : 1 (α com 4 núcleons e n com 1)."
+        },
+        {
+          "text": "16 MeV.",
+          "explanation": "Correta. Como o momento total inicial é nulo, α e n têm momentos de mesmo módulo p. Com K = p²/(2m), K é inversamente proporcional à massa: K(n)/K(α) = m(α)/m(n) = 4. Então K(n) + K(α) = 20 MeV com K(n) = 4·K(α) dá K(n) = 16 MeV."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-natureza-q95",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 95 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "A mudança da resistência elétrica de alguns materiais em função da temperatura é utilizada para construir sensores que podem medir desde a temperatura ambiente até a de fornos. A figura representa um circuito elétrico usado para fazer a correspondência entre temperatura e tensão elétrica, na qual a resistência elétrica Rₛ varia com a temperatura segundo a expressão Rₛ = 20[1 + 0,002(T – 300)]. A temperatura é medida em Kelvin.\n\n![Circuito em ponte: fonte de 12 V ligada a dois ramos em paralelo. Ramo da esquerda: resistor de 40 ohms em série com o sensor Rs. Ramo da direita: resistor de 40 ohms em série com resistor de 20 ohms. Os pontos A e B ficam entre os resistores de cada ramo (A à esquerda, B à direita), e o terminal negativo da fonte é aterrado.](img/enem/2026/natureza/q95-1.png)\n\nA tensão elétrica, em volt, entre os pontos A e B da figura, quando o sensor estiver à temperatura de 800 K é de",
+      "options": [
+        {
+          "text": "5,0 V.",
+          "explanation": "Valor sem relação com as quedas de tensão do circuito. A diferença de potencial entre A e B é a diferença entre as tensões sobre Rₛ e sobre o resistor de 20 Ω."
+        },
+        {
+          "text": "4,0 V.",
+          "explanation": "É a tensão sobre o resistor de 20 Ω (0,2 A × 20 Ω), mas a tensão pedida é a diferença entre os pontos A e B, não a de um único resistor."
+        },
+        {
+          "text": "3,0 V.",
+          "explanation": "Não resulta das contas do circuito. É preciso calcular a tensão em cada ramo e subtrair."
+        },
+        {
+          "text": "2,0 V.",
+          "explanation": "Correta. A 800 K: Rₛ = 20[1 + 0,002 × 500] = 40 Ω. Ramo da esquerda: 40 + 40 = 80 Ω, i = 12/80 = 0,15 A, tensão em Rₛ = 0,15 × 40 = 6 V. Ramo da direita: 40 + 20 = 60 Ω, i = 12/60 = 0,2 A, tensão em 20 Ω = 0,2 × 20 = 4 V. A diferença entre os pontos A e B é 6 − 4 = 2 V."
+        },
+        {
+          "text": "1,0 V.",
+          "explanation": "Não decorre das tensões de 6 V e 4 V dos dois ramos; a diferença entre elas é 2 V."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-natureza-q96",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 96 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "Uma instalação de radar, usada para rastrear aviões, emite ondas eletromagnéticas com velocidade estimada de 300 mil quilômetros por segundo. Um avião que saiu da rota foi localizado em um raio de 75 quilômetros do aeroporto onde fica o radar. O operador usou o tempo dispendido para enviar e receber a resposta com a finalidade de estimar a localização do avião.\n\n![Ilustração de um avião dentro de um círculo vermelho, no alto à esquerda, e de uma torre de controle com radar à direita. Ondas emitidas saem da torre em direção ao avião e ondas refletidas voltam do avião para a torre.](img/enem/2026/natureza/q96-1.png)\n\nDisponível em: www.pasternack.com. Acesso em: 1 abr. 2026 (adaptado).\n\nO tempo, em segundo, medido foi de",
+      "options": [
+        {
+          "text": "2,0 × 10³ s.",
+          "explanation": "Resulta de inverter a razão (300 000 / 150 = 2 000 s). O tempo é distância dividida por velocidade."
+        },
+        {
+          "text": "4,0 × 10⁰ s.",
+          "explanation": "Não corresponde a t = distância / velocidade (300/75 = 4 mistura a velocidade, usada sem o fator mil, com a distância de ida)."
+        },
+        {
+          "text": "5,0 × 10⁻¹ s.",
+          "explanation": "Resulta de usar a velocidade como 300 km/s (esquecendo o 'mil'): 150 / 300 = 0,5 s."
+        },
+        {
+          "text": "1,5 × 10⁻³ s.",
+          "explanation": "Resulta de usar 10⁵ km/s no lugar de 3 × 10⁵ km/s: 150 / 10⁵ = 1,5 × 10⁻³ s."
+        },
+        {
+          "text": "5,0 × 10⁻⁴ s.",
+          "explanation": "Correta. A onda vai até o avião e volta, percorrendo 2 × 75 = 150 km. t = d/v = 150 / 300 000 = 5,0 × 10⁻⁴ s."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-natureza-q97",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 97 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "A cientista brasileira Mariangela Hungria, pesquisadora da Embrapa Soja, foi laureada em 2025 com o Prêmio Mundial de Alimentação, o World Food Prize (WFP), reconhecido como o “Nobel” da agricultura. Sua pesquisa inclui plantas cultivadas, como a soja, inoculadas com bactérias simbióticas que formam nódulos em suas raízes. Graças a essas associações, os agricultores têm gastos menores com fertilizantes nitrogenados.\n\nLANDGRAF, Lebna. Disponível em: www.embrapa.br. Acesso em: 8 abr. 2026 (adaptado).\n\nEssa economia acontece porque os microrganismos citados",
+      "options": [
+        {
+          "text": "auxiliam o processo de absorção de nitritos do solo pelas plantas.",
+          "explanation": "As bactérias dos nódulos não ajudam na absorção de nitritos do solo. Elas fornecem à planta o nitrogênio que elas mesmas obtêm do ar."
+        },
+        {
+          "text": "capturam íons de nitrogênio em formas orgânicas absorvíveis pelas plantas.",
+          "explanation": "O nitrogênio capturado vem do ar (N₂), não de íons em formas orgânicas no solo. O que as bactérias fazem é transformar o N₂ em amônia."
+        },
+        {
+          "text": "convertem nitrogênio atmosférico em compostos assimiláveis pelas plantas.",
+          "explanation": "Correta. Bactérias fixadoras de nitrogênio (como as do gênero Bradyrhizobium nos nódulos da soja) transformam o N₂ do ar em amônia, que a planta incorpora a aminoácidos. Isso dispensa grande parte do adubo nitrogenado."
+        },
+        {
+          "text": "aceleram a decomposição de grandes moléculas nitrogenadas para as plantas.",
+          "explanation": "A decomposição da matéria orgânica é feita por decompositores de vida livre. Os microrganismos simbióticos dos nódulos fazem fixação, não decomposição."
+        },
+        {
+          "text": "transformam moléculas orgânicas nitrogenadas em formas inorgânicas para as plantas.",
+          "explanation": "Essa é a amonificação, feita por decompositores do solo. Nos nódulos, a fonte de nitrogênio é o N₂ atmosférico, não moléculas orgânicas."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q98",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 98 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "Para obtenção do princípio ativo a partir das folhas de uma planta medicinal, um pesquisador as colocou em um béquer, adicionou água e aqueceu a mistura a 100 °C. Após dez minutos de aquecimento, a mistura foi separada com auxílio de funil e algodão. A parte líquida, por conter ainda pequenas partículas, foi submetida a um processo de separação a intensa rotação, e o sobrenadante, recolhido para avaliação da atividade biológica.\n\nA sequência dos procedimentos utilizados pelo pesquisador foi:",
+      "options": [
+        {
+          "text": "Filtração, decantação e extração.",
+          "explanation": "A ordem está invertida: a extração (dissolução do princípio ativo em água quente) vem primeiro. Além disso, a rotação intensa é centrifugação, não decantação."
+        },
+        {
+          "text": "Extração, filtração e centrifugação.",
+          "explanation": "Correta. Aquecer as folhas em água dissolve o princípio ativo no líquido (extração). Funil e algodão retêm os sólidos (filtração). A rotação intensa que deposita as partículas finas e deixa o sobrenadante é a centrifugação."
+        },
+        {
+          "text": "Destilação, filtração e precipitação.",
+          "explanation": "Não houve destilação (o vapor não foi recolhido e condensado) nem precipitação de substância; houve extração com água quente."
+        },
+        {
+          "text": "Centrifugação, extração e decantação.",
+          "explanation": "A centrifugação foi o último passo, não o primeiro, e a separação com funil e algodão é filtração, não decantação."
+        },
+        {
+          "text": "Precipitação, decantação e centrifugação.",
+          "explanation": "Não houve precipitação nem decantação. O primeiro passo foi extrair o princípio ativo com água quente, e o segundo, filtrar."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-natureza-q99",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 99 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "Em uma maquete de uma sala, foram instaladas duas lâmpadas (A e B) nas paredes e duas lâmpadas (C e D) no teto, conforme a figura. Essas lâmpadas são alimentadas por duas baterias idênticas em série. Todas as lâmpadas são incandescentes e brilham igualmente quando conectadas individualmente a uma das baterias. Considere ideais todos os elementos do circuito. Os amperímetros indicam a corrente elétrica que passa no fio no qual estão inseridos.\n\n![Circuito com duas baterias em série e quatro lâmpadas. As lâmpadas A e B estão ligadas em paralelo entre si; esse par está em série com as lâmpadas C e D, que estão em série uma com a outra. O amperímetro com corrente i1 fica no fio apenas da lâmpada A; o amperímetro com corrente i2 fica no fio de D, por onde passa a corrente total.](img/enem/2026/natureza/q99-1.png)\n\nAs correntes medidas nos amperímetros serão iguais e não nulas quando a(s)",
+      "options": [
+        {
+          "text": "lâmpadas A, B, C e D estiverem ligadas.",
+          "explanation": "Com todas ligadas, i₂ é a corrente total e se divide entre A e B (i₂ = i_A + i_B), então i₁ = i_A é menor que i₂."
+        },
+        {
+          "text": "lâmpada A estiver queimada.",
+          "explanation": "Com A queimada, i₁ = 0, porque o amperímetro i₁ mede só a corrente em A. As correntes não seriam iguais e não nulas."
+        },
+        {
+          "text": "lâmpada B estiver queimada.",
+          "explanation": "Correta. A e B estão em paralelo, e o amperímetro i₁ mede só a corrente que passa por A, enquanto i₂ mede a corrente total (de A e B) que segue por C e D. Com B queimada, a corrente passa apenas por A, então i₁ = i₂ ≠ 0."
+        },
+        {
+          "text": "lâmpada C estiver queimada.",
+          "explanation": "Com C queimada, o circuito fica aberto (C está em série com D e com o par A–B), e nenhuma corrente circula: i₁ = i₂ = 0."
+        },
+        {
+          "text": "lâmpada D estiver queimada.",
+          "explanation": "D está em série com todo o resto. Queimada, ela abre o circuito e as duas correntes ficam nulas, não diferentes de zero."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q100",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 100 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "Ao longo do tempo evolutivo, surgiram características que permitiram que os répteis se tornassem o primeiro grupo de animais vertebrados tipicamente terrestres. Uma delas é a pele grossa e rica em queratina.\n\nEvolutivamente, essa adaptação do grupo contribuiu para a",
+      "options": [
+        {
+          "text": "melhoria da eficiência locomotora.",
+          "explanation": "A locomoção em terra depende da musculatura e do esqueleto dos membros. A queratina da pele não tem esse papel."
+        },
+        {
+          "text": "manutenção da temperatura corporal.",
+          "explanation": "Répteis são ectotérmicos e regulam a temperatura pelo comportamento (tomando sol ou se abrigando). A pele queratinizada não funciona como isolante térmico."
+        },
+        {
+          "text": "diminuição do risco de ressecamento.",
+          "explanation": "Correta. A pele grossa e queratinizada, com poucas perdas de água, reduz a desidratação em ambiente seco. Isso foi decisivo para a vida longe da água."
+        },
+        {
+          "text": "ampliação de trocas gasosas pela pele.",
+          "explanation": "A pele queratinizada é pouco permeável. Por isso répteis dependem de pulmões, e não da pele, para as trocas gasosas, diferentemente dos anfíbios."
+        },
+        {
+          "text": "excreção de compostos menos tóxicos.",
+          "explanation": "A excreção de compostos pouco tóxicos (como o ácido úrico) é feita pelos rins e não pela pele."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q101",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 101 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "**A química dos povos indígenas da América do Sul**\n\nA mandioca, alimento que se destaca na culinária brasileira, possui em seus tubos leitosos o glicosídeo de ácido cianídrico, chamado linamarina. A variedade mandioca-brava é venenosa, pois contém doses de ácido cianídrico acima de 100 mg por quilograma de polpa. A ingestão de 200 g a 500 g desse tubérculo fresco já seria letal. No entanto, esse é um dos principais alimentos de grupos indígenas da América do Sul. Para um consumo seguro, eles realizam a fervura da mandioca com água.\n\nSOENTGEN, Jens; HILBERT, Klaus. A química dos povos indígenas da América do Sul. **Química Nova**, n. 9, 2016 (adaptado).\n\nOs esquemas reacionais envolvidos nesse processo estão representados a seguir.\n\n![Esquema (1): linamarina (glicosídeo com grupo nitrila) + H₂O, com linamarases (armazenadas nos tecidos), aquecimento e pH = 5,5, produz glicose + acetona cianidrina. Esquema (2): acetona cianidrina em equilíbrio com ácido cianídrico (HCN) + acetona.](img/enem/2026/natureza/q101-1.png)\n\nNDUBUISI, Njoku D.; CHIDIEBERE, Ano C. U. Cyanide in Cassava: A Review. **International Journal of Genomics and Data Mining**, n. 118, 2018 (adaptado).\n\nEsse processo, como um todo, garante o consumo seguro porque",
+      "options": [
+        {
+          "text": "a linamarina é transformada em compostos pouco tóxicos para os seres vivos.",
+          "explanation": "Um dos produtos, o ácido cianídrico (HCN), é altamente tóxico. O que torna o consumo seguro não é a formação de compostos pouco tóxicos."
+        },
+        {
+          "text": "o ácido cianídrico produzido na reação de hidrólise reduz a atividade da enzima.",
+          "explanation": "Isso não explica a segurança do consumo: o problema é o HCN presente na mandioca, e é a sua eliminação que protege quem come."
+        },
+        {
+          "text": "o ácido cianídrico obtido durante as etapas do tratamento é volátil e solúvel em água.",
+          "explanation": "Correta. A hidrólise da linamarina (etapa 1) e o equilíbrio da acetona cianidrina (etapa 2) liberam HCN. Ele é volátil e solúvel em água, e por isso sai com o vapor e na água de fervura, deixando a mandioca com pouco cianeto."
+        },
+        {
+          "text": "a linamarina é um composto que interage com a água e é evaporada juntamente com ela.",
+          "explanation": "A linamarina é um glicosídeo, composto grande e não volátil: ela não evapora. Ela é hidrolisada, e o composto que sai é o HCN."
+        },
+        {
+          "text": "a linamarina é hidrolisada com o aquecimento que atua como catalisador na reação química.",
+          "explanation": "O catalisador da hidrólise é a enzima linamarase. O aquecimento fornece condições (temperatura) à reação, mas não é catalisador."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q102",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 102 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "O intemperismo é um fenômeno que também ocorre com o petróleo, modificando suas características, quando ele é misturado com a água do mar. Os diversos processos que acontecem durante o fenômeno estão ilustrados na figura. O estudo do intemperismo é fundamental para entender o comportamento das manchas que aparecem no mar quando ocorre vazamento de petróleo e para minimizar danos ao meio ambiente.\n\n![Ilustração de uma mancha de petróleo no mar com os processos do intemperismo: Espalhamento (I), Evaporação (II), Oxidação (III), Dispersão (IV), Sedimentação (V), além de Emulsificação, Dissolução e Biodegradação, indicados por setas.](img/enem/2026/natureza/q102-1.png)\n\nDisponível em: www.marinha.mil.br. Acesso em: 1 dez. 2019 (adaptado).\n\nDentre os processos ilustrados, aquele que corresponde a uma transformação química é o",
+      "options": [
+        {
+          "text": "I.",
+          "explanation": "O espalhamento da mancha sobre a superfície da água é um processo físico: o petróleo continua o mesmo material."
+        },
+        {
+          "text": "II.",
+          "explanation": "A evaporação é mudança de estado físico dos componentes voláteis, sem formar novas substâncias."
+        },
+        {
+          "text": "III.",
+          "explanation": "Correta. Na oxidação, componentes do petróleo reagem com o oxigênio (favorecida pela luz solar) e se transformam em outras substâncias. Isso é uma transformação química."
+        },
+        {
+          "text": "IV.",
+          "explanation": "A dispersão é a formação de gotículas de óleo na água. É um processo físico, sem mudança na composição."
+        },
+        {
+          "text": "V.",
+          "explanation": "A sedimentação é o depósito de material no fundo, por ação da gravidade. É um processo físico."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q103",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 103 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "Regiões de manguezal estão sujeitas ao acúmulo de poluentes, como metais pesados, resultantes de atividades industriais. Essas áreas são fonte de recursos pesqueiros, sendo a avaliação da qualidade ambiental importante para a manutenção da saúde dos consumidores e da renda das famílias de pescadores.\n\nPara realizar a avaliação citada, um pesquisador deve optar pelo uso do seguinte organismo como indicador ambiental:",
+      "options": [
+        {
+          "text": "Robalo, peixe predador de pequenos peixes.",
+          "explanation": "Peixe predador se desloca bastante e sua concentração de poluentes depende da cadeia alimentar, de modo que ele reflete pouco o ponto específico do manguezal."
+        },
+        {
+          "text": "Viuvinha, ave predadora de pequenos animais.",
+          "explanation": "Ave se desloca por grandes áreas e não retrata a qualidade do local. Além disso, não é recurso pesqueiro."
+        },
+        {
+          "text": "Sururu, molusco filtrador de partículas da água.",
+          "explanation": "Correta. O sururu vive fixo no sedimento e filtra grandes volumes de água, retendo partículas e poluentes como metais pesados. Por isso acumula esses contaminantes e indica a qualidade do local, além de ser recurso consumido pelas famílias."
+        },
+        {
+          "text": "Aratu, caranguejo que se alimenta de folhas e insetos.",
+          "explanation": "Tem dieta variada e se move pelas raízes do mangue, mas não filtra a água. Sua contaminação seria menos direta."
+        },
+        {
+          "text": "Jacaré-do-papo-amarelo, réptil predador de pequenas aves.",
+          "explanation": "É um predador de topo com grande área de vida e não é recurso pesqueiro do manguezal. Seu uso como indicador do local é pouco prático."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q104",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 104 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "A água é uma substância essencial à vida e pode ser encontrada na natureza em três estados físicos: sólido, líquido e gasoso. As propriedades físico-químicas que definem cada um desses estados estão representadas no diagrama de fases, em que as curvas em vermelho representam o estado de equilíbrio entre duas fases. Por meio dele, é possível determinar qual é o estado físico de uma substância em um dado valor de pressão (p) e de temperatura (T).\n\n![Diagrama de fases da água: pressão p (atm) no eixo vertical e temperatura T (°C) no horizontal. Três curvas vermelhas se encontram no ponto triplo. Uma linha tracejada horizontal, a pressão constante abaixo do ponto triplo, vai do ponto A, à esquerda, ao ponto B, à direita.](img/enem/2026/natureza/q104-1.png)\n\nATKINS, Peter; JONES, Loretta. **Princípios de química**: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman, 2006 (adaptado).\n\nQual é a mudança de estado físico que ocorre com a água quando, à pressão constante, a temperatura varia de A para B ao longo do trajeto tracejado?",
+      "options": [
+        {
+          "text": "Fusão, a água muda do estado sólido para o líquido.",
+          "explanation": "A fusão ocorre em pressões acima da pressão do ponto triplo, atravessando a curva sólido-líquido. A linha tracejada está abaixo dessa pressão e não cruza essa curva."
+        },
+        {
+          "text": "Ebulição, a água muda do estado líquido para o gasoso.",
+          "explanation": "Não há fase líquida no trajeto: a pressão é menor que a do ponto triplo, em que o líquido não é estável."
+        },
+        {
+          "text": "Sublimação, a água muda do estado sólido para o gasoso.",
+          "explanation": "Correta. A pressão constante está abaixo da pressão do ponto triplo. Aumentando a temperatura de A para B, o trajeto cruza só a curva sólido-gás, e a água passa direto de sólido para gás, sem fase líquida."
+        },
+        {
+          "text": "Solidificação, a água muda do estado líquido para o sólido.",
+          "explanation": "Seria o oposto da fusão e exigiria resfriamento a partir do líquido. O trajeto parte do sólido e a temperatura aumenta."
+        },
+        {
+          "text": "Condensação, a água muda do estado gasoso para o líquido.",
+          "explanation": "A condensação é de gás para líquido, e o trajeto de A para B, com a temperatura aumentando, vai do sólido para o gás."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q105",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 105 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "“Como um júri, a seleção natural atua nas possibilidades trazidas à sua presença.”\n\nKARDONG, Kenneth V. **Vertebrados:** anatomia comparada, função e evolução. São Paulo: Roca, 2010.\n\nO trecho “possibilidades trazidas à sua presença”, na citação, refere-se",
+      "options": [
+        {
+          "text": "ao fluxo gênico.",
+          "explanation": "Fluxo gênico é a troca de genes entre populações. Ele pode gerar variação, mas não é o que o trecho chama de possibilidades sobre as quais a seleção atua."
+        },
+        {
+          "text": "aos caracteres adquiridos.",
+          "explanation": "A herança de caracteres adquiridos é a ideia de Lamarck, que não é aceita. A seleção natural atua sobre variações hereditárias."
+        },
+        {
+          "text": "às diferenças nos hábitats.",
+          "explanation": "Os hábitats são o ambiente que exerce a seleção, o 'júri', e não as possibilidades que ele avalia."
+        },
+        {
+          "text": "à variação dos indivíduos.",
+          "explanation": "Correta. A seleção natural só atua porque os indivíduos de uma população diferem entre si em características hereditárias (resultado de mutação e recombinação). Essa variação é o conjunto de possibilidades 'julgadas' pelo ambiente."
+        },
+        {
+          "text": "à capacidade de agrupamento.",
+          "explanation": "A capacidade de agrupamento é um comportamento de alguns grupos, e não a matéria-prima da seleção natural."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-natureza-q106",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 106 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "O elemento nitrogênio é encontrado na atmosfera e na litosfera, participando de importantes ciclos biogeoquímicos da vida no planeta. Na figura são apresentadas as espécies iônicas e moleculares mais comumente encontradas para esse elemento, as quais estão em diferentes estados de oxidação.\n\n![Figura com duas regiões. Atmosfera: N₂O, NO₂, N₂ e NH₃. Litosfera: NH₄⁺, NO₂⁻ e NO₃⁻.](img/enem/2026/natureza/q106-1.png)\n\nMARTINS, Claudia R. et al. Ciclos globais de carbono, nitrogênio e enxofre: a importância na química atmosférica. **Química Nova na Escola**, n. 5, nov. 2003 (adaptado).\n\nEm quais espécies presentes na atmosfera e na litosfera, respectivamente, o elemento nitrogênio encontra-se no menor estado de oxidação?",
+      "options": [
+        {
+          "text": "NH₃ e NH₄⁺",
+          "explanation": "Correta. Nox do N: N₂O = +1, NO₂ = +4, N₂ = 0 e NH₃ = −3 (menor na atmosfera). Na litosfera: NH₄⁺ = −3, NO₂⁻ = +3 e NO₃⁻ = +5 (menor: NH₄⁺)."
+        },
+        {
+          "text": "NO₂ e NO₂⁻",
+          "explanation": "NO₂ (+4) e NO₂⁻ (+3) estão entre os maiores números de oxidação de cada ambiente; os menores são −3 (NH₃ e NH₄⁺)."
+        },
+        {
+          "text": "N₂O e NO₃⁻",
+          "explanation": "N₂O (+1) não é o menor da atmosfera (NH₃ tem −3), e NO₃⁻ (+5) é o maior da litosfera."
+        },
+        {
+          "text": "NH₃ e NO₃⁻",
+          "explanation": "NH₃ (−3) acerta a atmosfera, mas na litosfera NO₃⁻ tem nox +5, o maior. O menor é o do NH₄⁺ (−3)."
+        },
+        {
+          "text": "NO₂ e NH₄⁺",
+          "explanation": "NH₄⁺ (−3) acerta a litosfera, mas na atmosfera NO₂ tem nox +4. O menor é o do NH₃ (−3)."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-natureza-q107",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 107 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "Durante uma aula de química, o professor discorre sobre propriedades intensivas e cita como exemplo a concentração. Ele afirma que, para a água pura a 20 °C, a concentração, em mol/L, é a mesma em 25,0 mL e em 500,0 mL. Nessa condição, a densidade da água é igual a 1,0 g/mL, e as massas molares, em g/mol, do hidrogênio e do oxigênio são, respectivamente, iguais a 1 e 16.\n\nA concentração de água, em mol/L, em qualquer um desses exemplos, é mais próxima de",
+      "options": [
+        {
+          "text": "0,055 mol/L.",
+          "explanation": "Vem de 1/18 (mol por grama, ou mol/mL), sem converter 1,0 g/mL em g/L. Unidade e ordem de grandeza estão erradas."
+        },
+        {
+          "text": "1,4 mol/L.",
+          "explanation": "É a quantidade de matéria em 25,0 mL (25 g / 18 g/mol ≈ 1,4 mol), em mol e não em mol/L."
+        },
+        {
+          "text": "18 mol/L.",
+          "explanation": "É a massa molar da água (2 × 1 + 16 = 18 g/mol), não a concentração."
+        },
+        {
+          "text": "28 mol/L.",
+          "explanation": "É a quantidade de matéria em 500,0 mL (500 g / 18 g/mol ≈ 28 mol). Falta dividir pelo volume em litros."
+        },
+        {
+          "text": "56 mol/L.",
+          "explanation": "Correta. M(H₂O) = 18 g/mol. Em 1 L, a massa de água é 1 000 g (densidade 1,0 g/mL). Concentração = 1 000 / 18 ≈ 56 mol/L, em qualquer volume, pois é propriedade intensiva."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-natureza-q108",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 108 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "A nanotecnologia vem possibilitando o desenvolvimento de materiais sintéticos que imitam modelos naturais para o crescimento de ossos. Nos sistemas vivos, os ossos crescem por adesão de células especializadas a grupos funcionais ao longo de um material natural fibroso, o colágeno. Tanto nos sistemas vivos quanto nos sistemas sintéticos, o crescimento dos ossos depende da forma como as espécies químicas interagem entre si. A molécula a seguir, preparada em laboratório, apresenta três regiões (I, II e III) com propriedades estruturais diferenciadas. Inicialmente, essas moléculas se autoagrupam por interações apolares, formando um agregado tubular. Em outra região da molécula, existem grupos funcionais que interagem com o cálcio e as células, imitando o que ocorre com as fibras do colágeno nos processos de crescimento dos ossos e de cristalização do cálcio.\n\n![Estrutura de uma molécula sintética com três regiões. Região I: longa cadeia hidrocarbônica (alquílica) ligada a um grupo amida. Região II: sequência de aminoácidos com grupos tiol (SH), amidas e um grupo fosfato (P=O, OH, OH). Região III: aminoácidos com grupo guanidina (NH, NH₂) e ácido carboxílico.](img/enem/2026/natureza/q108-1.png)\n\nSOLOMONS, T.W. Graham; FRYHLE, Craig B. **Química orgânica**. Rio de Janeiro: LTC, 2009 (adaptado).\n\nConsiderando as regiões I, II e III dessa molécula sintética, o início do processo do crescimento de ossos envolve o estabelecimento de",
+      "options": [
+        {
+          "text": "dipolo instantâneo-dipolo induzido entre os grupos funcionais da região II.",
+          "explanation": "A região II tem grupos polares (amidas, fosfato, tióis). Ela é a que interage com o cálcio e as células, e o autoagrupamento inicial por interações apolares ocorre na região I."
+        },
+        {
+          "text": "interações íon-dipolo entre grupos funcionais da região III e grupos da região II.",
+          "explanation": "O enunciado diz que o início é a autoagregação por interações apolares, e não interações íon-dipolo entre as regiões II e III."
+        },
+        {
+          "text": "interações de van der Waals por meio da parte alquílica hidrofóbica da região I.",
+          "explanation": "Correta. A cadeia hidrocarbônica da região I é apolar e se agrupa com as de outras moléculas por forças de van der Waals (dipolo instantâneo-dipolo induzido), formando o agregado tubular que dá início ao processo."
+        },
+        {
+          "text": "ligações covalentes entre as moléculas por meio de grupos funcionais da região III.",
+          "explanation": "O autoagrupamento é feito por interações intermoleculares, não por ligações covalentes entre as moléculas."
+        },
+        {
+          "text": "ligações de hidrogênio entre os grupos funcionais da região II e a parte alquílica da região I.",
+          "explanation": "A cadeia alquílica é apolar e não faz ligação de hidrogênio, que exige H ligado a F, O ou N interagindo com um átomo eletronegativo."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q109",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 109 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "**Etanol: crise e oportunidades**\n\nNo cenário de crises mundiais, o etanol brasileiro se destaca principalmente por ser uma alternativa aos combustíveis fósseis no processo de descarbonização. Ele pode ser considerado um protagonista e uma resposta nacional e renovável à crescente demanda mundial por diversificação de combustíveis.\n\nDisponível em: www.etanoleficiente.org.br. Acesso em: 9 abr. 2026 (adaptado).\n\nDo ponto de vista ambiental, qual aspecto pode ser considerado vantajoso na produção do referido combustível?",
+      "options": [
+        {
+          "text": "A plantação de cana-de-açúcar retira poucos nutrientes do solo, pois essa planta tem curto ciclo de desenvolvimento.",
+          "explanation": "A cana é uma cultura que extrai muitos nutrientes do solo e exige adubação. O ciclo curto não implica retirada de poucos nutrientes."
+        },
+        {
+          "text": "A cana-de-açúcar, quando queimada, promove o aumento na fertilidade do solo, pois favorece a diversidade microbiana.",
+          "explanation": "A queimada elimina matéria orgânica e microrganismos e empobrece o solo, além de poluir o ar."
+        },
+        {
+          "text": "O ciclo de produção do etanol favorece a redução da poluição atmosférica, pois não há geração de gases com potencial efeito estufa.",
+          "explanation": "Há emissão de CO₂ na produção e no uso do etanol (e máquinas agrícolas emitem gases). O ganho é que o carbono emitido foi retirado da atmosfera pela cana, não que não haja emissão."
+        },
+        {
+          "text": "A cana-de-açúcar pode ser plantada em grandes extensões de terra sem prejuízo para a fauna e a flora, pois é uma planta endêmica no país.",
+          "explanation": "A cana não é endêmica do Brasil (é de origem asiática), e grandes monoculturas reduzem a biodiversidade."
+        },
+        {
+          "text": "As emissões decorrentes da combustão do etanol são utilizadas no desenvolvimento da cana-de-açúcar, pois são incorporadas ao ciclo do carbono.",
+          "explanation": "Correta. O CO₂ liberado na queima do etanol é reabsorvido pela fotossíntese da cana em crescimento. O carbono volta ao ciclo, e o balanço de emissões é bem menor que o dos combustíveis fósseis, que liberam carbono antes armazenado no subsolo."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-natureza-q110",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 110 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "A produção do biodiesel, por meio da modificação química de óleos vegetais, leva à formação de uma mistura de compostos químicos que, junto com o reagente excedente, estão presentes no produto bruto. Entre os métodos mais comuns de purificação do biodiesel, destaca-se a lavagem do produto bruto com água. Geralmente esse processo é realizado de três a quatro vezes, por causa da diferença de solubilidade dos vários componentes no solvente. Alguns constituintes dessa mistura estão representados na figura.\n\n![Cinco estruturas. I: etanol (CH₃CH₂OH). II: éster de cadeia longa com glicerol, ou seja, um monoacilglicerol (cadeia hidrocarbônica ligada a C=O, O e CH₂–CH(OH)–CH₂OH). III: glicerol (HOCH₂–CH(OH)–CH₂OH). IV: sal de ácido graxo de cadeia longa com sódio (sabão, R–COO⁻Na⁺). V: éster etílico de ácido graxo de cadeia longa (R–COO–CH₂CH₃).](img/enem/2026/natureza/q110-1.png)\n\nDisponível em: www.ccbioenergia.ufv.br. Acesso em: 25 maio 2026 (adaptado).\n\nO composto remanescente desse processo de lavagem é o",
+      "options": [
+        {
+          "text": "I.",
+          "explanation": "O etanol (excesso de reagente) é muito solúvel em água, pois faz ligações de hidrogênio, e sai na lavagem."
+        },
+        {
+          "text": "II.",
+          "explanation": "O monoacilglicerol é um intermediário da reação, não o biodiesel. Tem cadeia longa apolar, mas também duas hidroxilas, e a questão pede o composto principal que permanece como produto: o éster V."
+        },
+        {
+          "text": "III.",
+          "explanation": "O glicerol tem três hidroxilas e é totalmente solúvel em água. É removido na lavagem."
+        },
+        {
+          "text": "IV.",
+          "explanation": "O sabão (sal de sódio de ácido graxo) é iônico e se dissolve em água, sendo removido na lavagem."
+        },
+        {
+          "text": "V.",
+          "explanation": "Correta. O biodiesel é o éster de ácido graxo (aqui, de etanol), de cadeia longa apolar e sem grupos que façam ligação de hidrogênio com a água. Por ser insolúvel em água, permanece no produto, enquanto etanol, glicerol e sabão passam para a água de lavagem."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-natureza-q111",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 111 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "A busca por fontes alternativas de energia é uma das grandes preocupações da humanidade devido ao possível esgotamento dos combustíveis fósseis e à degradação ambiental causada por eles. Como a demanda de energia cresce significativamente, há um grande investimento em outros tipos de geração de energia, tais como hidrelétrica, nuclear, solar, termelétrica a biomassa e eólica.\n\nBIZERRA, Ayla M. C.; QUEIROZ, Jorge L. A.; COUTINHO, Demétrios A. M. O impacto ambiental dos combustíveis fósseis e dos biocombustíveis: as concepções de estudantes do ensino médio sobre o tema. **Revbea**, n. 3, 2018 (adaptado).\n\n![Cinco ilustrações com legendas: Energia nuclear (usina com chaminés e símbolo de radiação), Energia hidrelétrica (barragem com cachoeira), Energia solar (painéis fotovoltaicos sob o sol), Energia termelétrica (caminhão com biomassa e usina) e Energia eólica (aerogeradores).](img/enem/2026/natureza/q111-1.png)\n\nDentre as fontes de energia citadas, o tipo de energia oriunda de uma fonte não renovável, que independe das condições climáticas para ser obtida, é a",
+      "options": [
+        {
+          "text": "nuclear, gerada pela fissão nuclear do urânio.",
+          "explanation": "Correta. O urânio é um recurso mineral finito (fonte não renovável), e a fissão em reator gera calor continuamente, sem depender de chuva, sol ou vento."
+        },
+        {
+          "text": "hidrelétrica, gerada pela movimentação da água.",
+          "explanation": "A água é renovável e a geração depende do regime de chuvas, que alimenta os reservatórios."
+        },
+        {
+          "text": "solar, gerada pelo uso de células fotovoltaicas.",
+          "explanation": "A energia solar é renovável e depende de haver Sol (varia com nuvens e à noite)."
+        },
+        {
+          "text": "termelétrica, produzida pela combustão de biomassa.",
+          "explanation": "A biomassa é renovável, pois pode ser reposta por novos cultivos. A dependência do clima é indireta, pela produção agrícola."
+        },
+        {
+          "text": "eólica, produzida pelo movimento das pás de aerogeradores.",
+          "explanation": "O vento é renovável e a geração depende da ocorrência de ventos, uma condição climática."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-natureza-q112",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 112 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "A figura apresenta os efeitos da técnica de transgenia, em uma população de lagartas, para a introdução no milho do gene Bt, transferido do Bacillus thuringiensis.\n\n![Ilustração: a bactéria Bacillus thuringiensis (Bt) tem seu gene Bt inserido na lavoura de milho. À esquerda, milho (lavoura) sem o gene Bt, com uma lagarta de garfo e faca em pé, pronta para comer a planta. À direita, milho (lavoura) com o gene Bt, com a lagarta caída e morta.](img/enem/2026/natureza/q112-1.png)\n\nDisponível em: https://agro.genica.com.br. Acesso em: 3 jun. 2026 (adaptado).\n\nPara a população humana, a vantagem da aplicação da técnica ilustrada é",
+      "options": [
+        {
+          "text": "diminuir o custo do replantio do milho.",
+          "explanation": "O gene Bt protege contra lagartas, e isso pode até reduzir perdas, mas a figura não trata de replantio nem de custo de sementes."
+        },
+        {
+          "text": "aumentar a produtividade da lavoura de milho.",
+          "explanation": "Correta. O milho com o gene Bt produz uma proteína tóxica para as lagartas, que deixam de consumir a planta. Com menos perdas, a lavoura produz mais, e isso aumenta a oferta de alimento."
+        },
+        {
+          "text": "diminuir a quantidade de lagartas transgênicas.",
+          "explanation": "As lagartas não são transgênicas: o gene foi inserido no milho. A população de lagartas diminui, mas ela é nativa."
+        },
+        {
+          "text": "aumentar a necessidade de uso de praguicidas.",
+          "explanation": "É o contrário: a planta se protege sozinha e reduz a necessidade de inseticidas."
+        },
+        {
+          "text": "diminuir o uso de fertilizantes na cultura de milho.",
+          "explanation": "O gene Bt não tem relação com a nutrição do solo e dos fertilizantes. Ele atua contra pragas."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-natureza-q113",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 113 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "O comprimento da parte oscilante da corda de um violão determina a nota musical emitida. No braço do violão, são colocadas peças metálicas espaçadas chamadas trastes. Quando as cordas são pressionadas entre os trastes, os comprimentos de suas partes oscilantes são reduzidos, gerando ondas de diferentes frequências. Algumas notas com os valores aproximados de suas frequências são apresentadas no quadro. A figura ilustra um violão com cordas de comprimento total vibrante (L_T) igual a 60 cm. Considere o modo de vibração fundamental (n = 1) e que as frequências de vibração são inversamente proporcionais ao comprimento da parte oscilante da corda. Sabe-se que a primeira corda oscila com frequência de 660 Hz (a nota mi) quando não pressionada (corda livre).\n\n![Ilustração de um violão visto de cima, com cotas: L_T = 60 cm do cavalete (ponte) à pestana, e L = 45 cm do cavalete até um traste. Indicam-se também os trastes, a pestana e o cavalete ou ponte.](img/enem/2026/natureza/q113-1.png)\n\nFrequência das notas musicais, em hertz, no sistema temperado\n\n```\nOitava     Dó    Ré    Mi    Fá   Sol    Lá    Si\n3ª        130   147   165   175   196   220   248\n4ª        260   294   330   349   392   440   495\n5ª        520   587   660   698   784   880   990\n6ª      1 040 1 174 1 320 1 397 1 568 1 760 1 980\n```\n\nOLIVEIRA, Leonardo M.; VEIT, Eliane A.; SCHNEIDER, Claúdio. **Oitavas e notas**. Disponível em: www.if.ufrgs.br. Acesso em: 6 nov. 2023 (adaptado).\n\nAo pressionar a primeira corda, de forma que a sua parte oscilante tenha 45 centímetros, e fazê-la vibrar, qual é a nota emitida pela corda?",
+      "options": [
+        {
+          "text": "Dó.",
+          "explanation": "Dó (520 Hz na 5ª oitava) está abaixo dos 660 Hz da corda livre, mas encurtar a corda só aumenta a frequência."
+        },
+        {
+          "text": "Mi.",
+          "explanation": "Mi (660 Hz) é a nota da corda livre. Ao encurtar a corda, a frequência aumenta, e a nota muda."
+        },
+        {
+          "text": "Sol.",
+          "explanation": "Sol de 784 Hz exigiria L = 60 × 660/784 ≈ 50,5 cm, que não é o comprimento dado (45 cm)."
+        },
+        {
+          "text": "Lá.",
+          "explanation": "Correta. Frequência e comprimento são inversamente proporcionais: f × L = constante. 660 × 60 = f × 45, então f = 660 × 60 / 45 = 880 Hz, que é o Lá da 5ª oitava."
+        },
+        {
+          "text": "Si.",
+          "explanation": "495 Hz (Si da 4ª oitava) resulta de inverter a proporção: 660 × 45/60 = 495. Encurtar a corda aumenta a frequência, em vez de diminuir."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-natureza-q114",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 114 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "Uma fabricante de automóveis anunciou o plano de eletrificar toda a sua frota até o ano 2030. Determinado protótipo é parte fundamental dessa estratégia por ter autonomia de 1 000 km e um gasto energético de 1 kWh para cada 10 km, quando ocupado por quatro pessoas. O gráfico apresenta, para vários meios de transporte, o gasto energético por passageiro, considerado como um dos fatores determinantes para o desenvolvimento de políticas públicas de regulação dos meios de transporte.\n\n![Gráfico de barras horizontais, Gasto energético dos transportes, em joule por metro passageiro (de 0, mais eficiente, a 3 000, menos eficiente). Valores: velomóvel 18; bicicleta 60; pedonalidade 132; ferrovia eletrificada 200; bonde 432; carro elétrico (marca 1) 517; carro elétrico (marca 2) 560; ônibus 920; ferrovia não eletrificada 1 650; metropolitano de Londres 1 690; motociclo 1 730; carro com motor de combustão 1 750; aeronave 2 940.](img/enem/2026/natureza/q114-1.png)\n\nDisponível em: https://quatrorodas.abril.com.br. Acesso em: 2 dez. 2021 (adaptado).\n\nDe acordo com o gráfico, quantos meios de transporte apresentam maior eficiência energética que esse protótipo?",
+      "options": [
+        {
+          "text": "1",
+          "explanation": "Só o velomóvel (18 J/m) não é suficiente: a bicicleta (60 J/m) também gasta menos que o protótipo (90 J/m por passageiro)."
+        },
+        {
+          "text": "2",
+          "explanation": "Correta. 1 kWh = 3,6 × 10⁶ J para 10 km = 10⁴ m: 360 J/m para o carro todo. Dividindo por 4 passageiros: 90 J/m por passageiro. Gastam menos que 90 J/m só o velomóvel (18) e a bicicleta (60): 2 meios."
+        },
+        {
+          "text": "4",
+          "explanation": "É o resultado de comparar 360 J/m (carro inteiro) sem dividir pelos quatro passageiros: 18, 60, 132 e 200 ficariam abaixo desse valor. O gráfico é por passageiro."
+        },
+        {
+          "text": "5",
+          "explanation": "Incluiria o bonde (432 J/m), que gasta mais que o protótipo (90 J/m por passageiro). Esse número só apareceria se o protótipo gastasse mais de 432 J/m."
+        },
+        {
+          "text": "7",
+          "explanation": "Incluiria os dois carros elétricos (517 e 560 J/m), que gastam bem mais que o protótipo (90 J/m por passageiro)."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-natureza-q115",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 115 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "As cores das flores podem variar em função de características genéticas que determinam os pigmentos de suas pétalas. Na via metabólica hipotética, representada no esquema, o gene A é epistático sobre o gene B e, quando em homozigose recessiva, impede a produção de pigmentos. O gene B, em homozigose recessiva, impossibilita a formação do pigmento vermelho.\n\n![Esquema da via metabólica: precursor branco, que pela ação da enzima X (determinada pelo gene A) se transforma em pigmento rosa, que pela ação da enzima Y (determinada pelo gene B) se transforma em pigmento vermelho.](img/enem/2026/natureza/q115-1.png)\n\nUm dos possíveis genótipos de uma planta rosa é",
+      "options": [
+        {
+          "text": "AaBb.",
+          "explanation": "Com pelo menos um A e pelo menos um B, a planta forma a enzima X e a enzima Y, e o pigmento vermelho. Ela é vermelha, não rosa."
+        },
+        {
+          "text": "aabb.",
+          "explanation": "Com aa, a enzima X não é produzida e o precursor branco não vira pigmento. A planta é branca."
+        },
+        {
+          "text": "AABB.",
+          "explanation": "Com A_ e B_ a via vai até o fim, formando o pigmento vermelho."
+        },
+        {
+          "text": "Aabb.",
+          "explanation": "Correta. Com A_, a enzima X converte o precursor branco em pigmento rosa. Com bb, falta a enzima Y, e o pigmento rosa não passa a vermelho. Logo, o fenótipo é rosa (A_bb)."
+        },
+        {
+          "text": "aaBb.",
+          "explanation": "O genótipo aa impede a formação de qualquer pigmento (o gene A é epistático sobre B). A planta é branca, mesmo com B."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-natureza-q116",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 116 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "Em documentos do século XVII, já era possível observar a preocupação com a devastação do meio ambiente em regiões do Reino Unido próximas de onde se fazia a extração do carvão. Entre as ações que alteram o ambiente, podemos destacar o processo de extração, refino e utilização de combustíveis fósseis, descarte incorreto de resíduos industriais e residenciais, emprego de compostos contendo enxofre, uso de pesticidas e técnicas rudimentares na agricultura, entre outros.\n\nJARDIM, Wilson F. Introdução à Química Ambiental. **Cadernos Temáticos de Química Nova na Escola**, edição especial, maio 2001 (adaptado).\n\nDentre as atividades citadas no texto, a que resulta na contaminação do lençol freático é o(a)",
+      "options": [
+        {
+          "text": "utilização de combustíveis fósseis.",
+          "explanation": "A queima de combustíveis fósseis libera gases (CO₂, SOₓ, NOₓ) que poluem a atmosfera. A contaminação do lençol freático não é seu efeito principal."
+        },
+        {
+          "text": "liberação de derivados de enxofre na atmosfera.",
+          "explanation": "Os óxidos de enxofre causam chuva ácida e poluição do ar. Eles atuam principalmente na atmosfera, e não por infiltração no solo."
+        },
+        {
+          "text": "descarte inadequado de pilhas e baterias usadas.",
+          "explanation": "Correta. Pilhas e baterias contêm metais pesados (como chumbo, cádmio e mercúrio). Descartadas no solo ou em lixões, são lixiviadas pela chuva e infiltram até o lençol freático, contaminando a água subterrânea."
+        },
+        {
+          "text": "extração e derramamento do petróleo em alto-mar.",
+          "explanation": "O derramamento em alto-mar afeta o oceano e a vida marinha, sem atingir o lençol freático continental."
+        },
+        {
+          "text": "utilização de práticas agrícolas com base em queimadas.",
+          "explanation": "As queimadas poluem o ar e empobrecem o solo, mas a contaminação do lençol freático ocorre por substâncias que se infiltram, como metais pesados."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q117",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 117 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "Para recuperar o cromo nos resíduos de um laboratório, realizou-se a reação de 5,2 g de Cr³⁺ do efluente com hidróxido de sódio, obtendo hidróxido de cromo(III) como precipitado, o qual foi separado e calcinado até óxido de cromo(III). O processo teve rendimento de 90%. As equações químicas relativas ao processo são apresentadas a seguir:\n\nCr³⁺ (aq) + 3 NaOH (aq) → Cr(OH)₃ (s) + 3 Na⁺ (aq)\n\n2 Cr(OH)₃ (s) → Cr₂O₃ (s) + 3 H₂O (g)\n\nDados: massas molares (g·mol⁻¹): Cr = 52; O = 16.\n\nA massa, em grama, do composto Cr₂O₃ obtida nessa reação é mais próxima de",
+      "options": [
+        {
+          "text": "3,2 g.",
+          "explanation": "Não corresponde a nenhuma etapa do cálculo. A massa teórica de Cr₂O₃ é 7,6 g, e com 90% de rendimento são 6,84 g."
+        },
+        {
+          "text": "6,8 g.",
+          "explanation": "Correta. n(Cr³⁺) = 5,2 / 52 = 0,10 mol. Pela estequiometria, 0,10 mol de Cr(OH)₃ forma 0,05 mol de Cr₂O₃. M(Cr₂O₃) = 2 × 52 + 3 × 16 = 152 g/mol, logo a massa teórica é 0,05 × 152 = 7,6 g. Com 90% de rendimento: 7,6 × 0,9 = 6,84 g ≈ 6,8 g."
+        },
+        {
+          "text": "7,6 g.",
+          "explanation": "É a massa teórica (rendimento de 100%). Falta aplicar o rendimento de 90%."
+        },
+        {
+          "text": "8,4 g.",
+          "explanation": "Resulta de dividir 7,6 g por 0,9 em vez de multiplicar. O rendimento reduz a massa obtida."
+        },
+        {
+          "text": "13,7 g.",
+          "explanation": "Resulta de considerar 0,10 mol de Cr₂O₃ (15,2 g) × 0,9, ignorando que 2 mol de Cr(OH)₃ formam 1 mol de Cr₂O₃."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-natureza-q118",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 118 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "A figura ilustra uma forma de medir a densidade relativa de dois líquidos, A e B, imiscíveis, colocando-os em um tubo em forma de U. Atingido o equilíbrio hidrostático, medem-se as alturas, hA₁ e hB₁, das colunas dos líquidos, a partir de sua superfície até o nível da linha de separação entre eles. Considere que um volume adicional de líquido A é colocado na coluna esquerda do tubo, conforme a figura. Após o equilíbrio ser restabelecido, medem-se as novas alturas, hA₂ e hB₂, da mesma maneira, comparando-as com as alturas anteriores.\n\n![Tubo em U com o líquido A (azul) na coluna da esquerda e na parte inferior, e o líquido B (amarelo) na coluna da direita, sobre A. Uma linha horizontal marca o nível da separação entre A e B na coluna da direita. hA₁ é a altura da coluna de A, da superfície até essa linha, e hB₁ é a altura da coluna de B. Um recipiente derrama um volume adicional de A na coluna esquerda.](img/enem/2026/natureza/q118-1.png)\n\nA comparação entre as novas alturas e as anteriores revela que",
+      "options": [
+        {
+          "text": "hA₂ = hA₁ e hB₂ = hB₁.",
+          "explanation": "Correta. No equilíbrio, as pressões no nível da separação se igualam: ρA·hA = ρB·hB. O volume de B não mudou e a coluna tem seção constante, então hB₂ = hB₁. Logo hA₂ = hB₂·(ρB/ρA) = hA₁. O líquido A adicionado apenas empurra B para cima, e as alturas medidas a partir da nova linha de separação não mudam."
+        },
+        {
+          "text": "hA₂ > hA₁ e hB₂ = hB₁.",
+          "explanation": "Se hB não muda, a relação ρA·hA = ρB·hB (com densidades constantes) exige que hA também não mude."
+        },
+        {
+          "text": "hA₂ > hA₁ e hB₂ > hB₁.",
+          "explanation": "A razão hA/hB depende só das densidades (ρB/ρA) e é constante. O volume de B é o mesmo, então hB não aumenta."
+        },
+        {
+          "text": "hA₂ < hA₁ e hB₂ > hB₁.",
+          "explanation": "Acrescentar líquido não diminui a altura da coluna de A, e a relação ρA·hA = ρB·hB não permite que uma altura mude e a outra não."
+        },
+        {
+          "text": "hA₂ = hA₁ e hB₂ > hB₁.",
+          "explanation": "O volume de B não mudou e a coluna tem seção constante, logo hB₂ = hB₁."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-natureza-q119",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 119 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "O algodão é uma fibra celulósica de origem vegetal tradicionalmente utilizado na indústria têxtil. Alternativamente, por processo biotecnológico, pode-se utilizar a bactéria Gluconacetobacter xylinus para produzir celulose, ligando unidades de glicose em cadeia. Esse processo de obtenção de celulose de origem bacteriana apresenta algumas desvantagens relacionadas às condições laboratoriais, tais como temperatura, nutrientes e energia, além do custo ainda elevado para produção em escala industrial.\n\nTORTORA, Gerard J.; FUNKE, Berdell R.; CASE, Christine L. **Microbiologia**. Rio de Janeiro: Artmed, 2016 (adaptado).\n\nEsse processo biotecnológico difere da produção de algodão tradicional porque",
+      "options": [
+        {
+          "text": "envolve o sequestro de carbono da atmosfera.",
+          "explanation": "O sequestro de CO₂ da atmosfera pela fotossíntese ocorre no algodoeiro. A bactéria usa glicose fornecida como nutriente."
+        },
+        {
+          "text": "acelera a liberação de O₂ pela fotólise da água.",
+          "explanation": "A fotólise da água é uma etapa da fotossíntese, que ocorre na planta e não na bactéria cultivada em laboratório com glicose."
+        },
+        {
+          "text": "forma polissacarídeos por reação de hidratação.",
+          "explanation": "A união das glicoses na cadeia de celulose ocorre por síntese por desidratação (liberando água), e não por hidratação. Essa reação ocorre tanto na bactéria quanto na planta."
+        },
+        {
+          "text": "utiliza carboidratos como fonte primária de carbono.",
+          "explanation": "Correta. A bactéria é heterotrófica: obtém carbono de carboidratos fornecidos no meio (como a glicose). O algodão é autotrófico e produz a própria glicose, fixando CO₂ pela fotossíntese."
+        },
+        {
+          "text": "realiza reações catabólicas de síntese de macromoléculas.",
+          "explanation": "A síntese de macromoléculas é anabolismo, não catabolismo (que degrada moléculas). Esse tipo de reação também ocorre no algodão."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-natureza-q120",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 120 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "Um agricultor, interessado em iniciar um cultivo orgânico, decidiu avaliar o efeito da ação das lagartas sobre plantas jovens de feijão. O experimento consistiu em plantio de sementes de feijão em canteiro com solo fértil e úmido. As sementes germinaram após alguns dias e originaram plantas saudáveis. Quando essas plantas estavam com quatro pares de folhas definitivas, o agricultor adicionou lagartas que predaram apenas a gema apical dessas plantas.\n\nApós sete dias, as plantas estavam",
+      "options": [
+        {
+          "text": "mortas.",
+          "explanation": "A planta continua com raízes, folhas e gemas laterais, então sobrevive à perda da gema apical."
+        },
+        {
+          "text": "murchas.",
+          "explanation": "A planta tem solo fértil e úmido e não perdeu raízes nem folhas. A retirada da gema apical não causa murcha."
+        },
+        {
+          "text": "com brotações laterais.",
+          "explanation": "Correta. A gema apical produz auxina, que inibe as gemas laterais (dominância apical). Ao ser consumida, a inibição some e as gemas laterais brotam."
+        },
+        {
+          "text": "com nova gema apical.",
+          "explanation": "A gema apical consumida não é reposta. O crescimento passa a ocorrer pelas gemas laterais, que deixam de ser inibidas."
+        },
+        {
+          "text": "sem crescimento aparente.",
+          "explanation": "Com a perda da inibição pela auxina, as gemas laterais crescem, então há crescimento aparente (ramificação)."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q121",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 121 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "Um estudante acende uma lâmpada de 6 W de luz vermelha (comprimento de onda igual a 650 nm) em um quarto escuro. A 1,0 m de distância dessa lâmpada, encontra-se uma planta cujas folhas têm área de 4,0 cm². Em uma rápida pesquisa na internet, o estudante verifica que plantas dessa mesma espécie possuem espectro de absorção conforme ilustrado no gráfico, que apresenta a porcentagem de luz incidente absorvida em função do comprimento de onda.\n\n![Gráfico da absorção (%) em função do comprimento de onda (nm), de 400 a 700 nm. A curva tem um pequeno patamar de cerca de 48% perto de 450 nm, um pico de cerca de 88% perto de 480 nm, cai para valores próximos de zero entre 550 e 600 nm, sobe a um segundo pico de cerca de 60% em torno de 650 nm e cai de novo perto de 700 nm.](img/enem/2026/natureza/q121-1.png)\n\nConsidere a lâmpada como uma fonte puntiforme cuja intensidade luminosa é dada pela razão entre a sua potência e a área da superfície esférica formada a uma distância r da fonte.\n\nUtilize 3 como valor aproximado para π.\n\nCom base nessas informações e no gráfico, qual é o valor mais próximo da energia, em joule, que cada folha absorverá a cada segundo?",
+      "options": [
+        {
+          "text": "3,8 × 10⁻⁴ J",
+          "explanation": "Valor acima da energia que chega à folha por segundo (2,0 × 10⁻⁴ J), que é o máximo que ela pode absorver."
+        },
+        {
+          "text": "4,8 × 10⁻⁴ J",
+          "explanation": "Resulta de usar a área πr² = 3 m² no lugar de 4πr² = 12 m²: I = 2 W/m², energia incidente de 8 × 10⁻⁴ J e 60% disso dá 4,8 × 10⁻⁴ J."
+        },
+        {
+          "text": "2,0 × 10⁻⁴ J",
+          "explanation": "É a energia incidente por segundo (I × A = 0,5 × 4 × 10⁻⁴ = 2,0 × 10⁻⁴ J). Falta aplicar a absorção de 60% em 650 nm."
+        },
+        {
+          "text": "1,8 × 10⁻⁴ J",
+          "explanation": "Resulta de usar uma absorção de 90%, que é a do pico de 480 nm. Para 650 nm a absorção lida no gráfico é cerca de 60%."
+        },
+        {
+          "text": "1,2 × 10⁻⁴ J",
+          "explanation": "Correta. Intensidade a 1,0 m: I = P/(4πr²) = 6/(4 × 3 × 1²) = 0,5 W/m². Área da folha: 4,0 cm² = 4,0 × 10⁻⁴ m². Potência incidente: 0,5 × 4,0 × 10⁻⁴ = 2,0 × 10⁻⁴ W. A 650 nm, o gráfico mostra absorção de cerca de 60%: 0,6 × 2,0 × 10⁻⁴ = 1,2 × 10⁻⁴ W, ou seja, 1,2 × 10⁻⁴ J a cada segundo."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-natureza-q122",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 122 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "A produção de um clone, por clonagem reprodutiva animal, envolveu três ovelhas e seguiu três etapas:\n\n1. retirada do núcleo do gameta da ovelha A;\n\n2. transferência do núcleo diploide de uma célula somática da ovelha B para o gameta anucleado da ovelha A;\n\n3. implantação do “zigoto” formado no útero da ovelha C.\n\nCaso esse clone apresentasse uma característica indesejada, resultante da homozigose de alelos recessivos, esses alelos seriam oriundos do(s) organismo(s)",
+      "options": [
+        {
+          "text": "A.",
+          "explanation": "A ovelha A doou apenas o citoplasma do óvulo (sem o núcleo, que foi retirado). Os genes nucleares que determinam a característica não vêm dela."
+        },
+        {
+          "text": "B.",
+          "explanation": "Correta. O núcleo diploide da célula somática da ovelha B contém todo o material genético nuclear do clone. A homozigose de alelos recessivos no clone vem da própria ovelha B, de quem ele é cópia genética."
+        },
+        {
+          "text": "C.",
+          "explanation": "A ovelha C apenas gestou o embrião no útero. Ela não contribui com material genético nuclear."
+        },
+        {
+          "text": "A e C.",
+          "explanation": "Nenhuma das duas contribui com genes nucleares: A doou o citoplasma e C o útero."
+        },
+        {
+          "text": "A ou B.",
+          "explanation": "O núcleo foi retirado do gameta de A, então os genes do clone vêm só de B."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-natureza-q123",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 123 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "A qualidade do leite, controlada pelos institutos de saúde pública, é realizada por meio de testes específicos, para determinar densidade, teor de gordura, rancidez, acidez, presença de aditivos usados para conservação e materiais estranhos ao leite, por exemplo, adulterantes. Para mascarar a adição indevida de água ao leite, o adulterante mais utilizado é o amido.\n\nBOSSOLANI, Monique; LISBÔA, Julio C. F. Tipos de leite, substâncias estranhas e obtenção de plástico. **Química Nova na Escola**, n. 6, nov. 1997 (adaptado).\n\nA adição desse adulterante tem como objetivo mascarar qual teste de controle?",
+      "options": [
+        {
+          "text": "Densidade, uma vez que o amido atua como soluto.",
+          "explanation": "Correta. Adicionar água reduz a densidade do leite. O amido dissolvido ou disperso atua como soluto e aumenta a densidade, de modo que ela volta a valores próximos do normal e a fraude escapa do teste."
+        },
+        {
+          "text": "Teor de gordura, uma vez que o amido é um lipídio.",
+          "explanation": "O amido é um carboidrato (polissacarídeo), não um lipídio. Ele não mascara o teor de gordura."
+        },
+        {
+          "text": "Acidez, uma vez que o amido tem propriedade básica.",
+          "explanation": "O amido não tem caráter básico e não neutraliza a acidez do leite."
+        },
+        {
+          "text": "Rancidez, uma vez que o amido tem ação antimicrobiana.",
+          "explanation": "O amido não tem ação antimicrobiana, e a rancidez é a oxidação de gorduras, não relacionada a ele."
+        },
+        {
+          "text": "Presença de conservantes, uma vez que o amido é antioxidante.",
+          "explanation": "O amido não é antioxidante e não tem relação com o teste de conservantes."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-natureza-q124",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 124 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "**Estratégia de conservação recupera estoque natural de peixes na região do Médio Solimões**\n\nO pirarucu (Arapaima gigas) é um dos maiores peixes de água doce do mundo e um importante recurso pesqueiro para comunidades ribeirinhas. Ele está na lista da convenção internacional de espécies com risco de extinção. Mas, na região do Médio Solimões, desde que o Instituto Mamirauá presta assistência à pesca, a população de pirarucu aumentou 620%. A captura do pirarucu é realizada da segunda quinzena de outubro até 30 de novembro, data limite para a autorização da pesca. Isso porque o período de dezembro a maio compreende o defeso para a reprodução dos peixes. Na região, o tamanho médio desses animais inclusive aumentou, com a média passando de 1,27 m em 1998 para 1,80 m em 2022.\n\n![Fotografia de cinco homens carregando, sobre uma maca de madeira, um grande pirarucu em uma área de mata.](img/enem/2026/natureza/q124-1.png)\n\nDisponível em: www.gov.br/mcti. Acesso em: 23 abr. 2024 (adaptado).\n\nQual estratégia de conservação está sendo utilizada nessa região?",
+      "options": [
+        {
+          "text": "Extrativismo sustentável.",
+          "explanation": "Correta. A pesca é permitida, mas controlada (período certo de captura, autorização e respeito ao defeso reprodutivo). A comunidade usa o recurso sem esgotá-lo, e a população do peixe se recupera."
+        },
+        {
+          "text": "Criação de novos ambientes.",
+          "explanation": "O texto não fala em criar ambientes. Fala em manejo da pesca no ambiente natural."
+        },
+        {
+          "text": "Seleção artificial de indivíduos.",
+          "explanation": "Não há escolha de indivíduos para reprodução com características desejadas. O aumento do tamanho médio decorre da proteção da população."
+        },
+        {
+          "text": "Eliminação de predadores naturais.",
+          "explanation": "O texto não cita eliminação de predadores. A estratégia é o controle da pesca."
+        },
+        {
+          "text": "Programa de reprodução em cativeiro.",
+          "explanation": "O texto não menciona criação em cativeiro: a reprodução ocorre na natureza, e o defeso a protege."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-natureza-q125",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 125 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "Atualmente, muito se discute a respeito da necessidade crescente de produção de energia elétrica. As usinas hidrelétricas são consideradas fontes de energia limpa, sustentável e renovável. Entretanto, toda intervenção humana no ambiente gera impactos. O alagamento de grandes áreas devido à construção de usinas, entre outras consequências, pode interferir no equilíbrio da flora e da fauna locais. No caso de espécies endêmicas, o impacto pode ser ainda maior, levando até mesmo à sua extinção.\n\nNesse contexto, para o manejo após o impacto, é importante que estudos prévios sejam feitos com o objetivo de",
+      "options": [
+        {
+          "text": "avaliar a potabilidade da água.",
+          "explanation": "A potabilidade da água diz respeito ao consumo humano e não ao manejo da flora e fauna afetadas."
+        },
+        {
+          "text": "monitorar a biodiversidade local.",
+          "explanation": "Correta. Conhecer as espécies da área (principalmente as endêmicas) antes da obra permite comparar com o estado depois do alagamento. Assim é possível planejar medidas de manejo e de proteção."
+        },
+        {
+          "text": "estimular a introdução de espécies exóticas.",
+          "explanation": "Espécies exóticas podem competir com as nativas e agravar o desequilíbrio e as extinções."
+        },
+        {
+          "text": "promover a variedade de espécies lacustres.",
+          "explanation": "Promover espécies de lagos não protege as espécies que existiam e podem ser perdidas com o alagamento."
+        },
+        {
+          "text": "favorecer a emigração das espécies silvestres.",
+          "explanation": "Favorecer a emigração não conserva as espécies endêmicas, que só existem naquela região, e as retira de seu ambiente."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-natureza-q126",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 126 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "Em 2012, durante várias campanhas de combate à dengue, uma das ações de prevenção foi a eliminação de espécimes de plantas epífitas conhecidas como bromélias, por facilitarem o acúmulo de água parada em suas folhas sobrepostas.\n\nDisponível em: www.ensp.fiocruz.br. Acesso em: 28 fev. 2012 (adaptado).\n\nA eliminação dessas plantas foi justificada para o combate à dengue porque",
+      "options": [
+        {
+          "text": "os mosquitos adultos das espécies vetoras se abrigam entre as suas folhas sobrepostas.",
+          "explanation": "O texto relaciona as bromélias ao acúmulo de água parada, e não ao abrigo de adultos. O problema é o local onde se formam as larvas."
+        },
+        {
+          "text": "a disposição de suas folhas propicia o ambiente ideal para o acasalamento do Aedes aegypti.",
+          "explanation": "O acasalamento ocorre no ar, não na água acumulada nas folhas."
+        },
+        {
+          "text": "o tipo de ambiente que se forma com a água acumulada é favorável ao desenvolvimento das larvas do Aedes aegypti.",
+          "explanation": "Correta. As larvas e pupas do Aedes aegypti se desenvolvem em água parada. A água acumulada nas folhas das bromélias serve de criadouro, e eliminá-las reduz a população de mosquitos."
+        },
+        {
+          "text": "os mosquitos transmissores da doença se alimentam dos nutrientes solubilizados na água acumulada em suas folhas.",
+          "explanation": "Os mosquitos adultos se alimentam de néctar e (as fêmeas) de sangue. A água acumulada é o local de desenvolvimento das larvas."
+        },
+        {
+          "text": "a água acumulada é o ambiente propício para que o vírus da dengue se espalhe entre os mosquitos transmissores da doença.",
+          "explanation": "O vírus é transmitido pela picada da fêmea infectada, e não se espalha pela água parada."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q127",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 127 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "A figura representa uma resposta imune secundária à presença de determinadas bactérias.\n\n![Ilustração em desenho animado. A Célula 1, com receptores na superfície, ativa a Célula 2, que libera no ambiente muitos anticorpos em forma de Y. Os anticorpos atingem bactérias, que fogem (balão com a fala: Fui atingida. Fujam!).](img/enem/2026/natureza/q127-1.png)\n\nDisponível em: https://cienciaviva.org.br. Acesso em: 6 jul. 2026 (adaptado).\n\nA célula 2 do sistema imunológico representada na figura é um",
+      "options": [
+        {
+          "text": "basófilo, porque libera heparina e histamina.",
+          "explanation": "Basófilos liberam heparina e histamina em processos alérgicos e inflamatórios. A célula 2 libera anticorpos."
+        },
+        {
+          "text": "linfócito T auxiliar, porque reconhece o invasor.",
+          "explanation": "O linfócito T auxiliar ativa outras células e não produz anticorpos. Na figura, a célula 1 ativa a célula 2."
+        },
+        {
+          "text": "macrófago, porque fagocita as bactérias invasoras.",
+          "explanation": "O macrófago destrói o invasor por fagocitose, o que não é mostrado. A célula 2 libera anticorpos."
+        },
+        {
+          "text": "linfócito T citotóxico, porque destrói a célula infectada.",
+          "explanation": "O linfócito T citotóxico elimina células infectadas por contato direto, sem liberar anticorpos."
+        },
+        {
+          "text": "plasmócito, porque produz anticorpos contra as bactérias.",
+          "explanation": "Correta. O plasmócito é o linfócito B diferenciado, ativado (com o auxílio de linfócitos T auxiliares) e especializado em secretar grandes quantidades de anticorpos. É o que a célula 2 faz na figura."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-natureza-q128",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 128 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "Ao trafegar à noite, é necessário manter os faróis dos veículos acesos. Quando a umidade relativa do ar é baixa, o motorista consegue ter boa visibilidade da pista. No entanto, em noites em que há neblina, essa visibilidade é reduzida.\n\nNessa situação, a visibilidade reduzida deve-se à",
+      "options": [
+        {
+          "text": "dispersão da luz pelas gotículas de água suspensas no ar.",
+          "explanation": "Correta. A neblina é um conjunto de gotículas de água suspensas no ar. Elas espalham (dispersam) a luz do farol em todas as direções, e pouca luz chega à pista e volta ao motorista, o que reduz o contraste e a visibilidade."
+        },
+        {
+          "text": "polarização da luz pelas gotículas de água dispersas no ar.",
+          "explanation": "A polarização seleciona uma direção de vibração do campo elétrico, e isso não explica a perda de visibilidade pela neblina."
+        },
+        {
+          "text": "condensação das gotículas de água na superfície do farol.",
+          "explanation": "A condensação no vidro do farol é um problema à parte e não explica a baixa visibilidade na pista, que ocorre com a luz no ar."
+        },
+        {
+          "text": "solubilização das gotículas de água presentes no ar.",
+          "explanation": "Solubilização é dissolução de uma substância em outra, e não é um fenômeno que reduza a passagem da luz."
+        },
+        {
+          "text": "redução da potência da luz emitida pelo farol.",
+          "explanation": "A potência do farol é a mesma, com ou sem neblina. O que muda é o espalhamento da luz no ar."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-natureza-q129",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 129 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "A vanilina, C₈H₈O₃, é um composto orgânico responsável pelo odor característico do extrato da semente de baunilha, aromatizante largamente utilizado em alimentos, bebidas, perfumes e fármacos. Sua estrutura química está representada por esferas com cores distintas para destacar os diferentes átomos.\n\n![Modelo de esferas da vanilina: um anel aromático com três grupos. Grupo 1: carbono ligado por ligação dupla a um oxigênio e a um hidrogênio (–CHO). Grupo 2: oxigênio ligado ao anel e a um carbono com três hidrogênios (–OCH₃). Grupo 3: oxigênio ligado ao anel e a um hidrogênio (–OH). Legenda: cinza = carbono, vermelho = oxigênio, branco = hidrogênio.](img/enem/2026/natureza/q129-1.png)\n\nPACHECO, Sabrina M. V.; DAMASIO, Felipe. Vanilina: origem, propriedades e produção. **Química Nova na Escola**, n. 4, nov. 2010 (adaptado).\n\nOs grupos funcionais 1, 2 e 3 são, respectivamente,",
+      "options": [
+        {
+          "text": "aldeído, éter e fenol.",
+          "explanation": "Correta. Grupo 1: C=O com H ligado à extremidade da cadeia (–CHO) é aldeído. Grupo 2: oxigênio entre dois carbonos (anel e CH₃) é éter. Grupo 3: –OH ligado diretamente ao anel aromático é fenol."
+        },
+        {
+          "text": "cetona, éster e enol.",
+          "explanation": "O grupo 1 tem hidrogênio no carbono da carbonila (aldeído, não cetona). O grupo 2 não tem carbonila (não é éster) e o grupo 3 está no anel aromático (fenol, não enol)."
+        },
+        {
+          "text": "cetona, éster e fenol.",
+          "explanation": "O grupo 1 é aldeído (a carbonila tem H, em vez de dois carbonos). O grupo 2, sem carbonila, é éter."
+        },
+        {
+          "text": "aldeído, éter e álcool.",
+          "explanation": "O –OH do grupo 3 está ligado diretamente ao anel aromático, e isso caracteriza fenol. Em álcool, o –OH estaria em carbono saturado."
+        },
+        {
+          "text": "cetona, amina e álcool.",
+          "explanation": "Não há nitrogênio na vanilina (C₈H₈O₃), logo não há amina. O grupo 1 é aldeído e o grupo 3, fenol."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-natureza-q130",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 130 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "Um jardineiro está irrigando as plantas de um jardim com uma mangueira. Ele estica completamente a mangueira para se aproximar de algumas flores mais afastadas, sem, no entanto, alcançá-las. Daí, ocorre-lhe que obstruir a extremidade da mangueira com o polegar faz com que o jato de água atinja uma distância maior, comparativamente com a situação sem essa ação, permitindo-lhe molhar aquelas flores mais afastadas.\n\nEssa alteração no alcance do jato de água deve-se ao aumento do(a)",
+      "options": [
+        {
+          "text": "velocidade da água lançada.",
+          "explanation": "Correta. A vazão (volume por tempo) fornecida pela torneira é praticamente a mesma, e vazão = área × velocidade. Ao reduzir a área da saída com o polegar, a velocidade da água aumenta, e o alcance do jato (que cresce com a velocidade de lançamento) também."
+        },
+        {
+          "text": "densidade da água lançada.",
+          "explanation": "A densidade da água é a mesma, pois a água é praticamente incompressível. Obstruir a saída não a altera."
+        },
+        {
+          "text": "volume da água lançada.",
+          "explanation": "O volume não é o que determina o alcance. A vazão da torneira praticamente não muda."
+        },
+        {
+          "text": "massa da água lançada.",
+          "explanation": "A massa de água por tempo também praticamente não muda. O alcance depende da velocidade do jato."
+        },
+        {
+          "text": "vazão da água lançada.",
+          "explanation": "A vazão é determinada pela torneira e permanece praticamente a mesma. O que aumenta é a velocidade, porque a área de saída diminui."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-natureza-q131",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 131 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "Uma célula a combustível fornece energia elétrica por meio de uma reação química, conforme representação a seguir.\n\n![Ilustração de uma célula a combustível: um cilindro de H₂ à esquerda e um de O₂ à direita alimentam uma célula dividida por uma membrana. À esquerda da membrana, moléculas de H₂ e íons H⁺; à direita, íons H⁺ atravessam a membrana e, com O₂, formam água, que escorre embaixo. Elétrons (e⁻) saem pelo circuito externo e acendem uma lâmpada.](img/enem/2026/natureza/q131-1.png)\n\nGONICK, Lawrence; CRIDDLE, Craig. **The Cartoon Guide to Chemistry**. New York: Collins Reference, 2005 (adaptado).\n\nA equação química global desse processo é:",
+      "options": [
+        {
+          "text": "H₂O → H⁺ + OH⁻",
+          "explanation": "Representa a autoionização da água, que não é o que ocorre na célula. Aqui H₂ e O₂ reagem e formam água."
+        },
+        {
+          "text": "H₂ + 2 O₂ → 2 H⁺ + 4 O²⁻",
+          "explanation": "Não está balanceada em cargas (zero à esquerda; +2 − 8 = −6 à direita) e não forma água, que é o produto mostrado."
+        },
+        {
+          "text": "2 H₂O → O₂ + 2 H⁺ + H₂ + 2 e⁻",
+          "explanation": "Seria a eletrólise da água (processo inverso, que consome energia elétrica). A célula a combustível produz energia a partir de H₂ e O₂."
+        },
+        {
+          "text": "6 H⁺ + O₂ → 2 H₂O + H₂",
+          "explanation": "Não está balanceada em cargas (+6 à esquerda e zero à direita) e coloca H₂ como produto, quando ele é o combustível."
+        },
+        {
+          "text": "2 H₂ + O₂ → 2 H₂O",
+          "explanation": "Correta. No ânodo, H₂ → 2 H⁺ + 2 e⁻; os elétrons percorrem o circuito e os íons H⁺ atravessam a membrana; no cátodo, O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O. Somando, a reação global é 2 H₂ + O₂ → 2 H₂O, o que se vê na água produzida."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-natureza-q132",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 132 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "Um casal tentou ter filhos naturalmente por muito tempo. Sem sucesso, resolveram procurar uma clínica de reprodução e fazer uso de técnicas de fertilização in vitro. Em um primeiro procedimento, conseguiram produzir um único embrião. O médico sugeriu o congelamento desse embrião e a repetição do processo, que originou um segundo embrião. Esses dois embriões foram então implantados no útero em um único procedimento e, para felicidade do casal, seguiu-se uma gestação gemelar com sucesso.\n\nNessa situação, os gêmeos são",
+      "options": [
+        {
+          "text": "dizigóticos, obrigatoriamente do mesmo sexo.",
+          "explanation": "Cada embrião vem de um óvulo e um espermatozoide diferentes, então o sexo pode ser igual ou diferente. Não é obrigatório que seja o mesmo."
+        },
+        {
+          "text": "monozigóticos, obrigatoriamente do mesmo sexo.",
+          "explanation": "Os gêmeos monozigóticos vêm da divisão de um único zigoto. Aqui foram dois embriões, de fertilizações diferentes, então não são monozigóticos."
+        },
+        {
+          "text": "dizigóticos, obrigatoriamente de sexos diferentes.",
+          "explanation": "O sexo de cada embrião é independente: podem ser diferentes ou iguais."
+        },
+        {
+          "text": "dizigóticos, do mesmo sexo ou de sexos diferentes.",
+          "explanation": "Correta. Foram dois embriões produzidos em fertilizações separadas, ou seja, dois zigotos distintos (dizigóticos). Como o sexo de cada um é definido por fertilização independente, podem ser do mesmo sexo ou de sexos diferentes."
+        },
+        {
+          "text": "monozigóticos, do mesmo sexo ou de sexos diferentes.",
+          "explanation": "Gêmeos monozigóticos têm sempre o mesmo sexo, e aqui não são monozigóticos."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-natureza-q133",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 133 (Inep)",
+      "kind": "Objective",
+      "subject": "fisica",
+      "statement": "O quadro foi retirado de um manual que apresenta as especificações e a potência de um aparelho de TV.\n\n```\nAlimentação          110-220 V e 50-60 Hz\nPotência  Média em uso                158 W\n          Em espera                     1 W\n```\n\nSe uma pessoa assistiu à TV durante 4 horas e no restante do dia o aparelho permaneceu em espera, qual é a porcentagem da energia utilizada em espera quando comparada com o total de energia utilizado?",
+      "options": [
+        {
+          "text": "0,2%",
+          "explanation": "Não decorre dos dados: 20 Wh em espera, de um total de 652 Wh, é cerca de 3%."
+        },
+        {
+          "text": "0,6%",
+          "explanation": "É a razão entre as potências (1 W / 158 W ≈ 0,6%), sem considerar o tempo de cada modo."
+        },
+        {
+          "text": "1,0%",
+          "explanation": "Não corresponde às energias: em espera são 20 Wh (20 h × 1 W) contra 632 Wh em uso."
+        },
+        {
+          "text": "3,0%",
+          "explanation": "Correta. Em uso: 4 h × 158 W = 632 Wh. Em espera: 20 h × 1 W = 20 Wh. Total: 652 Wh. A fração em espera é 20 / 652 ≈ 3,1%, ou seja, cerca de 3%."
+        },
+        {
+          "text": "20%",
+          "explanation": "Vem de confundir as 20 horas de espera com um percentual. A energia em espera é 20 Wh, cerca de 3% do total."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-natureza-q134",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 134 (Inep)",
+      "kind": "Objective",
+      "subject": "biologia",
+      "statement": "Para sintetizar ATP, as células musculares podem utilizar a glicose, proveniente do sangue, ou o glicogênio. Em ambos os processos, é produzido piruvato, que, na respiração anaeróbica, é convertido em lactato e, na respiração aeróbica, é transportado para as mitocôndrias. Essas diferentes vias de obtenção de energia pelas células podem afetar o rendimento de atletas profissionais. Frequentemente, corredores de maratona realizam seus treinamentos em locais de maior altitude, onde o ar rarefeito condiciona o organismo a uma menor disponibilidade de oxigênio para sua atividade física. Esse condicionamento auxilia as células musculares a obterem a maior parte de sua energia durante o esforço físico pelo processo de respiração aeróbica, cujo rendimento energético é maior em relação à respiração anaeróbica.\n\nFURLAN, Julia P. et al. **Saúde e Pesquisa**, n. 1, jan.-abr. 2017 (adaptado).\n\nO sucesso desse condicionamento pode ser avaliado com o monitoramento de parâmetros sanguíneos em um teste de esforço físico. Nesse caso, a análise das amostras de sangue devem indicar",
+      "options": [
+        {
+          "text": "aumento da taxa de glicemia.",
+          "explanation": "A glicemia depende de vários fatores e não indica o tipo de metabolismo muscular (aeróbico ou anaeróbico)."
+        },
+        {
+          "text": "redução no teor de proteínas.",
+          "explanation": "As proteínas não são a via principal de energia no esforço e não mostram se a respiração aeróbica predominou."
+        },
+        {
+          "text": "redução nos níveis de lactato.",
+          "explanation": "Correta. O lactato é o produto da fermentação láctica, que ocorre quando falta O₂. Se o condicionamento fez as células obterem mais energia por via aeróbica, produzem menos lactato, e a concentração no sangue após o esforço fica menor."
+        },
+        {
+          "text": "redução no número de hemácias.",
+          "explanation": "A adaptação à altitude tende a aumentar o número de hemácias, para transportar mais O₂, e não a reduzi-lo."
+        },
+        {
+          "text": "aumento da concentração de piruvato.",
+          "explanation": "Na via aeróbica, o piruvato é levado às mitocôndrias e consumido. Seu acúmulo indicaria menor uso da via aeróbica."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-natureza-q135",
+      "source": "ENEM 2026 – Ciências da Natureza, questão 135 (Inep)",
+      "kind": "Objective",
+      "subject": "quimica",
+      "statement": "Um dos problemas ambientais relacionados à queima de combustíveis para obtenção de energia reside na produção de gases tóxicos, como CO, NOₓ e SOₓ, e materiais particulados, como fuligem. O quadro apresenta valores de entalpia de reação da combustão de cinco fontes energéticas.\n\n```\nCombustível   Equação da reação de combustão          Entalpia de reação (kJ mol⁻¹)\nEtanol        C₂H₆O + 3 O₂ → 2 CO₂ + 3 H₂O                                  –1 368\nMetano        CH₄ + 2 O₂ → CO₂ + 2 H₂O                                        –890\nMetanol       CH₄O + (3/2) O₂ → CO₂ + 2 H₂O                                   –726\nAcetileno     C₂H₂ + (5/2) O₂ → 2 CO₂ + H₂O                                 –1 301\n(etino)\nCarvão        C + O₂ → CO₂                                                    –355\n(antracito)\n```\n\nATKINS, Peter; JONES, Loretta. **Princípios de química**: questionando a vida moderna e o meio ambiente. Porto Alegre: Bookman, 2006 (adaptado).\n\nQual é o combustível mais eficiente em relação à quantidade de energia gerada por quantidade de matéria, em mol, de carbono?",
+      "options": [
+        {
+          "text": "Etanol.",
+          "explanation": "Libera 1 368 kJ por mol de etanol, que tem 2 mol de C: 1 368 / 2 = 684 kJ por mol de C. Menor que o do metano."
+        },
+        {
+          "text": "Metano.",
+          "explanation": "Correta. Dividindo a entalpia pelo número de mol de carbono de cada combustível: metano 890 / 1 = 890; metanol 726 / 1 = 726; etanol 1 368 / 2 = 684; acetileno 1 301 / 2 ≈ 650; carvão 355 / 1 = 355 (kJ por mol de C). O maior valor é o do metano."
+        },
+        {
+          "text": "Metanol.",
+          "explanation": "Gera 726 kJ por mol de C, menos que os 890 kJ do metano."
+        },
+        {
+          "text": "Acetileno (etino).",
+          "explanation": "Libera 1 301 kJ por mol de acetileno, que contém 2 mol de C: cerca de 650 kJ por mol de C. O valor total alto engana, pois por mol de carbono ele fica abaixo do metano."
+        },
+        {
+          "text": "Carvão (antracito).",
+          "explanation": "Libera 355 kJ por mol de C, o menor valor entre as opções."
+        }
+      ],
+      "correct": "B"
+    }
+  ]
+}
