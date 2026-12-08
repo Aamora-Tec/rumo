@@ -1,0 +1,1326 @@
+{
+  "year": 2026,
+  "track": "enem",
+  "questions": [
+    {
+      "key": "enem-2026-matematica-q136",
+      "source": "ENEM 2026 – Matemática, questão 136 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "O comprimento de escala de um violão é dado pela distância, em polegada, entre o rastilho e a pestana, conforme figura.\n\n![Violão visto de frente; uma seta horizontal indica a distância entre o rastilho (peça junto ao cavalete) e a pestana (peça na extremidade do braço), de medida 22 e 3/4 polegadas](img/enem/2026/matematica/q136-1.png)\n\nA representação decimal desse número é",
+      "options": [
+        {
+          "text": "25,40.",
+          "explanation": "Não corresponde a 22 e 3/4: a fração 3/4 vale 0,75, não 3,40."
+        },
+        {
+          "text": "22,75.",
+          "explanation": "Correta. O número misto 22 3/4 é 22 + 3/4 = 22 + 0,75 = 22,75."
+        },
+        {
+          "text": "21,25.",
+          "explanation": "Seria o resultado de subtrair a fração (22 − 0,75); o número misto indica soma."
+        },
+        {
+          "text": "16,50.",
+          "explanation": "É 22 × 3/4 = 16,5: o número misto foi lido como produto, e não como soma da parte inteira com a fração."
+        },
+        {
+          "text": "6,25.",
+          "explanation": "Equivale a 25/4; já 22 3/4 = 91/4, muito maior que isso."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-matematica-q137",
+      "source": "ENEM 2026 – Matemática, questão 137 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "O preço de venda V de um produto, em real, é dado pela expressão V = (M + F) × (1 + L), em que M e F são, respectivamente, os custos dos insumos utilizados e os custos de fabricação, cuja soma representa o custo total do produto, em real, e L é o percentual de lucro sobre o custo total com a venda desse produto.\n\nDurante o último ano, M foi 50% superior a F. Para o ano atual, M teve uma redução de 30% e F, um acréscimo de 45%, ambos em relação ao último ano.\n\nPara que o preço de venda V permaneça inalterado, o percentual de lucro no ano atual, em relação ao do último ano, deverá",
+      "options": [
+        {
+          "text": "aumentar 15%.",
+          "explanation": "Se o custo total subisse, L teria de diminuir, e não aumentar; além disso, o custo total não variou."
+        },
+        {
+          "text": "aumentar 7,5%.",
+          "explanation": "Mesmo raciocínio: não há aumento de custo a compensar, e aumentar L elevaria V."
+        },
+        {
+          "text": "diminuir 7,5%.",
+          "explanation": "Só seria necessário reduzir L se o custo total tivesse subido, o que não ocorreu."
+        },
+        {
+          "text": "diminuir 15%.",
+          "explanation": "Vem de somar −30% e +45% = +15%, mas esses percentuais incidem sobre bases diferentes (M e F); o efeito líquido no custo total é nulo."
+        },
+        {
+          "text": "manter-se inalterado.",
+          "explanation": "Correta. Último ano: M = 1,5F, logo M + F = 2,5F. Ano atual: M = 0,7 × 1,5F = 1,05F e F = 1,45F, logo M + F = 2,5F. O custo total é o mesmo, então, para V não mudar, L também não pode mudar."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-matematica-q138",
+      "source": "ENEM 2026 – Matemática, questão 138 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "A imagem representa o cupom fiscal fornecido por um supermercado a um cliente após a realização de sua compra.\n\n![Cupom fiscal do Supermercado Exposto & Cia. Ltda.: Leite 1 L, 2 × 3,00 = 6,00 (5% imposto); Margarina 250 g, 1 × 5,00 = 5,00 (20% imposto); Refrigerante 2 L, 2 × 8,00 = 16,00 (25% imposto); Total R$ 27,00](img/enem/2026/matematica/q138-1.png)\n\nPara cada produto, o valor relativo ao imposto é calculado aplicando-se o percentual indicado no cupom sobre o preço por ele cobrado.\n\nQual é o valor total, em real, correspondente aos impostos pagos nessa compra?",
+      "options": [
+        {
+          "text": "2,70",
+          "explanation": "Corresponde a 10% de 27,00; o enunciado manda aplicar o percentual de cada produto, não um percentual único."
+        },
+        {
+          "text": "3,15",
+          "explanation": "Não resulta da soma dos impostos por produto (0,30 + 1,00 + 4,00)."
+        },
+        {
+          "text": "4,50",
+          "explanation": "Seria 25% de R$ 18,00, valor que não aparece no cupom."
+        },
+        {
+          "text": "5,30",
+          "explanation": "Correta. Leite: 5% de 6,00 = 0,30. Margarina: 20% de 5,00 = 1,00. Refrigerante: 25% de 16,00 = 4,00. Total: 0,30 + 1,00 + 4,00 = 5,30."
+        },
+        {
+          "text": "5,40",
+          "explanation": "Não é a soma dos impostos por produto, que dá 0,30 + 1,00 + 4,00 = 5,30."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q139",
+      "source": "ENEM 2026 – Matemática, questão 139 (Inep)",
+      "kind": "Objective",
+      "subject": "estatistica-probabilidade",
+      "statement": "Uma cafeteria vende cápsulas de café nas intensidades tradicional, suave, forte e extraforte. Ela comercializa essas cápsulas em kits com 12 unidades, contendo:\n\n- pelo menos duas cápsulas de café na intensidade tradicional e pelo menos uma cápsula de cada uma das demais intensidades;\n- quantidades iguais de cápsulas de café nas intensidades suave e forte.\n\nQuantos kits diferentes podem ser formados?",
+      "options": [
+        {
+          "text": "20",
+          "explanation": "Correta. Sejam t, s, f, e as quantidades (tradicional, suave, forte, extraforte), com s = f = k ≥ 1, t ≥ 2, e ≥ 1 e t + 2k + e = 12. Pondo t = 2 + a e e = 1 + b (a, b ≥ 0): a + b = 9 − 2k. Para k = 1, 2, 3, 4 há 8, 6, 4 e 2 soluções: 8 + 6 + 4 + 2 = 20."
+        },
+        {
+          "text": "25",
+          "explanation": "Não resulta da contagem acima: para cada valor de k, o número de soluções de a + b = 9 − 2k é 10 − 2k, e a soma dá 20."
+        },
+        {
+          "text": "36",
+          "explanation": "Não resulta da contagem correta; k só pode valer 1, 2, 3 ou 4."
+        },
+        {
+          "text": "286",
+          "explanation": "Não resulta da contagem correta; as restrições do enunciado deixam bem menos combinações."
+        },
+        {
+          "text": "455",
+          "explanation": "É C(15, 3), o número de maneiras de distribuir 12 cápsulas em 4 intensidades sem nenhuma restrição."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-matematica-q140",
+      "source": "ENEM 2026 – Matemática, questão 140 (Inep)",
+      "kind": "Objective",
+      "subject": "estatistica-probabilidade",
+      "statement": "O conceito de grupo sanguíneo se baseia na presença ou ausência de um ou dois antígenos (A e B) na membrana dos glóbulos vermelhos. Com relação a esses dois antígenos, há quatro grupos sanguíneos.\n\n- A: apenas o antígeno A está presente;\n- B: apenas o antígeno B está presente;\n- AB: ambos os antígenos estão presentes;\n- O: nenhum dos antígenos está presente.\n\nAlém dos antígenos A e B, há outro antígeno envolvido, chamado fator Rh, indicado com o sinal “+” quando está presente, ou com o sinal “-” quando está ausente. Dessa forma, o grupo sanguíneo de uma pessoa é descrito usando-se letras e o sinal indicador do fator Rh, por exemplo: O+, A+, AB-. Há dois grupos sanguíneos que se destacam: AB+, denominado “receptor universal”, que em uma transfusão de sangue a pessoa pode receber sangue de qualquer tipo; e O-, denominado “doador universal”, cujo sangue pode ser recebido por qualquer pessoa.\n\nDisponível em: http://saude.hsw.uol.com.br. Acesso em: 2 mar. 2012 (adaptado).\n\nEm uma cidade, foi realizado um levantamento dos grupos sanguíneos de todos os moradores, constatando-se que 25% da população apresenta apenas o antígeno tipo A; 25%, apenas o tipo B e 30%, o tipo AB. Além disso, em cada grupo sanguíneo, a ocorrência do fator Rh+ é de 60%.\n\nA probabilidade de uma pessoa dessa cidade, escolhida ao acaso, ser receptora universal ou doadora universal é",
+      "options": [
+        {
+          "text": "0,3.",
+          "explanation": "É a probabilidade de ser do grupo AB, sem considerar o fator Rh; o receptor universal é só o AB+."
+        },
+        {
+          "text": "0,26.",
+          "explanation": "Correta. O grupo O representa 100% − (25% + 25% + 30%) = 20%. AB+ = 0,30 × 0,60 = 0,18 e O− = 0,20 × 0,40 = 0,08. Os eventos são disjuntos: 0,18 + 0,08 = 0,26."
+        },
+        {
+          "text": "0,06.",
+          "explanation": "Não vale nem a soma nem o produto correto de AB+ e O−; faltou usar 60% para AB+ e 40% (Rh−) para O−."
+        },
+        {
+          "text": "0,036.",
+          "explanation": "É 0,6 × 0,06, resultado de multiplicar probabilidades que deveriam ser somadas e calculadas por grupo."
+        },
+        {
+          "text": "0,0144.",
+          "explanation": "Seria 0,12², resultado de um produto sem relação com os eventos pedidos."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-matematica-q141",
+      "source": "ENEM 2026 – Matemática, questão 141 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "Um usuário de telefonia móvel quer contratar um serviço de dados 5G e foi informado de que a taxa média de transferência de dados ofertada nesse serviço é 436 Mb/s. Como ele não conhecia essa unidade de medida, pesquisou e verificou que ela relaciona duas grandezas.\n\nQual razão entre as grandezas fornece a taxa média de transferência de dados?",
+      "options": [
+        {
+          "text": "volume de dados / tempo",
+          "explanation": "Correta. Mb/s é megabit por segundo: uma quantidade de dados (Mb) dividida por um intervalo de tempo (s), como a velocidade é distância por tempo."
+        },
+        {
+          "text": "distância / volume de dados",
+          "explanation": "Distância não faz parte da unidade Mb/s."
+        },
+        {
+          "text": "tempo / volume de dados",
+          "explanation": "A razão está invertida: seria segundos por megabit."
+        },
+        {
+          "text": "velocidade / distância",
+          "explanation": "Nenhuma dessas grandezas aparece na unidade Mb/s."
+        },
+        {
+          "text": "distância / tempo",
+          "explanation": "É a razão que define velocidade média; a unidade Mb/s mede dados, não deslocamento."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-matematica-q142",
+      "source": "ENEM 2026 – Matemática, questão 142 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Um artesão confeccionará um pingente conectando uma pirâmide a um prisma, formando um novo poliedro. Para isso, utiliza uma pirâmide com 10 arestas, cuja base é congruente às bases do prisma. Esses dois poliedros serão colados um ao outro, de forma a coincidirem as arestas da base da pirâmide com as arestas de uma das bases do prisma.\n\nQuantas faces terá esse pingente?",
+      "options": [
+        {
+          "text": "11",
+          "explanation": "Correta. Uma pirâmide com 10 arestas tem base com 5 lados (5 arestas da base + 5 laterais): é pentagonal, com 6 faces. O prisma de base pentagonal tem 7 faces. Na colagem somem a base da pirâmide e uma base do prisma: 6 + 7 − 2 = 11."
+        },
+        {
+          "text": "13",
+          "explanation": "É 6 + 7, que não desconta as duas faces que ficam coladas e deixam de existir no pingente."
+        },
+        {
+          "text": "19",
+          "explanation": "Não resulta da contagem de faces de uma pirâmide pentagonal e de um prisma pentagonal."
+        },
+        {
+          "text": "21",
+          "explanation": "Não resulta dessa contagem; tomar uma base com mais lados não é compatível com 10 arestas."
+        },
+        {
+          "text": "23",
+          "explanation": "Não resulta dessa contagem; é maior que a soma das faces dos dois sólidos."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-matematica-q143",
+      "source": "ENEM 2026 – Matemática, questão 143 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Um jardim, cuja vista superior é o quadrado ABCD, será reformado para dar lugar a um novo jardim cuja vista superior seja a de um círculo. O jardim circular deverá conter a região do jardim original e ter a menor área possível.\n\nPara viabilizar o projeto, foi feita a representação no plano cartesiano do jardim original, em que os eixos foram orientados nas direções sul-norte e oeste-leste e graduados em metro. Os pontos que correspondem aos vértices C e D do jardim original estão com suas coordenadas explicitadas, conforme figura.\n\n![Plano cartesiano com um quadrado ABCD inclinado: A à esquerda, B embaixo, C à direita e D no alto; as coordenadas dadas são C = (7, 3) e D = (5, 7). A rosa dos ventos indica norte para cima, sul para baixo, oeste à esquerda e leste à direita](img/enem/2026/matematica/q143-1.png)\n\nQual é a equação da circunferência que delimitará a região do novo jardim?",
+      "options": [
+        {
+          "text": "x² + y² − 10 = 0",
+          "explanation": "Tem raio √10, correto, mas centro na origem; o centro precisa ser o centro do quadrado."
+        },
+        {
+          "text": "x² + y² − 8x − 8y + 22 = 0",
+          "explanation": "Correta. De D a C o vetor é (2, −4); o lado DA é perpendicular a ele e tem o mesmo tamanho, logo A = D + (−4, −2) = (1, 5). O centro é o ponto médio de AC: (4, 4). O círculo de menor área que contém o quadrado passa pelos vértices, e r² = (7 − 4)² + (3 − 4)² = 10. Então (x − 4)² + (y − 4)² = 10, isto é, x² + y² − 8x − 8y + 22 = 0."
+        },
+        {
+          "text": "x² + y² − 16x − 12y + 90 = 0",
+          "explanation": "Tem centro (8, 6) e r² = 64 + 36 − 90 = 10: o raio está certo, mas o centro não é o do quadrado."
+        },
+        {
+          "text": "x² + y² − 12x − 10y + 56 = 0",
+          "explanation": "Tem centro (6, 5) e r² = 36 + 25 − 56 = 5, que não contém o quadrado."
+        },
+        {
+          "text": "x² + y² + 8x + 8y + 32 − √10 = 0",
+          "explanation": "Tem centro (−4, −4), fora do quadrado, que está no primeiro quadrante."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-matematica-q144",
+      "source": "ENEM 2026 – Matemática, questão 144 (Inep)",
+      "kind": "Objective",
+      "subject": "estatistica-probabilidade",
+      "statement": "O dono de uma loja de importados realizou o balanço das vendas realizadas no primeiro semestre deste ano. A tabela apresenta a quantidade de tablets de um modelo vendido em cada mês desse período.\n\n```\nMês        Quantidade de tablets vendidos\nJaneiro    44\nFevereiro  56\nMarço      44\nAbril      48\nMaio       62\nJunho      52\n```\n\nA mediana das quantidades mensais de tablets desse modelo vendidos no primeiro semestre é",
+      "options": [
+        {
+          "text": "44.",
+          "explanation": "É a moda (o valor que mais se repete), não a mediana."
+        },
+        {
+          "text": "46.",
+          "explanation": "É a média dos dois valores centrais da lista na ordem dos meses, sem ordenar os dados: (44 + 48)/2."
+        },
+        {
+          "text": "50.",
+          "explanation": "Correta. Em ordem crescente: 44, 44, 48, 52, 56, 62. Com 6 valores, a mediana é a média dos dois centrais: (48 + 52)/2 = 50."
+        },
+        {
+          "text": "51.",
+          "explanation": "É a média aritmética (306/6 = 51); a mediana exige os dados em ordem e a média dos dois valores centrais."
+        },
+        {
+          "text": "52.",
+          "explanation": "É o valor de junho, o último mês, e não a mediana."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-matematica-q145",
+      "source": "ENEM 2026 – Matemática, questão 145 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "A bancada na cozinha de um imóvel tem um fogão cooktop e uma pia com torneira, conforme a figura.\n\n![Vista superior da bancada, um retângulo de 200 cm de comprimento por 60 cm de largura: à esquerda o fogão cooktop com quatro bocas, depois um retângulo sombreado de 5 cm de largura por toda a largura de 60 cm e, à direita, o bojo da pia com a torneira](img/enem/2026/matematica/q145-1.png)\n\nO proprietário do imóvel decidiu aumentar a distância, que é de 5 cm, entre o bojo da pia e o fogão para ampliar a área do retângulo sombreado, de modo que esta passe a ocupar 35% da área total da bancada. Para isso, colocará um bojo menor na pia.\n\nA distância entre o fogão e o bojo da pia deverá ser aumentada em quantos centímetros?",
+      "options": [
+        {
+          "text": "21",
+          "explanation": "É 35% de 60, uma medida que mistura a porcentagem com a largura da bancada e não responde ao que se pede."
+        },
+        {
+          "text": "44",
+          "explanation": "Não é 70 − 5: a nova distância é 70 cm, e o aumento correto é 65 cm."
+        },
+        {
+          "text": "49",
+          "explanation": "Não é 70 − 5: a nova distância é 70 cm, e o aumento correto é 65 cm."
+        },
+        {
+          "text": "65",
+          "explanation": "Correta. A área total é 200 × 60 = 12 000 cm², e 35% disso é 4 200 cm². Como o retângulo sombreado tem 60 cm de altura, a nova largura é 4 200/60 = 70 cm. O aumento é 70 − 5 = 65 cm."
+        },
+        {
+          "text": "70",
+          "explanation": "É a nova distância (70 cm), sem descontar os 5 cm que já existiam."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q146",
+      "source": "ENEM 2026 – Matemática, questão 146 (Inep)",
+      "kind": "Objective",
+      "subject": "funcoes-algebra",
+      "statement": "O gráfico apresenta a evolução das temperaturas máxima (Tmáx) e mínima (Tmín) em uma cidade ao longo dos primeiros 15 dias de um mês.\n\n![Gráfico de linhas com a temperatura em graus Celsius (eixo de 0 a 20) para os dias 1 a 15. A curva Tmáx (vermelha) oscila entre cerca de 11 e 18,5 graus, com o pico máximo no dia 4 e outro pico menor, perto de 18, no dia 14. A curva Tmín (azul) tem o valor mais baixo, perto de 1 grau, no dia 2, e o pico de cerca de 11 graus no dia 5](img/enem/2026/matematica/q146-1.png)\n\nOs dias em que ocorreram a maior temperatura máxima e a menor temperatura mínima foram, respectivamente,",
+      "options": [
+        {
+          "text": "10 e 5.",
+          "explanation": "No dia 10 a Tmáx está perto do mínimo da sua curva, e no dia 5 a Tmín está no máximo da sua, o oposto do pedido."
+        },
+        {
+          "text": "10 e 2.",
+          "explanation": "O dia 10 não tem a maior Tmáx; ela ocorre no dia 4."
+        },
+        {
+          "text": "5 e 15.",
+          "explanation": "No dia 5 a Tmáx não é a maior, e a Tmín do dia 15 é alta, não a menor."
+        },
+        {
+          "text": "4 e 5.",
+          "explanation": "O dia 4 está certo para a Tmáx, mas no dia 5 a Tmín tem seu maior valor, não o menor."
+        },
+        {
+          "text": "4 e 2.",
+          "explanation": "Correta. O pico da curva vermelha (Tmáx, cerca de 18,5 °C) está no dia 4, e o ponto mais baixo da curva azul (Tmín, cerca de 1 °C) está no dia 2."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-matematica-q147",
+      "source": "ENEM 2026 – Matemática, questão 147 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "Um adolescente, tendo em vista uma alimentação saudável, consome diariamente 7,5 dL de leite durante 1 mês (30 dias). Sabe-se que o preço de um litro de leite é R$ 1,98.\n\nDisponível em: www.infopedia.pt. Acesso em: 13 jun. 2012 (adaptado).\n\nNessas condições, o custo mensal com o consumo de leite desse adolescente é de",
+      "options": [
+        {
+          "text": "R$ 14,85.",
+          "explanation": "É 7,5 × 1,98: usa 7,5 L como se fosse o consumo de um dia e esquece o mês inteiro."
+        },
+        {
+          "text": "R$ 22,50.",
+          "explanation": "É o volume mensal em litros (22,5 L), que ainda não foi multiplicado pelo preço."
+        },
+        {
+          "text": "R$ 44,55.",
+          "explanation": "Correta. 1 dL = 0,1 L, então 7,5 dL = 0,75 L por dia. Em 30 dias: 0,75 × 30 = 22,5 L. Custo: 22,5 × 1,98 = R$ 44,55."
+        },
+        {
+          "text": "R$ 148,50.",
+          "explanation": "É 75 × 1,98, quando se converte 7,5 dL em 7,5 L e depois se erra a potência de dez."
+        },
+        {
+          "text": "R$ 445,50.",
+          "explanation": "É 225 × 1,98, que trata 7,5 dL como 7,5 L por dia (225 L em 30 dias)."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-matematica-q148",
+      "source": "ENEM 2026 – Matemática, questão 148 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Em um jogo, o participante deve arremessar um disco sobre um tabuleiro. Esse tabuleiro é formado por 4 círculos de raio 10 cm, que se tangenciam, e a região de cor verde delimitada por eles, conforme figura. Os círculos estão dispostos de maneira que seus centros possam ser vértices de um quadrado.\n\n![Tabuleiro formado por quatro círculos lilases de raio 10 cm, dispostos em quadrado e tangentes entre si, com uma pequena região verde entre eles. Ao lado, o disco laranja, de raio r](img/enem/2026/matematica/q148-1.png)\n\nUma jogada é considerada válida somente se o centro do disco cair sobre o tabuleiro. O participante vence apenas se o disco cair inteiramente sobre um dos círculos.\n\nO criador desse jogo escolherá um valor inteiro para a medida r do raio do disco, de maneira que a probabilidade de vitória em uma jogada válida seja inferior a 60%.\n\nUtilize 3 como aproximação para π.\n\nA medida mínima de r, em centímetro, a ser escolhida é",
+      "options": [
+        {
+          "text": "2",
+          "explanation": "Correta. Os centros formam um quadrado de lado 20 cm. Área do tabuleiro: 4 círculos (4 × 3 × 10² = 1 200) mais a região verde (20² − 3 × 10² = 100) = 1 300 cm². O disco vence se seu centro cair no círculo de raio 10 − r: área 4 × 3 × (10 − r)² = 12(10 − r)². Para P < 0,6 é preciso 12(10 − r)² < 780, isto é, (10 − r)² < 65, logo r > 1,94. Para r = 2: 768/1 300 ≈ 0,59 < 0,6, e para r = 1: 972/1 300 ≈ 0,75, que não serve."
+        },
+        {
+          "text": "4",
+          "explanation": "Também dá probabilidade inferior a 60% (≈ 33%), mas a pergunta pede a menor medida inteira, que é 2."
+        },
+        {
+          "text": "5",
+          "explanation": "Também atende (probabilidade ≈ 23%), mas não é a menor medida."
+        },
+        {
+          "text": "6",
+          "explanation": "Também atende (probabilidade ≈ 15%), mas não é a menor medida."
+        },
+        {
+          "text": "8",
+          "explanation": "Também atende (probabilidade ≈ 4%), mas não é a menor medida."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-matematica-q149",
+      "source": "ENEM 2026 – Matemática, questão 149 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "Para diminuir custos com transporte, uma pessoa venderá seu carro à combustão para comprar um carro elétrico, entre dois modelos disponíveis. As especificações de consumo de energia de cada um desses modelos são:\n\n- carro I: consumo de 20 MJ (megajoules) para percorrer 48 km na cidade ou 32 km na estrada;\n- carro II: consumo de 25 MJ (megajoules) para percorrer 50 km na cidade ou 45 km na estrada.\n\nEla comprará o carro que apresentar menor consumo de energia para percorrer 3 000 km, sendo 1 200 km percorridos em trechos de cidade e 1 800 km em trechos de estrada.\n\nEla comprará o carro",
+      "options": [
+        {
+          "text": "I, pois o consumo de energia será de 81,25 MJ.",
+          "explanation": "É 1 625/20: divide o consumo total do carro I por 20 e não representa energia; o carro I gasta 1 625 MJ, mais que o II."
+        },
+        {
+          "text": "I, pois o consumo de energia será de 600 MJ.",
+          "explanation": "É o consumo do carro II só nos trechos de cidade (1 200/50 × 25 = 600 MJ), e não o total de nenhum carro."
+        },
+        {
+          "text": "I, pois o consumo de energia será de 1 625 MJ.",
+          "explanation": "O valor está certo para o carro I (500 + 1 125 MJ), mas ele não é o de menor consumo: o carro II gasta 1 600 MJ."
+        },
+        {
+          "text": "II, pois o consumo de energia será de 64 MJ.",
+          "explanation": "É 1 600/25: divide o consumo total do carro II por 25, o que não dá energia; o consumo do II é 1 600 MJ."
+        },
+        {
+          "text": "II, pois o consumo de energia será de 1 600 MJ.",
+          "explanation": "Correta. Carro I: cidade 1 200/48 × 20 = 500 MJ; estrada 1 800/32 × 20 = 1 125 MJ; total 1 625 MJ. Carro II: cidade 1 200/50 × 25 = 600 MJ; estrada 1 800/45 × 25 = 1 000 MJ; total 1 600 MJ. O carro II consome menos."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-matematica-q150",
+      "source": "ENEM 2026 – Matemática, questão 150 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "O deslocamento de carro entre duas cidades pode ser feito por dois trajetos, cujos comprimentos e velocidades médias nesses trajetos são:\n\n- I: 100 km e 50 km/h;\n- II: 120 km e 80 km/h.\n\nUma pessoa se deslocará de carro entre essas cidades e escolherá o trajeto que pode ser percorrido no menor tempo ao adotar a respectiva velocidade média.\n\nEssa pessoa escolherá o trajeto",
+      "options": [
+        {
+          "text": "I, pois é o trajeto que apresenta o menor comprimento.",
+          "explanation": "O critério é o tempo, não o comprimento: o trajeto mais curto pode ser mais lento."
+        },
+        {
+          "text": "I, pois precisará de 30 minutos para realizar esse deslocamento.",
+          "explanation": "O tempo do trajeto I é 100/50 = 2 h = 120 min, não 30 min."
+        },
+        {
+          "text": "I, pois é o trajeto que apresenta a menor soma entre comprimento e velocidade.",
+          "explanation": "Somar comprimento e velocidade não tem sentido físico (unidades diferentes) e não indica o menor tempo."
+        },
+        {
+          "text": "II, pois é o trajeto que apresenta a menor diferença entre comprimento e velocidade.",
+          "explanation": "Subtrair grandezas de unidades diferentes não tem significado; o critério é o tempo."
+        },
+        {
+          "text": "II, pois precisará de 90 minutos para realizar esse deslocamento.",
+          "explanation": "Correta. Tempo = distância/velocidade. Trajeto I: 100/50 = 2 h (120 min). Trajeto II: 120/80 = 1,5 h = 90 min, o menor."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-matematica-q151",
+      "source": "ENEM 2026 – Matemática, questão 151 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "Uma empresa foi fundada por 3 sócios, que combinaram que iriam distribuir o lucro obtido ao final de 18 meses. Essa distribuição será feita em partes diretamente proporcionais ao investimento feito por sócio e ao tempo em que cada um deles permanecer como sócio. Passados 6 meses da criação dessa empresa, o sócio que havia investido R$ 5 000,00 saiu da sociedade. Os outros dois sócios, um que investiu R$ 4 000,00 e o outro que investiu R$ 6 000,00, permaneceram os 18 meses. Ao final desse período, o lucro total de R$ 21 000,00 foi distribuído.\n\nA parte do lucro, em real, destinada ao sócio que saiu da sociedade foi",
+      "options": [
+        {
+          "text": "1 000,00.",
+          "explanation": "Não resulta da divisão proporcional ao produto investimento × tempo."
+        },
+        {
+          "text": "2 333,33.",
+          "explanation": "Não resulta da divisão proporcional ao produto investimento × tempo (é 21 000 dividido por 9)."
+        },
+        {
+          "text": "3 000,00.",
+          "explanation": "Correta. As partes são proporcionais a investimento × meses: 5 000 × 6 = 30 000; 4 000 × 18 = 72 000; 6 000 × 18 = 108 000. A soma é 210 000. O sócio que saiu recebe 21 000 × 30 000/210 000 = R$ 3 000,00."
+        },
+        {
+          "text": "3 620,70.",
+          "explanation": "Não resulta da divisão proporcional ao produto investimento × tempo."
+        },
+        {
+          "text": "7 000,00.",
+          "explanation": "É 21 000 × 5/15, que divide o lucro só pelo investimento (5 : 4 : 6) e ignora o tempo de permanência."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-matematica-q152",
+      "source": "ENEM 2026 – Matemática, questão 152 (Inep)",
+      "kind": "Objective",
+      "subject": "funcoes-algebra",
+      "statement": "Uma empresa que produz sinalizadores realiza um teste de segurança de seus produtos. Esse teste consiste em registrar em um plano cartesiano, com os eixos graduados em metro, a trajetória parabólica do projétil lançado pelo sinalizador, e calcular os valores de dois parâmetros, D₁ (distância entre o ponto de lançamento e o ponto de altura máxima, em metro) e D₂ (distância entre o ponto de lançamento e o ponto de explosão, em metro), conforme representado na figura.\n\n![Plano cartesiano com um arco de parábola vermelho que parte da origem (ponto de lançamento), sobe até o ponto de altura máxima e desce até o ponto de explosão, de abscissa k. D1 é o segmento da origem ao ponto de altura máxima e D2 é o segmento da origem ao ponto de explosão](img/enem/2026/matematica/q152-1.png)\n\nO nível de segurança do sinalizador é classificado de 1 (nível mínimo) a 5 (nível máximo), segundo os valores apurados para D₁ e D₂, conforme os critérios apresentados na tabela.\n\n```\nNível de segurança  D₁               D₂\n1                   D₁ < 23          D₂ < 23\n2                   23 ≤ D₁ < 25     D₂ < 23\n3                   23 ≤ D₁ < 25     23 ≤ D₂ < 25\n4                   D₁ ≥ 25          23 ≤ D₂ < 25\n5                   D₁ ≥ 25          D₂ ≥ 25\n```\n\nEm um teste de segurança, a trajetória do projétil lançado por um sinalizador foi modelada pela função y = − 0,24x² + 4,8x e apurou-se que k = 15.\n\nDe acordo com essa classificação, o nível de segurança desse sinalizador foi",
+      "options": [
+        {
+          "text": "1.",
+          "explanation": "Exigiria D₁ < 23 e D₂ < 23, mas D₁ = 26 e D₂ ≈ 23,4."
+        },
+        {
+          "text": "2.",
+          "explanation": "Exigiria 23 ≤ D₁ < 25 e D₂ < 23, mas D₁ = 26 e D₂ ≈ 23,4."
+        },
+        {
+          "text": "3.",
+          "explanation": "Exigiria 23 ≤ D₁ < 25, mas D₁ = 26 (e D₂ ≈ 23,4)."
+        },
+        {
+          "text": "4.",
+          "explanation": "Correta. O vértice tem x = −4,8/(2 × (−0,24)) = 10 e y = −0,24 × 100 + 48 = 24, logo D₁ = √(10² + 24²) = 26 ≥ 25. Para x = k = 15: y = −0,24 × 225 + 72 = 18, logo D₂ = √(15² + 18²) = √549 ≈ 23,4, que está em 23 ≤ D₂ < 25. Isso é o nível 4."
+        },
+        {
+          "text": "5.",
+          "explanation": "Exigiria D₂ ≥ 25, mas D₂ = √549 ≈ 23,4."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q154",
+      "source": "ENEM 2026 – Matemática, questão 154 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "Marcos possui recursos em uma aplicação que rende 1% ao mês a juros compostos. Quando o saldo dessa aplicação alcançar R$ 90 000,00, ele comprará um carro, cujas duas opções de pagamento são:\n\n- R$ 89 000,00, à vista, no ato da compra;\n- 3 parcelas mensais iguais, no valor de R$ 30 000,00 cada, sendo a primeira paga no ato da compra.\n\nO pagamento por esse carro será feito utilizando somente recursos provenientes dessa aplicação, que serão resgatados nos momentos apropriados e nas quantias necessárias. Ele escolherá a opção de pagamento na qual, 2 meses após a compra do carro, o saldo de sua aplicação seja o maior.\n\nAo final desses 2 meses, o saldo, em real, da aplicação de Marcos será",
+      "options": [
+        {
+          "text": "1 000,00.",
+          "explanation": "É o saldo logo após o pagamento à vista, antes de render nos 2 meses."
+        },
+        {
+          "text": "1 010,00.",
+          "explanation": "É o saldo após apenas 1 mês de rendimento (1 000 × 1,01)."
+        },
+        {
+          "text": "1 020,10.",
+          "explanation": "Correta. À vista: sobram 90 000 − 89 000 = 1 000, que rendem 2 meses: 1 000 × 1,01² = 1 020,10. Parcelado: 90 000 − 30 000 = 60 000; após 1 mês, 60 600 − 30 000 = 30 600; após o 2º mês, 30 906 − 30 000 = 906. Como 1 020,10 > 906, a melhor opção é a à vista."
+        },
+        {
+          "text": "1 509,00.",
+          "explanation": "Não resulta de nenhuma das duas opções de pagamento."
+        },
+        {
+          "text": "1 824,09.",
+          "explanation": "Não resulta de nenhuma das duas opções de pagamento."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-matematica-q155",
+      "source": "ENEM 2026 – Matemática, questão 155 (Inep)",
+      "kind": "Objective",
+      "subject": "funcoes-algebra",
+      "statement": "Depreciação é o processo de desvalorização de um bem patrimonial decorrente do uso ou desgaste natural ao longo do tempo. Um carro zero quilômetro é vendido por R$ 80 000,00 e, imediatamente após a venda, ao sair da concessionária, já desvaloriza 10%. A partir daí, há uma depreciação anual de 12%.\n\nQual expressão algébrica relaciona o valor V desse carro, em real, com o tempo de uso t, em ano?",
+      "options": [
+        {
+          "text": "V = 72 000 · 0,88ᵗ",
+          "explanation": "Correta. Ao sair da concessionária o valor é 80 000 × 0,90 = 72 000. Depois, a cada ano o valor é multiplicado por 1 − 0,12 = 0,88, o que dá V = 72 000 · 0,88ᵗ."
+        },
+        {
+          "text": "V = 72 000 · 0,12ᵗ",
+          "explanation": "Usa 0,12 como fator, mas 0,12 é a taxa de depreciação; o fator é 1 − 0,12 = 0,88."
+        },
+        {
+          "text": "V = 80 000 · 0,78ᵗ",
+          "explanation": "Soma as duas depreciações (10% + 12% = 22%) e as aplica de uma vez sobre 80 000, o que não representa a queda de 10% seguida de 12% ao ano."
+        },
+        {
+          "text": "V = 80 000 · 0,22ᵗ",
+          "explanation": "Usa 0,22 como fator e 80 000 como valor inicial; nenhum dos dois está certo."
+        },
+        {
+          "text": "V = 80 000 · 0,12ᵗ",
+          "explanation": "Usa a taxa 0,12 como fator e ignora a desvalorização inicial de 10%."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-matematica-q156",
+      "source": "ENEM 2026 – Matemática, questão 156 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "Um estudante de biologia aprendeu que o diâmetro médio da mitocôndria, organela responsável pela respiração celular, mede 0,75 micrômetro (1 micrômetro equivale à milionésima parte de um metro).\n\nDisponível em: https://brasilescola.uol.com.br. Acesso em: 9 nov. 2022 (adaptado).\n\nPara ter uma ideia do quão pequena é a mitocôndria, o estudante converteu a medida desse diâmetro para a unidade milímetro.\n\nA medida do diâmetro médio da mitocôndria, em milímetro, é",
+      "options": [
+        {
+          "text": "7,5 × 10⁻¹",
+          "explanation": "Equivale a 0,75 mm, ou seja, o valor numérico sem converter a unidade (micrômetro e milímetro diferem por um fator 1 000)."
+        },
+        {
+          "text": "7,5 × 10⁻²",
+          "explanation": "Equivale a 0,075 mm; a conversão exige dividir por 1 000, não por 10."
+        },
+        {
+          "text": "7,5 × 10⁻⁴",
+          "explanation": "Correta. 1 µm = 10⁻⁶ m = 10⁻³ mm. Logo 0,75 µm = 0,75 × 10⁻³ mm = 7,5 × 10⁻¹ × 10⁻³ = 7,5 × 10⁻⁴ mm."
+        },
+        {
+          "text": "7,5 × 10⁻⁵",
+          "explanation": "Equivale a 0,000075 mm, uma casa decimal a menos do que o correto."
+        },
+        {
+          "text": "7,5 × 10⁻⁷",
+          "explanation": "É o diâmetro em metros (7,5 × 10⁻⁷ m), não em milímetros."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-matematica-q157",
+      "source": "ENEM 2026 – Matemática, questão 157 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "No momento do Big Bang, o Universo passou por um crescimento enorme que durou menos de um trilionésimo de segundo. Para se ter uma ideia desse tempo, um trilionésimo é um número que pode ser representado por uma fração em que o numerador é 1 e o denominador é um número inteiro iniciado por 1 seguido apenas de zeros.\n\nDisponível em: http://super.abril.com.br. Acesso em: 16 out. 2015.\n\nRepresentando um trilionésimo por uma fração, quantos zeros após o 1 do denominador existem nessa fração?",
+      "options": [
+        {
+          "text": "9",
+          "explanation": "Um bilhão tem 9 zeros; um trilionésimo é bem menor que um bilionésimo."
+        },
+        {
+          "text": "11",
+          "explanation": "Seria 1/10¹¹ = 10 trilionésimos; um trilionésimo exige um zero a mais."
+        },
+        {
+          "text": "12",
+          "explanation": "Correta. Trilhão = 10¹², então um trilionésimo é 1/10¹² = 1/1 000 000 000 000, com 12 zeros após o 1."
+        },
+        {
+          "text": "14",
+          "explanation": "É 10¹⁴, cem vezes menor que um trilionésimo."
+        },
+        {
+          "text": "15",
+          "explanation": "É 10¹⁵, mil vezes menor que um trilionésimo."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-matematica-q158",
+      "source": "ENEM 2026 – Matemática, questão 158 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "Cinco candidatos, C₁, C₂, C₃, C₄ e C₅, foram selecionados para ocupar vagas para estagiários em uma empresa. Cada um deles foi entrevistado pelos diretores D₁, D₂, D₃, D₄ e D₅, dos cinco departamentos em que serão alocados. Nas entrevistas, os diretores atribuíram notas de 0 a 5 a cada entrevistado. As notas nessas entrevistas estão dispostas em linhas e colunas, conforme a imagem, na qual a nota posicionada na linha i e na coluna j representa a nota recebida pelo candidato Cᵢ, atribuída pelo diretor Dⱼ. Por exemplo, a nota 4 circulada, que está na segunda linha e na quarta coluna, corresponde à nota atribuída ao candidato C₂ pelo diretor D₄.\n\n![Tabela 5 por 5 de notas, com linhas para os candidatos C1 a C5 e colunas para os diretores D1 a D5. Linha 1: 3, 4, 0, 5, 1. Linha 2: 2, 3, 2, 4, 3 (o 4 da quarta coluna está circulado). Linha 3: 4, 3, 1, 0, 2. Linha 4: 1, 2, 2, 2, 4. Linha 5: 0, 2, 3, 3, 5. A quarta coluna está destacada como notas atribuídas pelo diretor D4 e a segunda linha como notas recebidas pelo candidato C2](img/enem/2026/matematica/q158-1.png)\n\nAo final das entrevistas, o diretor D₁ escolherá como estagiário o candidato a quem atribuiu a maior nota; em seguida, o diretor D₂ escolherá como estagiário, dentre os restantes, aquele a quem atribuiu a maior nota; e assim sucessivamente.\n\nO candidato a ser escolhido pelo diretor D₅ é o",
+      "options": [
+        {
+          "text": "C₁.",
+          "explanation": "C₁ é escolhido pelo diretor D₂, que dá a ele a nota 4, a maior entre os restantes."
+        },
+        {
+          "text": "C₂.",
+          "explanation": "C₂ é escolhido pelo diretor D₄ (nota 4, contra 2 de C₄)."
+        },
+        {
+          "text": "C₃.",
+          "explanation": "C₃ é escolhido logo pelo diretor D₁, que lhe deu a maior nota da coluna 1 (4)."
+        },
+        {
+          "text": "C₄.",
+          "explanation": "Correta. Coluna 1 (D₁): maior nota 4, de C₃. Coluna 2 (D₂), sem C₃: 4, de C₁. Coluna 3 (D₃), sem C₃ e C₁: 3, de C₅. Coluna 4 (D₄), sem esses: 4, de C₂. Sobra C₄ para D₅."
+        },
+        {
+          "text": "C₅.",
+          "explanation": "C₅ é escolhido pelo diretor D₃, que lhe deu 3, a maior nota entre os candidatos restantes."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q159",
+      "source": "ENEM 2026 – Matemática, questão 159 (Inep)",
+      "kind": "Objective",
+      "subject": "funcoes-algebra",
+      "statement": "Uma loja de roupas femininas vende apenas blusas e vestidos. O lucro é de R$ 10,00 em cada blusa e de R$ 30,00 em cada vestido, se estes forem comprados com dinheiro em espécie. Contudo, o lucro é 10% menor em cada peça que for comprada utilizando-se um cartão de crédito para o pagamento. Neste mês a loja conseguiu vender um total de 1 800 peças, sendo que todas as blusas e apenas um terço dos vestidos vendidos foram pagos com dinheiro.\n\nSe x é a quantidade de blusas vendidas, a expressão que representa o lucro total obtido com as vendas do referido mês é",
+      "options": [
+        {
+          "text": "21 600 − 2x",
+          "explanation": "Não resulta de somar o lucro das blusas e dos vestidos com as condições de pagamento do enunciado."
+        },
+        {
+          "text": "48 600 − 18x",
+          "explanation": "Não resulta da soma dos lucros; o coeficiente de x e o termo constante estão ambos incorretos."
+        },
+        {
+          "text": "50 400 − 18x",
+          "explanation": "Correta. Há 1 800 − x vestidos: 1/3 pago em dinheiro (lucro 30) e 2/3 no cartão (lucro 30 × 0,9 = 27). Lucro dos vestidos: 10(1 800 − x) + 18(1 800 − x) = 28(1 800 − x). Mais as blusas, 10x: 50 400 − 28x + 10x = 50 400 − 18x."
+        },
+        {
+          "text": "52 200 − 19x",
+          "explanation": "Usa um lucro médio de R$ 29,00 por vestido, o que não corresponde à divisão 1/3 e 2/3 do enunciado."
+        },
+        {
+          "text": "54 000 − 20x",
+          "explanation": "Considera todos os vestidos a R$ 30,00 de lucro, ignorando a redução de 10% no cartão."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-matematica-q160",
+      "source": "ENEM 2026 – Matemática, questão 160 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Um agricultor possui um terreno plano formado por 4 canteiros, 3 em formato retangular, semelhantes entre si, e 1 em formato triangular, delimitado pelos 3 primeiros, conforme figura.\n\n![Terreno com quatro canteiros: um triângulo retângulo cercado por três retângulos construídos sobre seus lados. O canteiro I (verde-claro, inclinado) está sobre a hipotenusa, e seu maior lado mede 10 m. O canteiro II (amarelo) está embaixo, sobre o cateto horizontal, com lado de 8 m. O canteiro III (verde-escuro) está à esquerda, sobre o cateto vertical](img/enem/2026/matematica/q160-1.png)\n\nOs maiores lados dos canteiros I e II medem 10 m e 8 m, respectivamente, e a área do canteiro I mede 80 m².\n\nQual é a diferença entre as medidas das áreas, em metro quadrado, dos canteiros II e III?",
+      "options": [
+        {
+          "text": "16,00",
+          "explanation": "Não é a diferença entre as áreas dos canteiros II (51,2 m²) e III (28,8 m²)."
+        },
+        {
+          "text": "17,92",
+          "explanation": "Não é a diferença entre as áreas dos canteiros II (51,2 m²) e III (28,8 m²)."
+        },
+        {
+          "text": "20,00",
+          "explanation": "Não é a diferença entre as áreas dos canteiros II (51,2 m²) e III (28,8 m²)."
+        },
+        {
+          "text": "22,40",
+          "explanation": "Correta. O canteiro I tem área 80 e maior lado 10, então o outro lado mede 8 e a razão entre lados é 8/10 = 0,8. O triângulo tem hipotenusa 10 e um cateto 8, logo o outro cateto é 6. Canteiro II: lados 8 e 0,8 × 8 = 6,4, área 51,2. Canteiro III: o lado de 6 m é o maior, e o outro é 0,8 × 6 = 4,8, área 28,8. Diferença: 51,2 − 28,8 = 22,4."
+        },
+        {
+          "text": "28,00",
+          "explanation": "Não é a diferença entre as áreas dos canteiros II (51,2 m²) e III (28,8 m²); 28 é próximo da área de III."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q161",
+      "source": "ENEM 2026 – Matemática, questão 161 (Inep)",
+      "kind": "Objective",
+      "subject": "estatistica-probabilidade",
+      "statement": "A diretora de uma creche coletou, das cadernetas de vacinação de cinco crianças, a informação sobre o número de doses de vacinas aplicadas nos primeiros quatro semestres de vida. A seguir são apresentadas as sequências das quantidades de doses que cada criança recebeu no 1º, 2º, 3º e 4º semestres, respectivamente:\n\n- criança I: 10, 5, 5, 5;\n- criança II: 12, 3, 5, 5;\n- criança III: 13, 4, 5, 4;\n- criança IV: 11, 5, 5, 3;\n- criança V: 13, 3, 7, 3.\n\nA diretora fará uma reunião com os pais das crianças dessa creche com o objetivo de conscientizá-los da importância de completarem as doses de vacinas que faltam. Para ilustrar a importância desse assunto, ela escolherá os dados de uma dessas cinco cadernetas para apresentar na reunião. Serão escolhidos os dados da caderneta de vacinação que apresentar a menor média semestral das quantidades de doses de vacinas aplicadas nos primeiros quatro semestres de vida dessas crianças.\n\nA caderneta que contém os dados a serem escolhidos pela diretora para a reunião é a da criança",
+      "options": [
+        {
+          "text": "I.",
+          "explanation": "Soma 25 doses (média 6,25), mais que a criança IV."
+        },
+        {
+          "text": "II.",
+          "explanation": "Soma 25 doses (média 6,25), mais que a criança IV."
+        },
+        {
+          "text": "III.",
+          "explanation": "Soma 26 doses, média 26/4 = 6,5, maior que a da criança IV (6)."
+        },
+        {
+          "text": "IV.",
+          "explanation": "Correta. As somas são: I = 25, II = 25, III = 26, IV = 24, V = 26. Como todas têm 4 semestres, a menor média (24/4 = 6) é a da criança IV."
+        },
+        {
+          "text": "V.",
+          "explanation": "Soma 26 doses (média 6,5), a maior junto com a III."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q162",
+      "source": "ENEM 2026 – Matemática, questão 162 (Inep)",
+      "kind": "Objective",
+      "subject": "funcoes-algebra",
+      "statement": "A Carga Tributária Bruta (CTB) é um índice utilizado por agências de pesquisas econômicas para orientar possíveis investidores. O gráfico ilustra os valores percentuais da CTB de um país em função do tempo t, em ano, sendo que t = 0 corresponde a 2021, t = 1 a 2022, t = 2 a 2023, e assim sucessivamente.\n\n![Gráfico de pontos da CTB em porcentagem (eixo de 29,5 a 32,5) em função do tempo t em ano (eixo de 0 a 5). Há três pontos: (0; 30,0), (1; 31,5) e (2; 32,0)](img/enem/2026/matematica/q162-1.png)\n\nCom base nesses dados, uma agência fez uma extrapolação para estimar o valor percentual da CTB para 2026, considerando que esse índice varia segundo uma função quadrática.\n\nO valor percentual da CTB estimado para 2026, obtido por essa agência, foi",
+      "options": [
+        {
+          "text": "25,5.",
+          "explanation": "Não resulta da função quadrática que passa pelos três pontos."
+        },
+        {
+          "text": "27,5.",
+          "explanation": "Correta. Com f(t) = at² + bt + c: f(0) = 30 dá c = 30; f(1) = 31,5 dá a + b = 1,5; f(2) = 32 dá 4a + 2b = 2. Resolvendo, a = −0,5 e b = 2. Para 2026, t = 5: f(5) = −0,5 × 25 + 2 × 5 + 30 = 27,5."
+        },
+        {
+          "text": "30,0.",
+          "explanation": "É o valor de t = 4 (2025), e não de 2026 (t = 5)."
+        },
+        {
+          "text": "33,5.",
+          "explanation": "Não resulta da função quadrática; a parábola tem concavidade para baixo e o valor em t = 5 já é menor que o de t = 4."
+        },
+        {
+          "text": "35,0.",
+          "explanation": "Resultaria de uma tendência crescente, mas a função quadrática tem máximo em t = 2 e depois decresce."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-matematica-q163",
+      "source": "ENEM 2026 – Matemática, questão 163 (Inep)",
+      "kind": "Objective",
+      "subject": "funcoes-algebra",
+      "statement": "Uma padaria vende pizzas de calabresa e de frango. Há 3 funcionários nessa padaria: Ana, Carla e José. No sábado, Ana vendeu 6 pizzas de calabresa e 15 de frango, tendo recebido 780 reais por essas vendas; Carla vendeu 5 pizzas de calabresa e 8 de frango, pelas quais recebeu 470 reais; e José vendeu 4 pizzas de calabresa, porém não anotou a quantidade de pizzas de frango que vendeu, mas sabe que recebeu um total de 520 reais pela venda de pizzas.\n\nQual a quantidade total de pizzas que José vendeu nesse sábado?",
+      "options": [
+        {
+          "text": "4",
+          "explanation": "É só a quantidade de pizzas de calabresa que José vendeu."
+        },
+        {
+          "text": "5",
+          "explanation": "Não resulta do cálculo: José vendeu 10 pizzas de frango, além das 4 de calabresa."
+        },
+        {
+          "text": "13",
+          "explanation": "É 520/40: trata todas as pizzas dele como se fossem de frango."
+        },
+        {
+          "text": "14",
+          "explanation": "Correta. Com c e f os preços: 6c + 15f = 780 (ou 2c + 5f = 260) e 5c + 8f = 470. Resolvendo, f = 40 e c = 30. José: 4 × 30 = 120, restam 520 − 120 = 400, ou 400/40 = 10 pizzas de frango. Total: 4 + 10 = 14."
+        },
+        {
+          "text": "18",
+          "explanation": "Não resulta do cálculo; o total é 4 pizzas de calabresa mais 10 de frango."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q164",
+      "source": "ENEM 2026 – Matemática, questão 164 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Em um tipo de mesa de bilhar, sem caçapas, cujo tampo tem o formato de um quadrado com 206 cm de lado e as bolas têm 3 cm de raio, um jogador precisa dar uma tacada na bola branca e fazê-la acertar a bola amarela, sem tocar em outra bola. Para isso, ele considerou uma trajetória poligonal que a bola branca poderia percorrer, rebatendo em três lados distintos da mesa, antes de acertar a bola amarela, conforme indicado na figura, apresentada fora de escala.\n\n![Mesa de bilhar quadrada de 206 cm de lado, vista de cima, com um taco no canto superior esquerdo. A bola branca está a 103 cm do lado esquerdo e 63 cm abaixo do lado superior; a bola amarela está encostada no lado superior, na mesma vertical da branca (distância de 103 cm até o lado direito). O trajeto pontilhado vai da bola branca ao lado direito, ao lado inferior, ao lado esquerdo e à bola amarela, com ângulos iguais em cada rebatida (alfa, beta e gama). d é a distância, medida na vertical, do ponto de rebatida no lado direito até o lado inferior](img/enem/2026/matematica/q164-1.png)\n\nQual deve ser a distância d, em centímetro, indicada na figura, para que a bola branca consiga acertar a bola amarela ao percorrer a trajetória considerada pelo jogador?",
+      "options": [
+        {
+          "text": "40",
+          "explanation": "Não decorre da reflexão da trajetória no quadrado de 200 cm dos centros das bolas."
+        },
+        {
+          "text": "55",
+          "explanation": "Seria a distância medida só no quadrado dos centros (200 cm), sem somar os 3 cm entre esse quadrado e a borda inferior do tampo."
+        },
+        {
+          "text": "58",
+          "explanation": "Correta. Os centros das bolas se movem num quadrado de 206 − 2 × 3 = 200 cm de lado. Com a origem no canto superior esquerdo desse quadrado, a branca está em (100, 60) e a amarela em (100, 0). Refletindo a amarela, na ordem inversa da trajetória, nas paredes esquerda, inferior e direita, ela vai a (500, 400); a trajetória vira a reta de (100, 60) a (500, 400), de inclinação 340/400 = 0,85. Na parede direita (x = 200) a altura é 60 + 0,85 × 100 = 145, a 200 − 145 = 55 cm do fundo no quadrado dos centros. Como o tampo tem mais 3 cm abaixo, a distância d até a borda inferior do tampo, na figura, é 55 + 3 = 58 cm."
+        },
+        {
+          "text": "61",
+          "explanation": "Não decorre da reflexão da trajetória no quadrado de 200 cm dos centros das bolas."
+        },
+        {
+          "text": "70",
+          "explanation": "Não decorre da reflexão da trajetória no quadrado de 200 cm dos centros das bolas."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-matematica-q165",
+      "source": "ENEM 2026 – Matemática, questão 165 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Uma equipe de estudantes de engenharia decidiu construir um modelo experimental de um foguete. Esse modelo tem internamente um compartimento na forma de cilindro circular reto, que deve ser protegido externamente com uma manta, formando um novo cilindro circular reto com mesma altura, como indicado na figura.\n\n![Cilindro azul de 100 cm de altura e raio de 10 cm (a medida de 10 cm vai do centro da base até a borda), envolvido por uma manta cinza cuja espessura está indicada na lateral por uma seta curva](img/enem/2026/matematica/q165-1.png)\n\nEssa equipe tem duas opções de material para a manta, cujas espessuras e preços estão apresentados no quadro.\n\n```\nMaterial  Espessura da manta (cm)  Preço (a cada 1 000 cm³)\nI         1,0                      R$ 26,00\nII        2,0                      R$ 12,00\n```\n\nUtilize 3 como aproximação para π.\n\nA equipe terá menor custo na compra da manta cilíndrica se optar pelo material",
+      "options": [
+        {
+          "text": "I, apenas por apresentar a menor espessura.",
+          "explanation": "Menor espessura não basta: o custo depende do volume da manta e do preço por volume."
+        },
+        {
+          "text": "I, pois apresenta um custo inferior ao do material II em R$ 6,60.",
+          "explanation": "O material I não é o mais barato: custa R$ 163,80 contra R$ 158,40 do II."
+        },
+        {
+          "text": "II, apenas por apresentar o menor preço por centímetro cúbico.",
+          "explanation": "O menor preço por volume não garante o menor custo; é preciso comparar com o volume, que é maior para o material II. Aqui ele ainda é o mais barato, mas a justificativa correta é o custo total."
+        },
+        {
+          "text": "II, pois apresenta um custo inferior ao do material I em R$ 2,00.",
+          "explanation": "A diferença entre os custos é 163,80 − 158,40 = R$ 5,40, e não R$ 2,00."
+        },
+        {
+          "text": "II, pois apresenta um custo inferior ao do material I em R$ 5,40.",
+          "explanation": "Correta. O raio interno é 10 cm e a altura 100 cm. Material I (raio externo 11): volume = 3 × (11² − 10²) × 100 = 6 300 cm³, custo 6,3 × 26 = R$ 163,80. Material II (raio externo 12): volume = 3 × (12² − 10²) × 100 = 13 200 cm³, custo 13,2 × 12 = R$ 158,40. A diferença é 163,80 − 158,40 = R$ 5,40."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-matematica-q166",
+      "source": "ENEM 2026 – Matemática, questão 166 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Uma arquiteta elaborou um projeto para a construção de uma escola, cuja planta baixa está apresentada sobre uma malha quadriculada, conforme figura.\n\n![Planta baixa de uma escola sobre malha quadriculada, na escala 1 : 80; cada quadrado da malha tem 10 cm de lado no desenho. À esquerda ficam a biblioteca (rosa) e, abaixo dela, o refeitório (amarelo), um retângulo de 1 quadrado de largura por 2 de altura. Ao centro estão o auditório (azul), o centro de convivência e as salas de aula (cinza); à direita, a quadra; no alto, o bosque](img/enem/2026/matematica/q166-1.png)\n\nPor questões orçamentárias, a direção dessa escola solicitou que o projeto fosse modificado, reduzindo em 25% a área real do refeitório, que se encontra em destaque, de cor amarela, na figura.\n\nApós a reelaboração do projeto, a medida da área real do refeitório, em metro quadrado, será",
+      "options": [
+        {
+          "text": "160.",
+          "explanation": "É 128 × 1,25: um aumento de 25%, em vez de redução."
+        },
+        {
+          "text": "150.",
+          "explanation": "Não resulta de reduzir 25% da área real do refeitório."
+        },
+        {
+          "text": "120.",
+          "explanation": "Não resulta de reduzir 25% da área real do refeitório."
+        },
+        {
+          "text": "96.",
+          "explanation": "Correta. Na escala 1 : 80, 10 cm no desenho são 800 cm = 8 m. O refeitório ocupa 1 × 2 quadrados: 8 m × 16 m = 128 m². Reduzindo 25%: 128 × 0,75 = 96 m²."
+        },
+        {
+          "text": "72.",
+          "explanation": "É 96 × 0,75, a redução de 25% aplicada duas vezes."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q167",
+      "source": "ENEM 2026 – Matemática, questão 167 (Inep)",
+      "kind": "Objective",
+      "subject": "estatistica-probabilidade",
+      "statement": "No Brasil, datas são registradas no formato DD/MM, em que os primeiros dois dígitos codificam o dia do mês, e os dois seguintes, o mês do ano. Em alguns países, esses registros se dão no formato MM/DD, no qual se indica primeiro o mês do ano e depois o dia do mês. Por exemplo, a data 9 de maio é registrada, no Brasil, no formato 09/05, enquanto em alguns países, essa mesma data é registrada no formato 05/09.\n\nUm aplicativo gerará aleatoriamente uma data (dia e mês) de um ano não bissexto.\n\nQual é a probabilidade de que a data gerada tenha o mesmo registro nos dois formatos considerados?",
+      "options": [
+        {
+          "text": "12/365",
+          "explanation": "Correta. O registro é igual nos dois formatos só quando dia = mês (01/01, 02/02, ..., 12/12): são 12 datas favoráveis entre 365 possíveis."
+        },
+        {
+          "text": "30/365",
+          "explanation": "Contaria os 30 dias de um mês; só uma data por mês tem dia igual ao mês."
+        },
+        {
+          "text": "144/365",
+          "explanation": "É 12 × 12 = 144, que seria o número de pares (dia, mês) com dia de 1 a 12 e não só os iguais."
+        },
+        {
+          "text": "1/12",
+          "explanation": "É 1/12, probabilidade de acertar o mês, que ignora que o espaço amostral é de 365 datas."
+        },
+        {
+          "text": "12/30",
+          "explanation": "Usa 30 como total de datas, mas o ano tem 365 dias."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-matematica-q168",
+      "source": "ENEM 2026 – Matemática, questão 168 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Um jogo envolve blocos retangulares congruentes empilhados. A figura representa a configuração do empilhamento em uma etapa do jogo, de forma que uma das faces de cada bloco está paralela ao plano α, que é perpendicular ao plano β da base. Faces verticais de mesma cor estão em um mesmo plano.\n\n![Empilhamento em perspectiva de blocos retangulares sobre o plano azul horizontal β, com o plano vertical α ao fundo, à esquerda. Na base há dois blocos separados por um vão; acima deles vêm camadas com blocos deslocados lateralmente, formando uma torre irregular](img/enem/2026/matematica/q168-1.png)\n\nA figura que representa a projeção ortogonal desse empilhamento sobre o plano α é",
+      "options": [
+        {
+          "text": "![Alternativa A: silhueta cinza de blocos, projeção ortogonal do empilhamento](img/enem/2026/matematica/q168-a.png)",
+          "explanation": "Não corresponde à silhueta do empilhamento vista de frente (perpendicular a α): o vão da base e o deslocamento das camadas superiores não batem com a figura."
+        },
+        {
+          "text": "![Alternativa B: silhueta cinza de blocos, projeção ortogonal do empilhamento](img/enem/2026/matematica/q168-b.png)",
+          "explanation": "Não corresponde à silhueta do empilhamento vista de frente: o vão e os recortes laterais não coincidem com os da torre."
+        },
+        {
+          "text": "![Alternativa C: silhueta cinza de blocos, projeção ortogonal do empilhamento](img/enem/2026/matematica/q168-c.png)",
+          "explanation": "Não corresponde à silhueta do empilhamento vista de frente: falta o estreitamento da torre acima das duas colunas da base."
+        },
+        {
+          "text": "![Alternativa D: silhueta cinza de blocos, projeção ortogonal do empilhamento](img/enem/2026/matematica/q168-d.png)",
+          "explanation": "Tem o vão entre as colunas da base, mas as camadas acima têm largura e deslocamento diferentes dos da torre."
+        },
+        {
+          "text": "![Alternativa E: silhueta cinza de blocos, projeção ortogonal do empilhamento](img/enem/2026/matematica/q168-e.png)",
+          "explanation": "Correta. Vista de frente (perpendicular a α), a base tem duas colunas separadas por um vão, acima delas há um estreitamento, e as camadas superiores se alargam e se deslocam lateralmente, como no empilhamento da figura; a silhueta E reúne esses elementos."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-matematica-q169",
+      "source": "ENEM 2026 – Matemática, questão 169 (Inep)",
+      "kind": "Objective",
+      "subject": "estatistica-probabilidade",
+      "statement": "Um teste, composto por 5 questões de múltipla escolha, com 5 alternativas de resposta por questão, valendo 1 ponto cada questão, foi aplicado a candidatos de um concurso. Esses candidatos foram classificados em 6 grupos, de acordo com suas notas nesse teste.\n\n- N0: candidatos com nota 0.\n- N1: candidatos com nota 1.\n- N2: candidatos com nota 2.\n- N3: candidatos com nota 3.\n- N4: candidatos com nota 4.\n- N5: candidatos com nota 5.\n\nTodos os candidatos marcaram uma única alternativa de resposta em cada questão.\n\nNo Gráfico 1, estão descritas as porcentagens com que cada grupo marcou cada alternativa de resposta na questão 1, ficando ausentes as informações dos percentuais dos grupos N4 e N5, que marcaram a alternativa D.\n\nGráfico 1 – Porcentagens de escolhas de alternativas na questão 1, por grupo\n\n![Gráfico de linhas com a porcentagem de cada grupo (N0 a N5) que marcou cada alternativa da questão 1. N0: A 30%, B 20%, C 25%, D 0%, E 25%. N1: A 20%, B 25%, C 30%, D 10%, E 15%. N2: A 15%, B 20%, C 25%, D 20%, E 20%. N3: A 20%, B 15%, C 30%, D 25%, E 10%. N4: A 0%, B 5%, C 20%, E 15% (D ausente). N5: todas em 0%, exceto D, ausente](img/enem/2026/matematica/q169-1.png)\n\nNo Gráfico 2, está apresentada a distribuição dos candidatos por grupo.\n\nGráfico 2 – Distribuição dos candidatos por grupo\n\n![Gráfico de semicírculo com a distribuição dos candidatos por grupo: N0 20%, N1 15%, N2 15%, N3 30%, N4 10% e N5 10%](img/enem/2026/matematica/q169-2.png)\n\nQual é o percentual de candidatos que acertou a questão 1?",
+      "options": [
+        {
+          "text": "10%",
+          "explanation": "É a parcela do grupo N5 (10%), que acertou, mas outros grupos também acertaram a questão 1."
+        },
+        {
+          "text": "12%",
+          "explanation": "Não resulta da soma ponderada dos acertos por grupo."
+        },
+        {
+          "text": "16%",
+          "explanation": "Não resulta da soma ponderada dos acertos por grupo."
+        },
+        {
+          "text": "25%",
+          "explanation": "É a porcentagem do grupo N3 que marcou D (25%), sem ponderar pelo tamanho dos grupos."
+        },
+        {
+          "text": "28%",
+          "explanation": "Correta. A alternativa certa é a D (todo o grupo N5, que acertou as 5 questões, a marcou, e o grupo N0 não a marcou). No grupo N4, D = 100% − (0 + 5 + 20 + 15) = 60%; no N5, D = 100%. Ponderando pelo tamanho dos grupos: 0,15 × 10% + 0,15 × 20% + 0,30 × 25% + 0,10 × 60% + 0,10 × 100% = 1,5 + 3 + 7,5 + 6 + 10 = 28%."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-matematica-q170",
+      "source": "ENEM 2026 – Matemática, questão 170 (Inep)",
+      "kind": "Objective",
+      "subject": "estatistica-probabilidade",
+      "statement": "A matemática britânica Hannah Fry explica o falso paradoxo de pessoas com a mesma nota média de atratividade em sites de relacionamento terem diferentes graus de popularidade. Segundo Fry, a popularidade de um usuário desse tipo de site não está relacionada apenas à sua nota média de atratividade, mas também à dispersão das notas. Quanto maior o desvio padrão de suas notas, maior é a sua popularidade. Essas notas podem ser:\n\n![Escala de notas de atratividade: −1 (se te acharam muito desinteressante), −0,5 (desinteressante), 0 (indiferente), 0,5 (interessante) e 1 (muito interessante), cada uma com um rosto correspondente](img/enem/2026/matematica/q170-1.png)\n\nDisponível em: www.ted.com. Acesso em: 16 maio 2015 (adaptado).\n\nOs gráficos a seguir apresentam as frequências relativas (variando de 0 a 1) de notas de atratividade dadas a 5 usuários de um site de relacionamento.\n\n![Cinco gráficos de barras com a frequência relativa das notas −1, −0,5, 0, 0,5 e 1. Usuário 1: frequência 1,0 na nota 0. Usuário 2: 0,5 na nota −1 e 0,5 na nota 1. Usuário 3: 0,2 em cada uma das cinco notas. Usuário 4: 0,1; 0,2; 0,4; 0,2; 0,1. Usuário 5: 0,3; 0,15; 0,1; 0,15; 0,3](img/enem/2026/matematica/q170-2.png)\n\nSegundo o critério apresentado por Hannah Fry, o usuário com maior popularidade é o",
+      "options": [
+        {
+          "text": "1.",
+          "explanation": "Todas as notas são 0, então o desvio padrão é 0, o menor possível."
+        },
+        {
+          "text": "2.",
+          "explanation": "Correta. Todos os usuários têm média 0. As variâncias são: usuário 1, 0; usuário 2, 0,5 × 1 + 0,5 × 1 = 1; usuário 3, 0,2 × (1 + 0,25 + 0 + 0,25 + 1) = 0,5; usuário 4, 0,2 × 1 + 0,4 × 0,25 = 0,3; usuário 5, 0,6 × 1 + 0,3 × 0,25 = 0,675. A maior é a do usuário 2, que tem o maior desvio padrão."
+        },
+        {
+          "text": "3.",
+          "explanation": "A variância é 0,5, menor que a do usuário 2 (1)."
+        },
+        {
+          "text": "4.",
+          "explanation": "A variância é 0,3, a menor depois da do usuário 1."
+        },
+        {
+          "text": "5.",
+          "explanation": "A variância é 0,675, menor que a do usuário 2, cujas notas se concentram nos extremos (1)."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-matematica-q171",
+      "source": "ENEM 2026 – Matemática, questão 171 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "O tampo de uma mesa tem o formato da região de cor amarela na figura. Essa região é obtida pela intersecção de três círculos com centros nos pontos A, B e C, respectivamente, e raios de medidas iguais a 1,20 m.\n\n![Três círculos de raio 1,20 m, tracejados, com centros nos vértices A, B e C de um triângulo equilátero; a região amarela é a intersecção dos três e tem a forma de um triângulo com os lados curvos, com vértices em A, B e C](img/enem/2026/matematica/q171-1.png)\n\nPara cobrir essa mesa, pretende-se comprar uma toalha, com a menor área possível, que cubra o tampo e o exceda em pelo menos 20 cm ao longo de todo o seu contorno.\n\nEm uma loja há cinco modelos de toalhas:\n\nI. círculo com diâmetro de medida 1,60 m;\nII. círculo com diâmetro de medida 1,76 m;\nIII. quadrado com lados de medida 1,60 m;\nIV. quadrado com lados de medida 1,76 m;\nV. triângulo equilátero com lados de medida 1,60 m.\n\nUtilize 1,7 como aproximação para √3.\n\nO modelo a ser comprado é o",
+      "options": [
+        {
+          "text": "I.",
+          "explanation": "O círculo de 1,60 m de diâmetro não cobre os vértices do tampo com a folga de 20 cm: a distância do centro a cada vértice, mais 0,20 m, já excede 0,80 m."
+        },
+        {
+          "text": "II.",
+          "explanation": "Correta. O triângulo ABC é equilátero de lado 1,20; a distância do centro a cada vértice é 1,20/√3 = 1,20 × √3/3 ≈ 1,20 × 1,7/3 = 0,68 m. Com 0,20 m de folga: 0,88 m de raio, isto é, 1,76 m de diâmetro. Esse círculo cobre o tampo com a folga exigida e tem área menor que as demais toalhas que também cobrem (≈ 2,4 m², contra 2,56 m² do quadrado de 1,60 m)."
+        },
+        {
+          "text": "III.",
+          "explanation": "O quadrado de 1,60 m também cobriria o tampo com a folga (o conjunto tem largura constante de 1,60 m), mas sua área (2,56 m²) é maior que a do círculo de 1,76 m (cerca de 2,4 m²)."
+        },
+        {
+          "text": "IV.",
+          "explanation": "Cobre, mas tem área 1,76² ≈ 3,10 m², maior que a do círculo II."
+        },
+        {
+          "text": "V.",
+          "explanation": "A altura desse triângulo (cerca de 1,4 m) é menor que a largura de 1,60 m que o tampo com a folga exige, então ele não cobre."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-matematica-q172",
+      "source": "ENEM 2026 – Matemática, questão 172 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "O volume de água armazenado em um reservatório é dado pela soma do volume útil com o volume de reserva técnica. O volume de reserva técnica só pode ser utilizado após a água do volume útil acabar.\n\nDisponível em: www2.sabesp.com.br. Acesso em: 2 dez. 2017 (adaptado).\n\nEm determinado momento, o reservatório de uma cidade conta com um volume útil de 480 milhões de metros cúbicos e um volume de reserva técnica de 30 milhões de metros cúbicos. Ao se calcular o consumo médio diário de água, concluiu-se que, em um cenário em que o reservatório não seja reabastecido, todo o volume de água armazenado no reservatório seria utilizado em um período de 30 dias. Considerando-se esse cenário, estabeleceu-se a necessidade de redução do volume médio diário de água fornecida atualmente de modo que, ao final desse período de 30 dias, ainda restasse 25% do volume útil no reservatório, além do volume de reserva técnica.\n\nQual deve ser a redução do volume médio diário de água fornecida, em milhão de metros cúbicos, para atender ao que foi estabelecido?",
+      "options": [
+        {
+          "text": "5,25",
+          "explanation": "Não resulta do cálculo do consumo diário atual (17) menos o novo (12)."
+        },
+        {
+          "text": "5,00",
+          "explanation": "Correta. O volume total é 480 + 30 = 510, consumido em 30 dias: 17 milhões por dia. Ao fim, devem sobrar 25% de 480 = 120 do volume útil mais 30 da reserva, ou seja, 150. Consumo permitido: 510 − 150 = 360 em 30 dias, 12 por dia. Redução: 17 − 12 = 5."
+        },
+        {
+          "text": "4,25",
+          "explanation": "É 25% do consumo diário atual (17 × 0,25), que mistura a porcentagem do volume útil com o consumo."
+        },
+        {
+          "text": "4,00",
+          "explanation": "É 16 − 12: usa como consumo atual só o volume útil (480/30 = 16) e esquece que a reserva técnica também entra nos 30 dias."
+        },
+        {
+          "text": "3,00",
+          "explanation": "Não resulta do cálculo do consumo diário atual (17) menos o novo (12)."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-matematica-q173",
+      "source": "ENEM 2026 – Matemática, questão 173 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Um pai pretende pintar as quatro paredes e o teto do quarto de sua filha, o qual tem a forma de paralelepípedo reto retângulo, com uma porta e duas janelas de formato retangular. A porta tem dimensões de 1 m por 2,20 m; e as janelas, de 1,5 m por 1 m cada. Ele contrata um pintor e informa que a área a ser pintada mede 41,7 m². O pintor pede detalhes do quarto, e o pai informa as medidas da porta e das janelas, que não serão pintadas. Quanto às dimensões do quarto, a medida da altura é 2,8 m e a da largura é 3 m, mas o pai não se recorda da medida do comprimento do quarto.\n\nA medida do comprimento do quarto, em metro, é",
+      "options": [
+        {
+          "text": "2,8.",
+          "explanation": "Resulta de esquecer de descontar a porta e as janelas ou de errar a área do teto; não satisfaz a equação."
+        },
+        {
+          "text": "3,5.",
+          "explanation": "Correta. Com comprimento c: paredes 2 × (3 + c) × 2,8 = 16,8 + 5,6c; teto 3c. Aberturas: 1 × 2,2 + 2 × 1,5 × 1 = 5,2. Então 16,8 + 5,6c + 3c − 5,2 = 41,7, ou 8,6c = 30,1, c = 3,5."
+        },
+        {
+          "text": "4,4.",
+          "explanation": "Não satisfaz a equação 8,6c + 11,6 = 41,7."
+        },
+        {
+          "text": "5,1.",
+          "explanation": "Não satisfaz a equação 8,6c + 11,6 = 41,7."
+        },
+        {
+          "text": "5,3.",
+          "explanation": "Valor próximo do que se obtém esquecendo o teto (c ≈ 5,4); não satisfaz a equação do problema."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-matematica-q174",
+      "source": "ENEM 2026 – Matemática, questão 174 (Inep)",
+      "kind": "Objective",
+      "subject": "funcoes-algebra",
+      "statement": "O gráfico registra, sobre uma malha quadriculada, as quantidades de unidades habitacionais vendidas em um município, nos dois primeiros meses do ano, e a curva que fornece a estimativa E da quantidade de unidades vendidas nesse município, para o segundo semestre do mesmo ano, descrita pela função\n\nE(n) = 1 500 + 2 000 × log₁₀ (1 + n), com 6 ≤ n ≤ 12,\n\nsendo n o número que identifica o mês. Por exemplo, a estimativa da quantidade de unidades vendidas ao longo do mês de agosto é E(8) = 1 500 + 2 000 × log₁₀ (1 + 8).\n\n![Gráfico sobre malha quadriculada: no eixo horizontal estão os meses (0 a 12) e no vertical a quantidade de unidades habitacionais, com o valor 3 500 marcado sete linhas da malha acima do zero (cada linha vale 500). Duas barras azuis mostram as vendas: janeiro com 4 linhas de altura (2 000) e fevereiro com 6 linhas (3 000). Uma curva vermelha crescente, de n = 6 a n = 12, passa pelo ponto (9; 3 500)](img/enem/2026/matematica/q174-1.png)\n\nAo final do primeiro bimestre, calculou-se a média mensal de unidades vendidas nesse período e, para projetar o crescimento das vendas nesse ano, estimou-se a média mensal de unidades habitacionais que serão vendidas no último bimestre desse ano comparando-se essas duas médias.\n\nUtilize log₁₀ 12 = 1,079 e log₁₀ 13 = 1,114.\n\nEm quantas unidades a média de vendas estimada para o último bimestre superou a média calculada do primeiro bimestre?",
+      "options": [
+        {
+          "text": "1 079",
+          "explanation": "É o valor de log₁₀ 12 × 1 000, sem relação com a diferença entre as médias."
+        },
+        {
+          "text": "1 193",
+          "explanation": "Correta. A malha tem 500 por linha (3 500 está 7 linhas acima de 0): janeiro = 2 000 e fevereiro = 3 000, média 2 500. Último bimestre: E(11) = 1 500 + 2 000 × log₁₀ 12 = 3 658 e E(12) = 1 500 + 2 000 × log₁₀ 13 = 3 728, média 3 693. Diferença: 3 693 − 2 500 = 1 193."
+        },
+        {
+          "text": "3 688",
+          "explanation": "Valor próximo da média do último bimestre (3 693), sem subtrair a média do primeiro (2 500)."
+        },
+        {
+          "text": "10 000",
+          "explanation": "Não resulta da diferença entre as médias."
+        },
+        {
+          "text": "20 000",
+          "explanation": "Não resulta da diferença entre as médias."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-matematica-q175",
+      "source": "ENEM 2026 – Matemática, questão 175 (Inep)",
+      "kind": "Objective",
+      "subject": "funcoes-algebra",
+      "statement": "Uma câmera P, com ângulo de visão de 90°, leva 30 segundos para se deslocar do ponto M ao ponto N, no sentido horário e em velocidade angular constante, sobre um trilho em formato de um quarto de circunferência, com 2 m de raio e centro no ponto O. Ao iniciar o movimento, ela é ligada e inicia a captura da imagem do segmento OT, que é parte da semirreta s, que tem origem no ponto O e é perpendicular ao segmento OM, conforme os esquemas.\n\n![Três esquemas de um quarto de circunferência com centro O, ponto M no alto e ponto N na semirreta horizontal s. Aos 0 segundo, a câmera P está em M. Aos 10 segundos, P está a um terço do arco, e o segmento OT, em vermelho, vai de O até o ponto T de s onde a reta perpendicular a OP, por P, a cruza. Aos 15 segundos, P está no meio do arco e T está um pouco à direita de N](img/enem/2026/matematica/q175-1.png)\n\nA câmera é desligada no instante em que chega ao ponto N.\n\nO gráfico que descreve a relação entre o comprimento c, em metro, do segmento OT, e o tempo t, em segundo, durante o período em que a câmera fica ligada é",
+      "options": [
+        {
+          "text": "![Alternativa A: gráfico de c em função de t com uma semirreta vertical em t = 30, de c = 2 para cima, e um ponto aberto em (30; 2)](img/enem/2026/matematica/q175-a.png)",
+          "explanation": "A relação não é uma reta vertical: c depende de t de forma contínua."
+        },
+        {
+          "text": "![Alternativa B: gráfico de c em função de t com um segmento decrescente que termina em um ponto aberto em t = 30 e c = 0](img/enem/2026/matematica/q175-b.png)",
+          "explanation": "A relação não é linear, e c não tende a 0 em t = 30."
+        },
+        {
+          "text": "![Alternativa C: gráfico de c em função de t com um segmento decrescente que termina em um ponto aberto em (30; 2)](img/enem/2026/matematica/q175-c.png)",
+          "explanation": "A relação não é linear (é uma curva), embora termine corretamente em (30; 2)."
+        },
+        {
+          "text": "![Alternativa D: gráfico de c em função de t com uma curva decrescente que se aproxima do eixo, terminando em um ponto aberto em t = 30 e c = 0](img/enem/2026/matematica/q175-d.png)",
+          "explanation": "Falha na extremidade final: quando P chega a N, c = 2, e não 0."
+        },
+        {
+          "text": "![Alternativa E: gráfico de c em função de t com uma curva decrescente, a partir de valores muito grandes perto de t = 0, terminando em um ponto aberto em (30; 2)](img/enem/2026/matematica/q175-e.png)",
+          "explanation": "Correta. Com θ = 3t° o ângulo percorrido a partir de M (θ = 90° em t = 30 s), o raio OP é perpendicular a PT, então OP = OT · sen θ e c = 2/sen θ = 2/sen(3t°). Para t próximo de 0, c cresce sem limite; em t = 30, c = 2 (ponto aberto, pois a câmera desliga). A curva é decrescente e convexa."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-matematica-q176",
+      "source": "ENEM 2026 – Matemática, questão 176 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "A Figura 1 mostra a vista superior de um mobiliário de cozinha, que não pode ser desmembrado, montado na casa de um engenheiro.\n\n![Vista superior do mobiliário em forma de L: uma barra vertical estreita, com a pia e a torneira, de 3,5 m de altura total, e uma barra horizontal na base, de 3,5 m de comprimento total](img/enem/2026/matematica/q176-1.png)\n\nFigura 1: Vista superior do mobiliário\n\nEle mudará para um apartamento, cujo esboço de planta baixa está dado na Figura 2, onde pretende instalar o mobiliário na nova cozinha.\n\n![Planta baixa retangular do apartamento: no alto, a sala com 6,5 m de largura e 4 m de altura e, à direita, a cozinha de 2 m por 2 m. Abaixo, à direita, o quarto com 4 m por 4 m, e à esquerda do quarto o banheiro, com 1 m de largura. A sala está à esquerda e acima, e uma parte do quarto avança sob a sala](img/enem/2026/matematica/q176-2.png)\n\nFigura 2: Planta baixa para reforma\n\nComo a cozinha do apartamento é muito pequena, decidiu ampliá-la, avançando-a sobre as áreas da sala e do quarto, de modo a manter os formatos retangulares tanto da cozinha quanto do quarto, apenas o necessário para caber o mobiliário da Figura 1 na nova cozinha.\n\nApós essa reforma, as medidas das áreas, em metro quadrado, da sala e do quarto, serão",
+      "options": [
+        {
+          "text": "9,75 e 37,50.",
+          "explanation": "Não corresponde às novas áreas com a cozinha de 3,5 m × 3,5 m."
+        },
+        {
+          "text": "9,75 e 16,00.",
+          "explanation": "Não corresponde às novas áreas com a cozinha de 3,5 m × 3,5 m."
+        },
+        {
+          "text": "19,00 e 10,75.",
+          "explanation": "Não corresponde às novas áreas com a cozinha de 3,5 m × 3,5 m."
+        },
+        {
+          "text": "19,75 e 10,00.",
+          "explanation": "Correta. O mobiliário em L ocupa uma caixa de 3,5 m × 3,5 m, então a cozinha passa de 2 × 2 para 3,5 × 3,5, crescendo 1,5 m para a esquerda (sobre a sala) e 1,5 m para baixo (sobre o quarto). Quarto: continua com 4 m de largura e passa a ter 6 − 3,5 = 2,5 m de altura, ou 4 × 2,5 = 10 m². Sala: perde 1,5 m de largura para a cozinha e fica com 5 m × 4 m = 20 m², dos quais 0,5 m × 0,5 m = 0,25 m² pertencem ao quarto (o quarto de 4 m de largura avança 0,5 m sob a sala): 20 − 0,25 = 19,75 m²."
+        },
+        {
+          "text": "2,00 e 3,75.",
+          "explanation": "Não corresponde às novas áreas com a cozinha de 3,5 m × 3,5 m."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q177",
+      "source": "ENEM 2026 – Matemática, questão 177 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Na história da arte brasileira, não há obra tão valiosa quanto o Abaporu, criada em 1928 por Tarsila do Amaral. A figura apresenta essa obra e suas dimensões originais.\n\n![Reprodução da pintura Abaporu, de Tarsila do Amaral, com as dimensões originais indicadas: 85 cm de altura e 73 cm de largura](img/enem/2026/matematica/q177-1.png)\n\nAMARAL, Tarsila do. Abaporu. Óleo sobre tela, 85 cm × 73 cm. Museu de Arte Latino-Americana de Buenos Aires, Buenos Aires, 1928.\n\nUma editora pretende lançar um álbum de figurinhas com as obras de arte brasileira mais famosas e, entre elas, está essa obra de Tarsila do Amaral. O álbum tem um espaço destinado para colar a figurinha da obra Abaporu, em formato retangular, cuja área mede 62,05 cm² e com dimensões proporcionais às da obra de arte original. Após a colagem, essa figurinha deve preencher totalmente o espaço a ela destinado.\n\nEssa obra será representada pela figurinha na escala",
+      "options": [
+        {
+          "text": "1 : 2,5",
+          "explanation": "Não é a razão entre os comprimentos da figurinha e da obra."
+        },
+        {
+          "text": "1 : 3,9",
+          "explanation": "Não é a razão entre os comprimentos da figurinha e da obra."
+        },
+        {
+          "text": "1 : 5",
+          "explanation": "Não é a razão entre os comprimentos da figurinha e da obra."
+        },
+        {
+          "text": "1 : 10",
+          "explanation": "Correta. A área original é 85 × 73 = 6 205 cm². Se a escala linear é k, a área da figurinha é k² × 6 205 = 62,05, logo k² = 0,01 e k = 0,1. A escala é 1 : 10 (figurinha de 8,5 cm × 7,3 cm)."
+        },
+        {
+          "text": "1 : 100",
+          "explanation": "É a razão entre as áreas (6 205/62,05 = 100); a escala se refere aos comprimentos, cuja razão é a raiz quadrada, 10."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-matematica-q178",
+      "source": "ENEM 2026 – Matemática, questão 178 (Inep)",
+      "kind": "Objective",
+      "subject": "geometria",
+      "statement": "Uma motocicleta tem duas rodas de tamanhos diferentes: a dianteira, com diâmetro externo medindo 0,8 m e, a traseira, cujo diâmetro externo mede 0,6 m. Essa motocicleta foi conduzida por um percurso retilíneo de 3 600 m.\n\nUtilize 3 como aproximação para π.\n\nQuantos giros completos a roda traseira deu a mais que a dianteira quando a motocicleta concluiu esse percurso?",
+      "options": [
+        {
+          "text": "500",
+          "explanation": "Correta. Comprimento da roda dianteira: 3 × 0,8 = 2,4 m, então 3 600/2,4 = 1 500 giros. Traseira: 3 × 0,6 = 1,8 m, então 3 600/1,8 = 2 000 giros. Diferença: 2 000 − 1 500 = 500."
+        },
+        {
+          "text": "1 000",
+          "explanation": "Não é a diferença 2 000 − 1 500, que vale 500, e não 1 000."
+        },
+        {
+          "text": "1 500",
+          "explanation": "É o número de giros da roda dianteira, não a diferença."
+        },
+        {
+          "text": "2 917",
+          "explanation": "Não resulta do cálculo com o comprimento das rodas."
+        },
+        {
+          "text": "5 833",
+          "explanation": "Não resulta do cálculo com o comprimento das rodas."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-matematica-q179",
+      "source": "ENEM 2026 – Matemática, questão 179 (Inep)",
+      "kind": "Objective",
+      "subject": "estatistica-probabilidade",
+      "statement": "No esquema estão representadas cinco cidades, P, Q, R, S e T, e todas as estradas que conectam as cidades P a Q e S a T. As estradas que conectam as cidades Q a R e R a S foram omitidas no esquema, porém sabe-se que há mais estradas conectando Q a R do que R a S.\n\n![Esquema com cinco cidades: P e Q ligadas por três estradas, S e T ligadas por duas estradas, e R isolada entre os dois grupos, sem estradas desenhadas até ela](img/enem/2026/matematica/q179-1.png)\n\nSerá realizada uma viagem saindo da cidade P até a cidade T, passando pelas cidades Q, R e S, nessa ordem. Há um total de 30 possíveis rotas para fazer essa viagem.\n\nA quantidade de estradas que conectam a cidade Q à cidade R é",
+      "options": [
+        {
+          "text": "30/(3 × 2)",
+          "explanation": "Correta. Pelo princípio multiplicativo, 30 = 3 (P a Q) × a (Q a R) × b (R a S) × 2 (S a T), então a × b = 30/(3 × 2) = 5. Como 5 é primo, os fatores são 5 e 1, e como há mais estradas de Q a R que de R a S, a = 5 e b = 1."
+        },
+        {
+          "text": "30/(3 + 2)",
+          "explanation": "Soma 3 e 2 em vez de multiplicar; as escolhas de estradas são etapas sucessivas, e o total é um produto."
+        },
+        {
+          "text": "30/2",
+          "explanation": "Ignora as 3 estradas de P a Q; o total é produto dos quatro trechos."
+        },
+        {
+          "text": "30 − (3 × 2)",
+          "explanation": "Subtrai quando o princípio multiplicativo exige dividir o total pelos outros trechos."
+        },
+        {
+          "text": "30 − (3 + 2)",
+          "explanation": "Subtrai quando o princípio multiplicativo exige dividir o total pelos outros trechos."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-matematica-q180",
+      "source": "ENEM 2026 – Matemática, questão 180 (Inep)",
+      "kind": "Objective",
+      "subject": "matematica-basica",
+      "statement": "Um colchão deve ser adequado ao biotipo de cada pessoa, sendo confortável e ao mesmo tempo capaz de suportar o peso do corpo. O quadro apresenta as opções recomendadas da densidade (D) do colchão para diversos biotipos, consideradas a massa e a altura da pessoa. Caso existam duas opções de densidade recomendadas para um mesmo biotipo, a apresentada em negrito indica a que é mais adequada.\n\n![Quadro de densidades recomendadas (D) por massa e altura. Alturas: até 1,50; 1,51 a 1,60; 1,61 a 1,70; 1,71 a 1,80; 1,81 a 1,90; acima de 1,90. Até 50 kg: D-20, D-23, D-23, -, -, -. 51 a 60 kg: D-23, D-23 (negrito) ou D-26, D-26 (negrito) ou D-28, D-28, -, -. 61 a 70 kg: D-26, D-26 (negrito) ou D-28, D-26 (negrito) ou D-28, D-28 (negrito) ou D-30, D-30, -. 71 a 80 kg: -, D-28, D-28 (negrito) ou D-30, D-30 (negrito) ou D-33, D-30 (negrito) ou D-33, D-33. 81 a 90 kg: -, -, D-30, D-30 (negrito) ou D-33, D-30 (negrito) ou D-33, D-33 (negrito) ou D-36. 91 a 100 kg: -, -, D-33, D-33, D-33, D-36](img/enem/2026/matematica/q180-1.png)\n\nDisponível em: www.inmetro.gov.br. Acesso em: 28 fev. 2012 (adaptado).\n\nUma pessoa com 71 kg de massa e 1,71 m de altura precisa adquirir um novo colchão.\n\nA densidade mais adequada de um colchão para essa pessoa é",
+      "options": [
+        {
+          "text": "D-26.",
+          "explanation": "É a densidade da faixa de 61 a 70 kg, e não da faixa de 71 a 80 kg a que a pessoa pertence."
+        },
+        {
+          "text": "D-28.",
+          "explanation": "É a recomendada na faixa de 1,61 a 1,70 m, não na de 1,71 a 1,80 m."
+        },
+        {
+          "text": "D-30.",
+          "explanation": "Correta. Com 71 kg, a linha é a de 71 a 80 kg; com 1,71 m, a coluna é a de 1,71 a 1,80 m. A célula traz D-30 (em negrito) ou D-33, e o negrito indica a opção mais adequada: D-30."
+        },
+        {
+          "text": "D-33.",
+          "explanation": "É a outra opção da célula, que não está em negrito; a mais adequada é a D-30."
+        },
+        {
+          "text": "D-36.",
+          "explanation": "Não aparece como opção para essa faixa de massa e altura; ocorre só nas faixas de maior altura ou massa."
+        }
+      ],
+      "correct": "C"
+    }
+  ]
+}

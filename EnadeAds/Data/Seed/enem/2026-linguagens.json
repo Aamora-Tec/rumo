@@ -1,0 +1,1506 @@
+{
+  "year": 2026,
+  "track": "enem",
+  "questions": [
+    {
+      "key": "enem-2026-linguagens-q01-en",
+      "source": "ENEM 2026 – Linguagens, questão 1, inglês (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "The only trick of friendship, I think, is to find people who are better than you are — not smarter, not cooler, but kinder, and more generous, and more forgiving — and then to appreciate them for what they can teach you, and to try to listen to them when they tell you something about yourself, no matter how bad — or good — it might be, and to trust them, which is the hardest thing of all. But the best, as well.\n\nYANAGIHARA, Hanya. **A Little Life**. London: Doubleday, 2015.\n\nNesse texto, o sentido de “teach” cumpre o objetivo de destacar o desafio de",
+      "options": [
+        {
+          "text": "identificar falsas amizades.",
+          "explanation": "O texto não trata de identificar falsas amizades: trata de procurar pessoas melhores que você e de reconhecer o valor delas."
+        },
+        {
+          "text": "valorizar a sabedoria dos amigos.",
+          "explanation": "Correta. A autora diz que se deve “apreciar [as pessoas melhores] pelo que elas podem ensinar” (“teach”). Ou seja, “teach” destaca o que os amigos têm a ensinar, a sabedoria deles, e o desafio é valorizá-la."
+        },
+        {
+          "text": "buscar semelhanças nas amizades.",
+          "explanation": "O texto pede o contrário de buscar semelhanças: o ideal é encontrar quem seja “better than you are”, mais gentil, mais generoso e mais capaz de perdoar."
+        },
+        {
+          "text": "superar as habilidades dos amigos.",
+          "explanation": "Não se trata de superar os amigos. O texto pede que se aprecie o que eles ensinam, que se ouça o que dizem e que se confie neles."
+        },
+        {
+          "text": "ter cuidado com amigos autoritários.",
+          "explanation": "Nada no texto sugere cautela com amigos autoritários; ao contrário, recomenda “listen to them” e “trust them”."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q02-en",
+      "source": "ENEM 2026 – Linguagens, questão 2, inglês (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "**I Opened a Book**\n\n```\nI opened a book and in I strode\nNow nobody can find me.\nI’ve left my chair, my house, my road,\nMy town and my world behind me.\n\nI’m wearing the cloak, I’ve slipped on the ring,\nI’ve swallowed the magic potion.\nI’ve fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\n\nI opened a book and made some friends.\nI shared their tears and laughter\nAnd followed their road with its bumps and bends\nTo the happily ever after.\n\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.\n```\n\nDONALDSON, Julia. Disponível em: www.scottishpoetrylibrary.org.uk. Acesso em: 6 jan. 2025.\n\nNesse poema, ao abordar sua experiência de interação com o livro, o eu lírico ressalta o(a)",
+      "options": [
+        {
+          "text": "potencial transformador da leitura.",
+          "explanation": "Correta. Ao abrir o livro, o eu lírico vive aventuras (usa a capa, enfrenta um dragão, janta com um rei) e, ao terminar, diz “I have a book inside me”: a leitura o transforma por dentro."
+        },
+        {
+          "text": "importância da leitura coletiva.",
+          "explanation": "O poema descreve uma experiência individual de leitura (“nobody can find me”). Os “amigos” são personagens do livro, não um grupo de leitores."
+        },
+        {
+          "text": "caráter pedagógico da poesia.",
+          "explanation": "O eu lírico fala de ler livros de aventura e fantasia, não do caráter pedagógico da poesia."
+        },
+        {
+          "text": "valor da literatura clássica.",
+          "explanation": "Não há referência a obras clássicas; os elementos (dragão, poção mágica, anel) remetem a histórias de fantasia, sem juízo sobre o valor de qualquer cânone."
+        },
+        {
+          "text": "natureza objetiva da leitura.",
+          "explanation": "A experiência é imaginativa e subjetiva (capa que esconde, poção mágica, oceano sem fundo), longe de qualquer objetividade."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q03-en",
+      "source": "ENEM 2026 – Linguagens, questão 3, inglês (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "Because whatever has happened to humanity, whatever is currently happening to humanity, it is happening to all of us. No matter how hidden the cruelty, no matter how far off the screams of pain and terror, we live in one world. We are one people. My illness proved that. As well as my understanding that a woman’s lost daughter belongs to all of us. It is up to all of us to find her; it is up to us to do our best to make her whole again. There is only one daughter, one father, one mother, one son, one aunt or uncle, one dog, one cat, donkey, monkey, or goat in the universe, after all: the one right in front of you.\n\nWALKER, Alice. **Overcoming Speechlessness**: a Poet Encounters the Horror in Rwanda, Eastern Congo, and Palestine/Israel. Disponível em: www.goodreads.com. Acesso em: 20 jan. 2025.\n\nNesse texto de Alice Walker, a repetição do vocábulo “one” enfatiza o",
+      "options": [
+        {
+          "text": "vínculo familiar.",
+          "explanation": "A lista de “father, mother, son, aunt or uncle” é apenas exemplo de que cada pessoa importa; o foco é a humanidade inteira, não a família."
+        },
+        {
+          "text": "caráter nostálgico.",
+          "explanation": "O texto fala do presente e de uma dor que atinge todos (“whatever is currently happening to humanity”); não há tom nostálgico."
+        },
+        {
+          "text": "medo da violência.",
+          "explanation": "O texto cita crueldade e horror, mas a repetição de “one” não serve para expressar medo: serve para afirmar que somos uma só humanidade."
+        },
+        {
+          "text": "conflito geracional.",
+          "explanation": "Nenhuma passagem trata de conflito entre gerações."
+        },
+        {
+          "text": "princípio da empatia.",
+          "explanation": "Correta. Ao repetir “one” (“we are one people”, “one daughter, one father…”), a autora afirma que a dor de qualquer pessoa é de todos; por isso cabe a cada um agir pelo outro, o que expressa o princípio da empatia."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-linguagens-q04-en",
+      "source": "ENEM 2026 – Linguagens, questão 4, inglês (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "```\nI am a child of the Americas,\na light-skinned mestiza of the Caribbean,\na child of many diaspora, born into this continent at a crossroads.\nI am a U.S. Puerto Rican Jew,\na product of the ghettos of New York I have never known.\nAn immigrant and the daughter and granddaughter of immigrants.\nI speak English with passion: it’s the tongue of my consciousness,\n[...]\nSpanish is in my flesh,\nripples from my tongue, lodges in my hips:\nthe language of garlic and mangoes,\nthe singing in my poetry, the flying gestures of my hands.\n[...]\nI am not European. Europe lives in me, but I have no home there.\nI am new. History made me. My first language was Spanglish.\n```\n\nMORALES, Aurora. In: STAVANS, Ilan. (org.). **The Norton Anthology of Latino Literature**. Nova York: W. W. Norton & Company, 2011 (fragmento).\n\nAo abordar aspectos relacionados à imigração, nesse poema, o eu lírico",
+      "options": [
+        {
+          "text": "enaltece sua origem europeia.",
+          "explanation": "O eu lírico diz “I am not European. Europe lives in me, but I have no home there”: reconhece a influência europeia, mas não a enaltece."
+        },
+        {
+          "text": "valoriza a cultura oriunda de guetos.",
+          "explanation": "Os guetos de Nova York são citados como algo que ela nem chegou a conhecer (“I have never known”), sem qualquer valorização."
+        },
+        {
+          "text": "reverencia a gastronomia hispânica.",
+          "explanation": "A comida (“garlic and mangoes”) é só uma das imagens da língua espanhola; o poema não se limita à gastronomia nem a reverencia."
+        },
+        {
+          "text": "evidencia sua formação intercultural.",
+          "explanation": "Correta. Caribenha, porto-riquenha, judia, filha de imigrantes, falante de inglês e de espanhol (“My first language was Spanglish”), o eu lírico se define pela mistura de culturas."
+        },
+        {
+          "text": "prioriza a língua e a cultura americanas.",
+          "explanation": "O poema valoriza igualmente o espanhol (“is in my flesh”) e o inglês (“the tongue of my consciousness”); não dá prioridade à cultura americana."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q05-en",
+      "source": "ENEM 2026 – Linguagens, questão 5, inglês (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "Opting out of voting doesn’t opt you out of the political system. The policies, laws, and politicians will still affect your life. This is true for choices you make in your life.\n\nIf your cafeteria is serving either hot dogs or hamburgers and you decide not to pick which one you want, you will still get either a hot dog or a hamburger. You still have to eat the lunch. Your vote is your decision on who you want to represent you, on every level. So why would you let anyone else decide your future? Find out the deadlines for registering, how you can register, where to get your ballot, and where to cast it.\n\nMost colleges have a voter resources page, which is a great place to start. You can also look at the Secretary of State’s website or the League of Women Voters for your state to find out about the voting process.\n\nKING, Charlotte. **New Voters**: Here’s Everything You Need to Know. Disponível em: www.teenvogue.com. Acesso em: 11 jan. 2025.\n\nEsse texto estabelece uma interlocução direta com os leitores a fim de",
+      "options": [
+        {
+          "text": "explicar regras eleitorais aos cidadãos.",
+          "explanation": "O texto não se limita a explicar regras: apenas indica que é preciso conhecer prazos e formas de registro. Seu objetivo principal é persuadir."
+        },
+        {
+          "text": "relacionar o empreendedorismo à política.",
+          "explanation": "A analogia da lanchonete serve para falar de escolha política; empreendedorismo não é mencionado."
+        },
+        {
+          "text": "incentivar a população ao exercício do voto.",
+          "explanation": "Correta. O texto se dirige ao leitor (“you”, “your vote”), usa imperativos (“Find out…”) e pergunta “why would you let anyone else decide your future?”, para incentivar o voto."
+        },
+        {
+          "text": "promover reflexão acerca de leis eleitorais.",
+          "explanation": "O texto não discute as leis eleitorais, apenas mostra que elas afetam a vida de todos e que votar é a forma de participar."
+        },
+        {
+          "text": "divulgar as universidades como locais de votação.",
+          "explanation": "As faculdades aparecem como fonte de informação (“voter resources page”), não como locais de votação."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-linguagens-q01-es",
+      "source": "ENEM 2026 – Linguagens, questão 1, espanhol (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "![Tirinha do Gaturro em sete quadros, com personagens em situações de consumo. Balões: “Nos compramos el último modelo de celular para parecer más piolas...”; “Cirugías, Botox, Lipo, Peeling, para parecer más jóvenes...”; “El mejor auto para parecer más importantes...”; “Ropa de primerísimas marcas para parecer de otra categoría...”; “Redecoramos nuestras casas para parecer más fashion...”; “Hacemos pilates para parecer más flacos y elongados...”. No último quadro, pessoas num shopping diante de pilhas de livros: “Eso sí, después en el shopping vamos a comprar el último best-seller de autoayuda, que dice: ‘lo importante no es el envase, lo importante es lo que llevamos adentro’.”](img/enem/2026/linguagens/q01-es-1.png)\n\nDZWONIK, Cristian. Disponível em: www.gaturro.com. Acesso em: 12 dez. 2011.\n\nNesse texto, o vocábulo “envase” reforça uma crítica ao(à)",
+      "options": [
+        {
+          "text": "hipocrisia em relação ao valor atribuído à imagem.",
+          "explanation": "Correta. “Envase” é a embalagem, a aparência. A tirinha mostra pessoas que cuidam da imagem (celular novo, cirurgias, roupas de marca, casa na moda, pilates) e depois compram um livro de autoajuda segundo o qual “o importante não é a embalagem, é o que levamos dentro”. A contradição denuncia a hipocrisia sobre o valor dado à imagem."
+        },
+        {
+          "text": "preocupação exacerbada com o bem-estar físico.",
+          "explanation": "O pilates é só um dos exemplos, e o que se critica não é o cuidado com a saúde, mas fazê-lo “para parecer mais magro”, isto é, pela aparência."
+        },
+        {
+          "text": "repúdio ao processo natural de envelhecimento.",
+          "explanation": "As cirurgias aparecem para “parecer mais jovem”, mas a crítica é à valorização da imagem em geral, não ao repúdio ao envelhecimento."
+        },
+        {
+          "text": "necessidade de adquirir bens materiais de luxo.",
+          "explanation": "Bens de luxo (carro, roupas de marca) são exemplos de aparência; a crítica do termo “envase” recai sobre a incoerência entre valorizar a embalagem e pregar o valor interior."
+        },
+        {
+          "text": "consumo desenfreado de tecnologia de ponta.",
+          "explanation": "O celular novo é apenas um dos exemplos da tirinha; a crítica não se limita ao consumo de tecnologia."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q02-es",
+      "source": "ENEM 2026 – Linguagens, questão 2, espanhol (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "**El miedo**\n\nUna mañana, nos regalaron un conejo de Indias. Llegó a casa enjaulado. Al mediodía, le abrí la puerta de la jaula. Volví a casa al anochecer y lo encontré tal como lo había dejado: jaula adentro, pegado a los barrotes, temblando de susto de la libertad.\n\nGALEANO, Eduardo. Disponível em: https://latinoamericanos.files.wordpress.com. Acesso em: 20 ago. 2017.\n\nNesse texto, propõe-se uma reflexão sobre",
+      "options": [
+        {
+          "text": "o receio diante de mudanças.",
+          "explanation": "Correta. O coelhinho, ao ganhar a porta aberta da gaiola, continua “pegado a los barrotes, temblando de susto de la libertad”: o texto leva a pensar no medo de mudar."
+        },
+        {
+          "text": "os maus-tratos a animais silvestres.",
+          "explanation": "O animal é de estimação (conejo de Indias) e o narrador o solta; não há maus-tratos nem animais silvestres."
+        },
+        {
+          "text": "a dificuldade na escolha de um presente.",
+          "explanation": "O presente é só o ponto de partida da cena; o texto não trata de dificuldade de escolher um presente."
+        },
+        {
+          "text": "a falta de cuidado com animais de estimação.",
+          "explanation": "O narrador abre a gaiola de propósito; não se fala de falta de cuidado."
+        },
+        {
+          "text": "a solidão de seres humanos e animais na atualidade.",
+          "explanation": "O texto não trata de solidão, e sim do medo diante da liberdade."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q03-es",
+      "source": "ENEM 2026 – Linguagens, questão 3, espanhol (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "**Somos más americanos**\n\n```\nYa me gritaron mil veces\nQue me regrese a mi tierra\nPorque aquí no he podido\nQuiero recordarle al gringo\n\nYo no crucé la frontera\nLa frontera me cruzó\nAmérica nación libre\nEl hombre la dividió\n\nEllos pintaron la raya\npara que yo la brincara y me llaman invasor\nEs un error bien marcado\nNos quitaron ocho estados,\n¿quién es aquí el invasor?\n\nSoy extranjero en mi tierra\nY no vengo a darles guerra\nSoy hombre trabajador\nY si no miente la historia\nAquí se sentó en la gloria, la poderosa nación\nEntre guerreros valientes\nIndios de dos continentes, mezclados con el español\n\nY si a los siglos nos vamos\nSomos más americanos\nSomos más americanos\nQue el hijo de anglosajón\n```\n\nVALENCIA, Enrique M. In: Maná. **La cama incendiada**. Cidade do México: Warner Mexico, 2015 (fragmento).\n\nNessa letra de canção, a pluralidade étnica e cultural das Américas é invocada pelo eu lírico na",
+      "options": [
+        {
+          "text": "súplica pelo fim do conflito entre hispânicos e estadunidenses.",
+          "explanation": "O eu lírico não suplica nada: afirma e protesta. Não pede o fim de um conflito, reclama o reconhecimento de sua origem."
+        },
+        {
+          "text": "declaração da garantia da liberdade de ir e vir dos cidadãos americanos.",
+          "explanation": "“La frontera me cruzó” diz que a fronteira foi traçada sobre o povo, não trata de garantir o direito de ir e vir."
+        },
+        {
+          "text": "reafirmação da presença histórica do povo hispânico na formação da América.",
+          "explanation": "Correta. Ao lembrar “Indios de dos continentes, mezclados con el español” e dizer “somos más americanos que el hijo de anglosajón”, o eu lírico reafirma que o povo hispânico está presente e participou da formação da América."
+        },
+        {
+          "text": "denúncia da arbitrariedade na delimitação das fronteiras dos países da América.",
+          "explanation": "A fronteira imposta (“Ellos pintaron la raya”) é criticada, mas o trecho que evoca a pluralidade étnica e cultural serve para afirmar a presença histórica do povo hispânico, não para denunciar o traçado das fronteiras."
+        },
+        {
+          "text": "exigência da devolução dos territórios hispânicos tomados pelos Estados Unidos da América.",
+          "explanation": "O eu lírico lembra que lhe “quitaron ocho estados” e pergunta quem é o invasor, mas não exige a devolução dos territórios."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-linguagens-q04-es",
+      "source": "ENEM 2026 – Linguagens, questão 4, espanhol (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "**Palabras parcas**\n\nAbelardo, Arsaín, astuto abogado argentino, asesino agudo, apuesto, ágil aerobista acicalado. Atento. Amable. Amigo asiduo, afectuoso, acechante. Ambicioso. Amante ardiente, arrecho. Autoritario. Abrazos asfixiantes, ansiosos, asustados. Aluvión apagado, artefacto ablandado, apocado. Agravado. Altamente agresivo, al acecho. Abelardo Arsaín. Arma al alcance, arremete artero, ataca arrabiado, asesina. Atrapado. Absuelto: autodefensa. ¡Ay!\n\nVALENZUELA, Luisa. Disponível em: www.cervantesvirtual.com. Acesso em: 15 out. 2021.\n\nA estrutura desse microconto evidencia que o(a)",
+      "options": [
+        {
+          "text": "emprego de advérbios reconfigura a característica inicial do personagem.",
+          "explanation": "Os poucos advérbios (“altamente”) não mudam a caracterização inicial do personagem; ele é construído por adjetivos e substantivos."
+        },
+        {
+          "text": "encadeamento de vocábulos relacionados garante a sequência narrativa.",
+          "explanation": "Correta. Todas as palavras começam com A e se encadeiam: o advogado, o amante autoritário, o abraço que sufoca, a arma, o ataque e a absolvição por autodefesa. A sequência de vocábulos relacionados conta a história."
+        },
+        {
+          "text": "ausência de verbos prejudica a compreensão da mensagem poética.",
+          "explanation": "Há verbos no texto (“arremete”, “ataca”, “asesina”), e mesmo as palavras soltas formam a narrativa; a compreensão não fica prejudicada."
+        },
+        {
+          "text": "uso da interjeição ao final modifica o significado do texto.",
+          "explanation": "O “¡Ay!” final apenas fecha o relato com um lamento; não altera o significado do que foi contado."
+        },
+        {
+          "text": "utilização de adjetivos exalta o valor do personagem.",
+          "explanation": "Os adjetivos são contraditórios (“amable”, “autoritario”, “asesino”) e servem para compor o desfecho violento, não para exaltar o personagem."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q05-es",
+      "source": "ENEM 2026 – Linguagens, questão 5, espanhol (Inep)",
+      "kind": "Objective",
+      "subject": "lingua-estrangeira",
+      "statement": "**Ictericia social: Días amarillos, de Javier Payeras**\n\nDías amarillos es la historia de un escritor potencial, que se va consumiendo en la crónica diaria de una ciudad de Guatemala que cada vez es más esperpéntica.\n\nLa temática central juega alrededor de la ictericia que, más que enfermedad, es un síntoma. La piel amarilla no incomoda a las capacidades físicas; sólo es visual, y, por ende, a veces la gente no le presta atención. Al igual que a nuestro deterioro social.\n\nLa ictericia juega con el título de la novela, que bien puede referir el amarillismo del semanario del reportero protagonista, o bien la ictericia que sufre por el alcoholismo que tiene; o, también, puede ser por la ictericia que sufrimos la sociedad — sobre todo la centroamericana — por tanta violencia y porque no nos alumbra ni el Sol (metafóricamente).\n\nCORDERO, Mario. Disponível em: https://lahora.gt. Acesso em: 25 out. 2021 (adaptado).\n\nNessa sinopse do romance do escritor guatemalteco Javier Payeras, tanto a expressão “Días amarillos”, que intitula a obra, quanto a expressão “ictericia social” referem-se à",
+      "options": [
+        {
+          "text": "trajetória literária de um jornalista aspirante a escritor.",
+          "explanation": "A trajetória do jornalista é o enredo; as expressões “días amarillos” e “ictericia social” são metáforas que o texto aplica à sociedade."
+        },
+        {
+          "text": "crônica escrita sobre o cotidiano de uma cidade guatemalteca.",
+          "explanation": "A crônica diária da cidade é o que o protagonista escreve, e não o significado das expressões."
+        },
+        {
+          "text": "tendência política defendida pelo jornal para o qual escreve o protagonista.",
+          "explanation": "O amarillismo do semanário é uma das leituras possíveis do título, mas “ictericia social” não se refere a uma tendência política do jornal."
+        },
+        {
+          "text": "condição social da população guatemalteca submetida à violência e à falta de oportunidades.",
+          "explanation": "Correta. O texto diz que a ictericia é a que “sufrimos la sociedad — sobre todo la centroamericana — por tanta violencia y porque no nos alumbra ni el Sol”: uma metáfora da violência e da falta de oportunidades."
+        },
+        {
+          "text": "falta de atenção da população guatemalteca às causas e aos sintomas de uma doença crônica.",
+          "explanation": "A ictericia é metáfora, não uma doença crônica da população; a falta de atenção é comparada ao descaso com o “deterioro social”."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q06",
+      "source": "ENEM 2026 – Linguagens, questão 6 (Inep)",
+      "kind": "Objective",
+      "subject": "artes-corpo-tecnologia",
+      "statement": "**TEXTO 1**\n\n![Fotografia de três bailarinos num palco escuro, todos de roupas marrons: uma mulher numa cadeira de rodas ao fundo, um homem em pé no centro e outro homem deitado no chão, em primeiro plano.](img/enem/2026/linguagens/q06-1.png)\n\nPULSAR Cia. de Dança. **Diploos**. Foto de Mauro Kury.\n\n**TEXTO 2**\n\nA dança contemporânea trouxe ideias inovadoras ao incorporar movimentos do cotidiano e ao explorar novas formas de expressão. Muitas dessas criações assumiram uma postura crítica diante do contexto social, cultural e político, marcando uma ruptura com os padrões tradicionais ao valorizar, por exemplo, corpos não treinados e ampliar o conceito de corpo na dança, promovendo uma visão mais plural e inclusiva.\n\nMATOS, Lúcia. **Dança e diferença**: cartografia de múltiplos corpos. Salvador: EDUFBA, 2012 (adaptado).\n\nOs textos 1 e 2 tratam das novas possibilidades estéticas da dança contemporânea ao expressarem a",
+      "options": [
+        {
+          "text": "retomada de movimentos da dança clássica.",
+          "explanation": "Nenhum dos textos fala da dança clássica; o texto 2 fala de ruptura com padrões tradicionais."
+        },
+        {
+          "text": "adequação do palco para os bailarinos.",
+          "explanation": "Nem a foto nem o texto tratam do palco, e sim dos corpos e dos movimentos dos bailarinos."
+        },
+        {
+          "text": "contraposição às danças populares.",
+          "explanation": "Os textos não opõem a dança contemporânea às danças populares."
+        },
+        {
+          "text": "diversidade de corpos dançantes.",
+          "explanation": "Correta. A foto mostra bailarinos com corpos diferentes, entre eles uma mulher em cadeira de rodas, e o texto 2 fala em valorizar “corpos não treinados” e em uma visão “mais plural e inclusiva”."
+        },
+        {
+          "text": "padronização do figurino.",
+          "explanation": "Os figurinos parecem semelhantes na foto, mas o que os textos destacam é a diversidade de corpos, e o texto 2 fala em romper com padrões."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q07",
+      "source": "ENEM 2026 – Linguagens, questão 7 (Inep)",
+      "kind": "Objective",
+      "subject": "artes-corpo-tecnologia",
+      "statement": "**TEXTO 1**\n\nIris Helena, artista visual paraibana, utiliza objetos aleatórios como matéria-prima para suas fotografias. Nas palavras da artista, “a temática central é a paisagem urbana, a cidade, mas também eu gosto muito de pensar a ideia de ruína, não no sentido de se destruir por completo. Ruína no sentido de que uma coisa vai se transformar e vai deixar de ser o que ela era”.\n\nBRITO, Lara. Disponível em: https://jornaldaparaiba.com.br. Acesso em: 9 jan. 2025 (adaptado).\n\n**TEXTO 2**\n\n![Fotografia de cartelas metálicas de remédio (blisters) lado a lado, com imagens de edifícios de uma paisagem urbana impressas sobre elas, sobre uma parede branca.](img/enem/2026/linguagens/q07-1.png)\n\nHELENA, Iris. **Skylines**. Série Zona de Conforto. Jato de tinta sobre blisters metálicos de remédio. São Paulo, 2011-2015. Disponível em: www.premiopipa.com. Acesso em: 9 jan. 2025.\n\nAo estampar fotografias de cidades sobre cartelas de remédio, a artista Iris Helena estabelece um modo de fazer arte contemporânea em que a ideia de transformação revela",
+      "options": [
+        {
+          "text": "imagens de centros urbanos adoecidos como principal alerta para mudanças sociais.",
+          "explanation": "A artista diz que ruína não é “se destruir por completo”, e sim algo que se transforma. As imagens não servem de alerta sobre cidades “adoecidas”."
+        },
+        {
+          "text": "objetos do cotidiano retirados da função original e recolocados como obras de arte.",
+          "explanation": "Correta. As cartelas de remédio perdem a função original e passam a ser suporte de fotografias de cidades, tornando-se obras de arte. É a ideia de que “uma coisa vai se transformar e vai deixar de ser o que ela era”."
+        },
+        {
+          "text": "cidades turísticas em situação caótica devido à ocupação desordenada.",
+          "explanation": "A obra não retrata cidades turísticas nem ocupação desordenada."
+        },
+        {
+          "text": "inovações nos referenciais de arte atual em razão do suporte utilizado.",
+          "explanation": "O suporte é incomum, mas a ideia de transformação aparece na mudança de função do objeto cotidiano, e não na inovação de referenciais da arte."
+        },
+        {
+          "text": "paisagens urbanas em desordem e a projeção de novas edificações.",
+          "explanation": "Não há projeção de novas edificações; as fotos mostram a paisagem urbana existente."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q08",
+      "source": "ENEM 2026 – Linguagens, questão 8 (Inep)",
+      "kind": "Objective",
+      "subject": "gramatica-uso",
+      "statement": "Em um livro inédito, um linguista, com base em muitas línguas que ele pesquisou na Amazônia brasileira, mostra que muitas culturas não pensam da mesma forma o tempo, o espaço ou os números. Algumas línguas têm muitas palavras para descrever um conceito como tempo. Outras, como a Tupi Kawahib, sequer têm uma definição de tempo, por exemplo.\n\nEssas discrepâncias são muito maiores do que apenas diferenças culturais, argumenta o especialista. Elas determinam de forma profunda como cada ser humano percebe e pensa o mundo. Para entender isso, outros linguistas estão se debruçando sobre muitas línguas que não eram devidamente estudadas no passado — sobretudo na Amazônia. Mas eles correm contra o tempo, já que a modernidade está “matando” línguas em um ritmo mais acelerado, com povos indígenas tendo cada vez mais dificuldade de se sustentarem sem o aprendizado de outros idiomas.\n\nDisponível em: www.bbc.com. Acesso em: 15 dez. 2024 (adaptado).\n\nPesquisas como as divulgadas no livro sobre as línguas da Amazônia são importantes para",
+      "options": [
+        {
+          "text": "ampliar o repertório dos falantes dessas línguas.",
+          "explanation": "As pesquisas são feitas por linguistas e divulgadas a um público geral; o texto não fala em ampliar o repertório dos falantes."
+        },
+        {
+          "text": "diminuir as diferenças entre os usuários dessas línguas.",
+          "explanation": "O texto mostra que as línguas pensam de modo diferente tempo, espaço e números; as pesquisas revelam diferenças, não as diminuem."
+        },
+        {
+          "text": "valorizar a diversidade de características dessas línguas.",
+          "explanation": "Correta. O texto mostra que línguas amazônicas organizam tempo, espaço e números de modos muito diversos e que estão desaparecendo. Pesquisá-las é registrar e valorizar essa diversidade."
+        },
+        {
+          "text": "dificultar a interferência de outras culturas nessas línguas.",
+          "explanation": "O texto menciona a pressão da modernidade sobre as línguas, mas as pesquisas não têm como objetivo impedir a interferência de outras culturas."
+        },
+        {
+          "text": "estimular o ensino de outros idiomas aos falantes dessas línguas.",
+          "explanation": "O aprendizado de outros idiomas aparece como uma das causas do desaparecimento das línguas indígenas, e não como algo a estimular."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-linguagens-q09",
+      "source": "ENEM 2026 – Linguagens, questão 9 (Inep)",
+      "kind": "Objective",
+      "subject": "literatura",
+      "statement": "**Texto para as Questões de 09 a 13.**\n\n```\n 1 MEU AVÔ ME LEVAVA sempre em suas visitas de corregedor às terras de seu engenho. Ia ver de perto os seus\n 2 moradores, dar uma visita de senhor nos seus campos. O velho José Paulino gostava de percorrer a sua propriedade, de\n 3 andá-la canto por canto, entrar pelas suas matas, olhar as suas nascentes, saber das precisões de seu povo, dar os seus\n 4 gritos de chefe, ouvir queixas e implantar a ordem. Andávamos muito nessas suas visitas de patriarca. Ele parava de porta\n 5 em porta, batendo com a tabica de cipó-pau nas janelas fechadas. Acudia sempre uma mulher de cara de necessidade:\n 6 a pobre mulher que paria os seus muitos filhos em cama de vara e criava-os até grandes com o leite de seus úberes de\n 7 mochila. Elas respondiam pelos maridos:\n 8 — Anda no roçado.\n 9 — Está doente.\n10 — Foi pra rua comprar gás.\n11 Outras se lastimavam de doenças em casa, com os meninos de sezão e o pai entrevado em cima da cama. E quando\n12 o meu avô queria saber por que o Zé Ursulino não vinha para os seus dias no eito, elas arranjavam desculpas:\n13 — Levantou-se hoje do reumatismo.\n14 O meu avô então gritava:\n15 — Boto pra fora. Gente safada, com quatro dias de serviço adiantado e metidos no eito do Engenho Novo. Pensam\n16 que eu não sei? Toco fogo na casa.\n17 — É mentira, seu coronel. Zé Ursulino nem pode andar. Tomou até purga de batata. O povo foi contar mentira pro\n18 senhor. Santa Luzia me cegue, se estou inventando.\n19 E os meninos nus, de barriga tinindo como bodoque. E o mais pequeno na lama, brincando com o borro sujo como\n20 se fosse com areia da praia.\n21 — Estamos morrendo de fome. Deus quisera que Zé Ursulino estivesse com saúde.\n22 — Diga a ele que pra semana começa o corte da cana.\n23 E quase sempre mais adiante nós encontrávamos Zé Ursulino de cacete na mão e com a sua saúde bem rija.\n24 — Já disse à sua mulher que lhe boto pra fora. Não vai trabalhar na “fazenda”, mas anda vadiando por aí. Não quero\n25 cabra safado no meu engenho.\n26 E era a mesma conversa. Que pra semana ia na certa. Que andava doente de novo, com dores pelo corpo todo.\n27 Doutras vezes batíamos a uma porta aonde não acudia ninguém. Mais adiante a família toda estava pegada na\n28 enxada: o homem, a mulher, os meninos. E vinha logo de chapéu na mão, pedir as suas ordens. Era um rendeiro que não\n29 tinha a obrigação dos três dias no eito. Pagava o foro e ficava livre da servidão da bagaceira. O seu roçado de algodão\n30 e de fava garantia essa meia liberdade que gozava. Então meu avô perguntava pelo que se passava nos arredores, se\n31 alguém andava vendendo algodão por fora ou tirando lenha da mata para vender.\n32 — Que eu saiba, não, seu coronel.\n33 — Pois você vigie por aqui.\n34 E depois:\n35 — Cabra bom — me dizia. — Nunca me deu trabalho.\n36 E numa casa de palha uma mulher branca, como de madapolão, sem uma gota de sangue na cara, com um menino\n37 pequeno engatinhando no chão quente do terreiro e o outro de peito, nos braços: era a mulher de Chico Baixinho. Tinha\n38 parido há oito dias, e o marido no mundo.\n39 — Ninguém sabe onde ele anda, seu coronel. Aquilo é um desgraçado. Me deixou em cima da cama com a barriga\n40 rachando, e danou-se. Só não morri à míngua porque o povo daqui socorreu.\n41 O meu avô dizia para ela ir buscar bacalhau no engenho.\n42 Noutra casa o povo todo estava caído de sezão. Tinham voltado da várzea de Goiana amarelos e inchados de paludismo.\n43 — Mande o menino buscar quinino no engenho. Vocês saem daqui com saúde e voltam assim em petição de miséria.\n44 Vão outra vez pra Goiana.\n45 Eram assim as viagens do meu avô, quando ele saía a correr todas as suas grotas, revendo os pés de pau de seu\n46 engenho. Ninguém lhe tocava num capão de mato, que era mesmo que arrancar um pedaço de seu corpo. Podiam roubar\n47 as mandiocas que plantava pelas chãs, mas não lhe bulissem nas matas. Ele mesmo, quando queria fazer qualquer obra,\n48 mandava comprar madeira nos outros engenhos. Os seus paus-d’arco, as suas perobas, os seus corações-de-negro\n49 cresciam indiferentes ao machado e às serras.\n50 [...]\n```\n\nREGO, José Lins do. **Menino de engenho**. Rio de Janeiro: José Olympio, 2010.\n\nNesse trecho do romance, a condição das personagens femininas reflete marcadores sociais identificados pela",
+      "options": [
+        {
+          "text": "persistência da sujeição em função do gênero.",
+          "explanation": "Correta. As mulheres “respondiam pelos maridos”, aceitam as ordens do coronel, parem muitos filhos “em cama de vara” e vivem na miséria. Aparece a subordinação em função do gênero, somada à de classe."
+        },
+        {
+          "text": "mão de obra da mulher para a geração de renda.",
+          "explanation": "As mulheres aparecem como mães e esposas dos trabalhadores, não como geradoras de renda; a renda vem do trabalho no eito e no roçado."
+        },
+        {
+          "text": "distribuição de tarefas na organização doméstica.",
+          "explanation": "O trecho não trata de divisão de tarefas domésticas."
+        },
+        {
+          "text": "devoção religiosa como estratégia de fortalecimento.",
+          "explanation": "A invocação a Santa Luzia é uma fala isolada, não uma estratégia de fortalecimento das mulheres."
+        },
+        {
+          "text": "ausência de políticas de saúde voltadas para a mulher.",
+          "explanation": "A doença aparece (sezão, paludismo), mas atinge a família toda; o trecho não aponta ausência de políticas de saúde voltadas para a mulher."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q10",
+      "source": "ENEM 2026 – Linguagens, questão 10 (Inep)",
+      "kind": "Objective",
+      "subject": "literatura",
+      "statement": "**Texto para as Questões de 09 a 13.**\n\n```\n 1 MEU AVÔ ME LEVAVA sempre em suas visitas de corregedor às terras de seu engenho. Ia ver de perto os seus\n 2 moradores, dar uma visita de senhor nos seus campos. O velho José Paulino gostava de percorrer a sua propriedade, de\n 3 andá-la canto por canto, entrar pelas suas matas, olhar as suas nascentes, saber das precisões de seu povo, dar os seus\n 4 gritos de chefe, ouvir queixas e implantar a ordem. Andávamos muito nessas suas visitas de patriarca. Ele parava de porta\n 5 em porta, batendo com a tabica de cipó-pau nas janelas fechadas. Acudia sempre uma mulher de cara de necessidade:\n 6 a pobre mulher que paria os seus muitos filhos em cama de vara e criava-os até grandes com o leite de seus úberes de\n 7 mochila. Elas respondiam pelos maridos:\n 8 — Anda no roçado.\n 9 — Está doente.\n10 — Foi pra rua comprar gás.\n11 Outras se lastimavam de doenças em casa, com os meninos de sezão e o pai entrevado em cima da cama. E quando\n12 o meu avô queria saber por que o Zé Ursulino não vinha para os seus dias no eito, elas arranjavam desculpas:\n13 — Levantou-se hoje do reumatismo.\n14 O meu avô então gritava:\n15 — Boto pra fora. Gente safada, com quatro dias de serviço adiantado e metidos no eito do Engenho Novo. Pensam\n16 que eu não sei? Toco fogo na casa.\n17 — É mentira, seu coronel. Zé Ursulino nem pode andar. Tomou até purga de batata. O povo foi contar mentira pro\n18 senhor. Santa Luzia me cegue, se estou inventando.\n19 E os meninos nus, de barriga tinindo como bodoque. E o mais pequeno na lama, brincando com o borro sujo como\n20 se fosse com areia da praia.\n21 — Estamos morrendo de fome. Deus quisera que Zé Ursulino estivesse com saúde.\n22 — Diga a ele que pra semana começa o corte da cana.\n23 E quase sempre mais adiante nós encontrávamos Zé Ursulino de cacete na mão e com a sua saúde bem rija.\n24 — Já disse à sua mulher que lhe boto pra fora. Não vai trabalhar na “fazenda”, mas anda vadiando por aí. Não quero\n25 cabra safado no meu engenho.\n26 E era a mesma conversa. Que pra semana ia na certa. Que andava doente de novo, com dores pelo corpo todo.\n27 Doutras vezes batíamos a uma porta aonde não acudia ninguém. Mais adiante a família toda estava pegada na\n28 enxada: o homem, a mulher, os meninos. E vinha logo de chapéu na mão, pedir as suas ordens. Era um rendeiro que não\n29 tinha a obrigação dos três dias no eito. Pagava o foro e ficava livre da servidão da bagaceira. O seu roçado de algodão\n30 e de fava garantia essa meia liberdade que gozava. Então meu avô perguntava pelo que se passava nos arredores, se\n31 alguém andava vendendo algodão por fora ou tirando lenha da mata para vender.\n32 — Que eu saiba, não, seu coronel.\n33 — Pois você vigie por aqui.\n34 E depois:\n35 — Cabra bom — me dizia. — Nunca me deu trabalho.\n36 E numa casa de palha uma mulher branca, como de madapolão, sem uma gota de sangue na cara, com um menino\n37 pequeno engatinhando no chão quente do terreiro e o outro de peito, nos braços: era a mulher de Chico Baixinho. Tinha\n38 parido há oito dias, e o marido no mundo.\n39 — Ninguém sabe onde ele anda, seu coronel. Aquilo é um desgraçado. Me deixou em cima da cama com a barriga\n40 rachando, e danou-se. Só não morri à míngua porque o povo daqui socorreu.\n41 O meu avô dizia para ela ir buscar bacalhau no engenho.\n42 Noutra casa o povo todo estava caído de sezão. Tinham voltado da várzea de Goiana amarelos e inchados de paludismo.\n43 — Mande o menino buscar quinino no engenho. Vocês saem daqui com saúde e voltam assim em petição de miséria.\n44 Vão outra vez pra Goiana.\n45 Eram assim as viagens do meu avô, quando ele saía a correr todas as suas grotas, revendo os pés de pau de seu\n46 engenho. Ninguém lhe tocava num capão de mato, que era mesmo que arrancar um pedaço de seu corpo. Podiam roubar\n47 as mandiocas que plantava pelas chãs, mas não lhe bulissem nas matas. Ele mesmo, quando queria fazer qualquer obra,\n48 mandava comprar madeira nos outros engenhos. Os seus paus-d’arco, as suas perobas, os seus corações-de-negro\n49 cresciam indiferentes ao machado e às serras.\n50 [...]\n```\n\nREGO, José Lins do. **Menino de engenho**. Rio de Janeiro: José Olympio, 2010.\n\nO texto reproduz aspectos do “romance de 30” na literatura brasileira ao destacar o(a)",
+      "options": [
+        {
+          "text": "vínculo afetivo do trabalhador rural com o meio ambiente.",
+          "explanation": "Quem tem apego às matas é o avô, o senhor de engenho; os trabalhadores não aparecem ligados ao meio ambiente por afeto."
+        },
+        {
+          "text": "cenário marcado pela subserviência no latifúndio.",
+          "explanation": "Correta. O “romance de 30” denuncia as relações sociais do Nordeste. Aqui, moradores e rendeiros se curvam ao coronel (“chapéu na mão”, “seu coronel”), e a miséria convive com o poder do latifúndio."
+        },
+        {
+          "text": "crítica social sobre a configuração das famílias.",
+          "explanation": "A crítica social do trecho se dirige à dependência dos trabalhadores, não à configuração das famílias."
+        },
+        {
+          "text": "origem dos engenhos de produção de açúcar.",
+          "explanation": "O texto não conta a origem dos engenhos de açúcar."
+        },
+        {
+          "text": "densidade psicológica das personagens.",
+          "explanation": "As personagens são vistas de fora, como tipos sociais; o texto não explora a densidade psicológica delas."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q11",
+      "source": "ENEM 2026 – Linguagens, questão 11 (Inep)",
+      "kind": "Objective",
+      "subject": "gramatica-uso",
+      "statement": "**Texto para as Questões de 09 a 13.**\n\n```\n 1 MEU AVÔ ME LEVAVA sempre em suas visitas de corregedor às terras de seu engenho. Ia ver de perto os seus\n 2 moradores, dar uma visita de senhor nos seus campos. O velho José Paulino gostava de percorrer a sua propriedade, de\n 3 andá-la canto por canto, entrar pelas suas matas, olhar as suas nascentes, saber das precisões de seu povo, dar os seus\n 4 gritos de chefe, ouvir queixas e implantar a ordem. Andávamos muito nessas suas visitas de patriarca. Ele parava de porta\n 5 em porta, batendo com a tabica de cipó-pau nas janelas fechadas. Acudia sempre uma mulher de cara de necessidade:\n 6 a pobre mulher que paria os seus muitos filhos em cama de vara e criava-os até grandes com o leite de seus úberes de\n 7 mochila. Elas respondiam pelos maridos:\n 8 — Anda no roçado.\n 9 — Está doente.\n10 — Foi pra rua comprar gás.\n11 Outras se lastimavam de doenças em casa, com os meninos de sezão e o pai entrevado em cima da cama. E quando\n12 o meu avô queria saber por que o Zé Ursulino não vinha para os seus dias no eito, elas arranjavam desculpas:\n13 — Levantou-se hoje do reumatismo.\n14 O meu avô então gritava:\n15 — Boto pra fora. Gente safada, com quatro dias de serviço adiantado e metidos no eito do Engenho Novo. Pensam\n16 que eu não sei? Toco fogo na casa.\n17 — É mentira, seu coronel. Zé Ursulino nem pode andar. Tomou até purga de batata. O povo foi contar mentira pro\n18 senhor. Santa Luzia me cegue, se estou inventando.\n19 E os meninos nus, de barriga tinindo como bodoque. E o mais pequeno na lama, brincando com o borro sujo como\n20 se fosse com areia da praia.\n21 — Estamos morrendo de fome. Deus quisera que Zé Ursulino estivesse com saúde.\n22 — Diga a ele que pra semana começa o corte da cana.\n23 E quase sempre mais adiante nós encontrávamos Zé Ursulino de cacete na mão e com a sua saúde bem rija.\n24 — Já disse à sua mulher que lhe boto pra fora. Não vai trabalhar na “fazenda”, mas anda vadiando por aí. Não quero\n25 cabra safado no meu engenho.\n26 E era a mesma conversa. Que pra semana ia na certa. Que andava doente de novo, com dores pelo corpo todo.\n27 Doutras vezes batíamos a uma porta aonde não acudia ninguém. Mais adiante a família toda estava pegada na\n28 enxada: o homem, a mulher, os meninos. E vinha logo de chapéu na mão, pedir as suas ordens. Era um rendeiro que não\n29 tinha a obrigação dos três dias no eito. Pagava o foro e ficava livre da servidão da bagaceira. O seu roçado de algodão\n30 e de fava garantia essa meia liberdade que gozava. Então meu avô perguntava pelo que se passava nos arredores, se\n31 alguém andava vendendo algodão por fora ou tirando lenha da mata para vender.\n32 — Que eu saiba, não, seu coronel.\n33 — Pois você vigie por aqui.\n34 E depois:\n35 — Cabra bom — me dizia. — Nunca me deu trabalho.\n36 E numa casa de palha uma mulher branca, como de madapolão, sem uma gota de sangue na cara, com um menino\n37 pequeno engatinhando no chão quente do terreiro e o outro de peito, nos braços: era a mulher de Chico Baixinho. Tinha\n38 parido há oito dias, e o marido no mundo.\n39 — Ninguém sabe onde ele anda, seu coronel. Aquilo é um desgraçado. Me deixou em cima da cama com a barriga\n40 rachando, e danou-se. Só não morri à míngua porque o povo daqui socorreu.\n41 O meu avô dizia para ela ir buscar bacalhau no engenho.\n42 Noutra casa o povo todo estava caído de sezão. Tinham voltado da várzea de Goiana amarelos e inchados de paludismo.\n43 — Mande o menino buscar quinino no engenho. Vocês saem daqui com saúde e voltam assim em petição de miséria.\n44 Vão outra vez pra Goiana.\n45 Eram assim as viagens do meu avô, quando ele saía a correr todas as suas grotas, revendo os pés de pau de seu\n46 engenho. Ninguém lhe tocava num capão de mato, que era mesmo que arrancar um pedaço de seu corpo. Podiam roubar\n47 as mandiocas que plantava pelas chãs, mas não lhe bulissem nas matas. Ele mesmo, quando queria fazer qualquer obra,\n48 mandava comprar madeira nos outros engenhos. Os seus paus-d’arco, as suas perobas, os seus corações-de-negro\n49 cresciam indiferentes ao machado e às serras.\n50 [...]\n```\n\nREGO, José Lins do. **Menino de engenho**. Rio de Janeiro: José Olympio, 2010.\n\nAo apresentar elementos humanos e sociais na ficção, o texto emprega marcas linguísticas regionais, como em:",
+      "options": [
+        {
+          "text": "“Andávamos muito nessas suas visitas de patriarca”. (l. 4)",
+          "explanation": "A frase está na norma-padrão e não traz marca regional."
+        },
+        {
+          "text": "“— Boto pra fora”. (l. 15)",
+          "explanation": "“Boto pra fora” é fala coloquial, comum em várias regiões do país, e não uma marca regional específica."
+        },
+        {
+          "text": "“— Estamos morrendo de fome”. (l. 21)",
+          "explanation": "A expressão é corrente em todo o português do Brasil."
+        },
+        {
+          "text": "“Não quero cabra safado no meu engenho”. (l. 24-25)",
+          "explanation": "Correta. “Cabra”, no sentido de homem, é uma palavra típica do Nordeste, empregada na fala do avô."
+        },
+        {
+          "text": "“Então meu avô perguntava pelo que se passava nos arredores”. (l. 30)",
+          "explanation": "A frase está na norma-padrão, sem traço regional."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q12",
+      "source": "ENEM 2026 – Linguagens, questão 12 (Inep)",
+      "kind": "Objective",
+      "subject": "gramatica-uso",
+      "statement": "**Texto para as Questões de 09 a 13.**\n\n```\n 1 MEU AVÔ ME LEVAVA sempre em suas visitas de corregedor às terras de seu engenho. Ia ver de perto os seus\n 2 moradores, dar uma visita de senhor nos seus campos. O velho José Paulino gostava de percorrer a sua propriedade, de\n 3 andá-la canto por canto, entrar pelas suas matas, olhar as suas nascentes, saber das precisões de seu povo, dar os seus\n 4 gritos de chefe, ouvir queixas e implantar a ordem. Andávamos muito nessas suas visitas de patriarca. Ele parava de porta\n 5 em porta, batendo com a tabica de cipó-pau nas janelas fechadas. Acudia sempre uma mulher de cara de necessidade:\n 6 a pobre mulher que paria os seus muitos filhos em cama de vara e criava-os até grandes com o leite de seus úberes de\n 7 mochila. Elas respondiam pelos maridos:\n 8 — Anda no roçado.\n 9 — Está doente.\n10 — Foi pra rua comprar gás.\n11 Outras se lastimavam de doenças em casa, com os meninos de sezão e o pai entrevado em cima da cama. E quando\n12 o meu avô queria saber por que o Zé Ursulino não vinha para os seus dias no eito, elas arranjavam desculpas:\n13 — Levantou-se hoje do reumatismo.\n14 O meu avô então gritava:\n15 — Boto pra fora. Gente safada, com quatro dias de serviço adiantado e metidos no eito do Engenho Novo. Pensam\n16 que eu não sei? Toco fogo na casa.\n17 — É mentira, seu coronel. Zé Ursulino nem pode andar. Tomou até purga de batata. O povo foi contar mentira pro\n18 senhor. Santa Luzia me cegue, se estou inventando.\n19 E os meninos nus, de barriga tinindo como bodoque. E o mais pequeno na lama, brincando com o borro sujo como\n20 se fosse com areia da praia.\n21 — Estamos morrendo de fome. Deus quisera que Zé Ursulino estivesse com saúde.\n22 — Diga a ele que pra semana começa o corte da cana.\n23 E quase sempre mais adiante nós encontrávamos Zé Ursulino de cacete na mão e com a sua saúde bem rija.\n24 — Já disse à sua mulher que lhe boto pra fora. Não vai trabalhar na “fazenda”, mas anda vadiando por aí. Não quero\n25 cabra safado no meu engenho.\n26 E era a mesma conversa. Que pra semana ia na certa. Que andava doente de novo, com dores pelo corpo todo.\n27 Doutras vezes batíamos a uma porta aonde não acudia ninguém. Mais adiante a família toda estava pegada na\n28 enxada: o homem, a mulher, os meninos. E vinha logo de chapéu na mão, pedir as suas ordens. Era um rendeiro que não\n29 tinha a obrigação dos três dias no eito. Pagava o foro e ficava livre da servidão da bagaceira. O seu roçado de algodão\n30 e de fava garantia essa meia liberdade que gozava. Então meu avô perguntava pelo que se passava nos arredores, se\n31 alguém andava vendendo algodão por fora ou tirando lenha da mata para vender.\n32 — Que eu saiba, não, seu coronel.\n33 — Pois você vigie por aqui.\n34 E depois:\n35 — Cabra bom — me dizia. — Nunca me deu trabalho.\n36 E numa casa de palha uma mulher branca, como de madapolão, sem uma gota de sangue na cara, com um menino\n37 pequeno engatinhando no chão quente do terreiro e o outro de peito, nos braços: era a mulher de Chico Baixinho. Tinha\n38 parido há oito dias, e o marido no mundo.\n39 — Ninguém sabe onde ele anda, seu coronel. Aquilo é um desgraçado. Me deixou em cima da cama com a barriga\n40 rachando, e danou-se. Só não morri à míngua porque o povo daqui socorreu.\n41 O meu avô dizia para ela ir buscar bacalhau no engenho.\n42 Noutra casa o povo todo estava caído de sezão. Tinham voltado da várzea de Goiana amarelos e inchados de paludismo.\n43 — Mande o menino buscar quinino no engenho. Vocês saem daqui com saúde e voltam assim em petição de miséria.\n44 Vão outra vez pra Goiana.\n45 Eram assim as viagens do meu avô, quando ele saía a correr todas as suas grotas, revendo os pés de pau de seu\n46 engenho. Ninguém lhe tocava num capão de mato, que era mesmo que arrancar um pedaço de seu corpo. Podiam roubar\n47 as mandiocas que plantava pelas chãs, mas não lhe bulissem nas matas. Ele mesmo, quando queria fazer qualquer obra,\n48 mandava comprar madeira nos outros engenhos. Os seus paus-d’arco, as suas perobas, os seus corações-de-negro\n49 cresciam indiferentes ao machado e às serras.\n50 [...]\n```\n\nREGO, José Lins do. **Menino de engenho**. Rio de Janeiro: José Olympio, 2010.\n\nNa organização do texto, a predominância do tempo verbal pretérito imperfeito, exemplificado em “levava” (l. 1), “gostava” (l. 2) e “acudia” (l. 5), contribui para a construção de um(a)",
+      "options": [
+        {
+          "text": "comportamento desejável.",
+          "explanation": "O pretérito imperfeito descreve ações habituais do passado, não indica o que seria desejável."
+        },
+        {
+          "text": "imagem memorialista.",
+          "explanation": "Correta. O imperfeito (“levava”, “gostava”, “acudia”) apresenta ações repetidas e lembradas, como numa recordação da infância feita pelo neto, o que constrói a imagem memorialista do texto."
+        },
+        {
+          "text": "sequência dialogal.",
+          "explanation": "O diálogo aparece nas falas dos personagens; o tempo verbal que predomina na narração não constrói a sequência dialogal."
+        },
+        {
+          "text": "princípio moral.",
+          "explanation": "O texto não propõe um princípio moral; apenas relembra e descreve hábitos do avô."
+        },
+        {
+          "text": "ponto de vista.",
+          "explanation": "O imperfeito não define o ponto de vista. Esse papel é do narrador em primeira pessoa, que já existe no texto."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q13",
+      "source": "ENEM 2026 – Linguagens, questão 13 (Inep)",
+      "kind": "Objective",
+      "subject": "literatura",
+      "statement": "**Texto para as Questões de 09 a 13.**\n\n```\n 1 MEU AVÔ ME LEVAVA sempre em suas visitas de corregedor às terras de seu engenho. Ia ver de perto os seus\n 2 moradores, dar uma visita de senhor nos seus campos. O velho José Paulino gostava de percorrer a sua propriedade, de\n 3 andá-la canto por canto, entrar pelas suas matas, olhar as suas nascentes, saber das precisões de seu povo, dar os seus\n 4 gritos de chefe, ouvir queixas e implantar a ordem. Andávamos muito nessas suas visitas de patriarca. Ele parava de porta\n 5 em porta, batendo com a tabica de cipó-pau nas janelas fechadas. Acudia sempre uma mulher de cara de necessidade:\n 6 a pobre mulher que paria os seus muitos filhos em cama de vara e criava-os até grandes com o leite de seus úberes de\n 7 mochila. Elas respondiam pelos maridos:\n 8 — Anda no roçado.\n 9 — Está doente.\n10 — Foi pra rua comprar gás.\n11 Outras se lastimavam de doenças em casa, com os meninos de sezão e o pai entrevado em cima da cama. E quando\n12 o meu avô queria saber por que o Zé Ursulino não vinha para os seus dias no eito, elas arranjavam desculpas:\n13 — Levantou-se hoje do reumatismo.\n14 O meu avô então gritava:\n15 — Boto pra fora. Gente safada, com quatro dias de serviço adiantado e metidos no eito do Engenho Novo. Pensam\n16 que eu não sei? Toco fogo na casa.\n17 — É mentira, seu coronel. Zé Ursulino nem pode andar. Tomou até purga de batata. O povo foi contar mentira pro\n18 senhor. Santa Luzia me cegue, se estou inventando.\n19 E os meninos nus, de barriga tinindo como bodoque. E o mais pequeno na lama, brincando com o borro sujo como\n20 se fosse com areia da praia.\n21 — Estamos morrendo de fome. Deus quisera que Zé Ursulino estivesse com saúde.\n22 — Diga a ele que pra semana começa o corte da cana.\n23 E quase sempre mais adiante nós encontrávamos Zé Ursulino de cacete na mão e com a sua saúde bem rija.\n24 — Já disse à sua mulher que lhe boto pra fora. Não vai trabalhar na “fazenda”, mas anda vadiando por aí. Não quero\n25 cabra safado no meu engenho.\n26 E era a mesma conversa. Que pra semana ia na certa. Que andava doente de novo, com dores pelo corpo todo.\n27 Doutras vezes batíamos a uma porta aonde não acudia ninguém. Mais adiante a família toda estava pegada na\n28 enxada: o homem, a mulher, os meninos. E vinha logo de chapéu na mão, pedir as suas ordens. Era um rendeiro que não\n29 tinha a obrigação dos três dias no eito. Pagava o foro e ficava livre da servidão da bagaceira. O seu roçado de algodão\n30 e de fava garantia essa meia liberdade que gozava. Então meu avô perguntava pelo que se passava nos arredores, se\n31 alguém andava vendendo algodão por fora ou tirando lenha da mata para vender.\n32 — Que eu saiba, não, seu coronel.\n33 — Pois você vigie por aqui.\n34 E depois:\n35 — Cabra bom — me dizia. — Nunca me deu trabalho.\n36 E numa casa de palha uma mulher branca, como de madapolão, sem uma gota de sangue na cara, com um menino\n37 pequeno engatinhando no chão quente do terreiro e o outro de peito, nos braços: era a mulher de Chico Baixinho. Tinha\n38 parido há oito dias, e o marido no mundo.\n39 — Ninguém sabe onde ele anda, seu coronel. Aquilo é um desgraçado. Me deixou em cima da cama com a barriga\n40 rachando, e danou-se. Só não morri à míngua porque o povo daqui socorreu.\n41 O meu avô dizia para ela ir buscar bacalhau no engenho.\n42 Noutra casa o povo todo estava caído de sezão. Tinham voltado da várzea de Goiana amarelos e inchados de paludismo.\n43 — Mande o menino buscar quinino no engenho. Vocês saem daqui com saúde e voltam assim em petição de miséria.\n44 Vão outra vez pra Goiana.\n45 Eram assim as viagens do meu avô, quando ele saía a correr todas as suas grotas, revendo os pés de pau de seu\n46 engenho. Ninguém lhe tocava num capão de mato, que era mesmo que arrancar um pedaço de seu corpo. Podiam roubar\n47 as mandiocas que plantava pelas chãs, mas não lhe bulissem nas matas. Ele mesmo, quando queria fazer qualquer obra,\n48 mandava comprar madeira nos outros engenhos. Os seus paus-d’arco, as suas perobas, os seus corações-de-negro\n49 cresciam indiferentes ao machado e às serras.\n50 [...]\n```\n\nREGO, José Lins do. **Menino de engenho**. Rio de Janeiro: José Olympio, 2010.\n\nNesse fragmento, o narrador revela uma sensibilidade estética materializada na",
+      "options": [
+        {
+          "text": "ordem dos fatos narrados.",
+          "explanation": "A ordem dos fatos é simples, uma sucessão de visitas, e não revela sensibilidade estética especial."
+        },
+        {
+          "text": "descrição do trabalho no engenho.",
+          "explanation": "O trabalho no engenho aparece de relance, em falas, e não é descrito de modo estético."
+        },
+        {
+          "text": "visão impressionista da paisagem.",
+          "explanation": "Há poucas referências à paisagem, e elas não têm caráter impressionista."
+        },
+        {
+          "text": "linguagem usada pelo grupo retratado.",
+          "explanation": "Correta. O narrador incorpora as falas populares (“Boto pra fora”, “Santa Luzia me cegue”, “seu coronel”), dando valor estético à linguagem dos moradores do engenho."
+        },
+        {
+          "text": "caracterização da imagem idealizada do avô.",
+          "explanation": "O avô aparece como autoritário e duro (“Toco fogo na casa”), não como imagem idealizada."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q14",
+      "source": "ENEM 2026 – Linguagens, questão 14 (Inep)",
+      "kind": "Objective",
+      "subject": "artes-corpo-tecnologia",
+      "statement": "Quem estabelece o que é aceito ou não dentro do futebol? Quem cria as regras do esporte? Como o jogador deve ou não jogar? A avaliação dos atletas, o rendimento esperado, a dinâmica em campo, o tempo de trabalho de cada treinador, as contratações. Tudo se relaciona aos números, inclusive o retorno financeiro. Tais mudanças, ocorridas não só no modo de jogar mas também no de torcer, trazem consigo um processo de transformação histórico, político, econômico e social. Se quem comanda o futebol é o dinheiro, as grandes empresas decidem como será praticado esse esporte, e o clube tem que fazer valer o investimento. O futebol vira um negócio que tem como agentes: técnicos, imprensa, jogadores, diretoria, presidentes, políticos e principalmente os investidores. E, se o jogador ou o técnico não renderem o esperado, eles certamente serão dispensados.\n\nRIBEIRO, Daniela. **O futebol**: reflexão a partir de Eduardo Galeano. Disponível em: www.ludopedio.com.br. Acesso em: 22 jun. 2019 (adaptado).\n\nO texto indica que, na contemporaneidade, o futebol é uma modalidade",
+      "options": [
+        {
+          "text": "regida pelo capital.",
+          "explanation": "Correta. O texto afirma: “Se quem comanda o futebol é o dinheiro, as grandes empresas decidem como será praticado esse esporte”. O futebol é regido pelo capital."
+        },
+        {
+          "text": "orientada à torcida.",
+          "explanation": "O texto cita a mudança no modo de torcer, mas diz que a torcida é afetada pelas decisões do mercado, não que as orienta."
+        },
+        {
+          "text": "pautada pela mídia.",
+          "explanation": "A imprensa aparece apenas como um dos agentes do futebol-negócio."
+        },
+        {
+          "text": "direcionada ao jogador.",
+          "explanation": "O jogador é um dos agentes e pode ser dispensado se não render o esperado; o esporte não é dirigido a ele."
+        },
+        {
+          "text": "organizada pelo clube.",
+          "explanation": "O clube precisa “fazer valer o investimento”: quem comanda são as empresas e os investidores."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q15",
+      "source": "ENEM 2026 – Linguagens, questão 15 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "A poluição plástica em nosso meio ambiente está em níveis alarmantes. Enfrentar o problema vai além de ações fragmentadas e de responsabilização de indivíduos. Uma resposta eficaz para essa crise requer uma mudança sistêmica global envolvendo governos e apoiada pelos consumidores.\n\nJUNTOS É POSSÍVEL! Esta é uma campanha internacional para influenciar líderes globais, governos e indústrias a eliminar o plástico na natureza. Nossa petição foi apresentada no Fórum Mundial das Nações Unidas aos principais líderes globais. Mas você ainda pode fazer parte dessa frente global para salvar os oceanos.\n\nASSINE A PETIÇÃO!\n\nDisponível em: www.wwf.org.br. Acesso em: 15 set. 2025 (adaptado).\n\nAo apresentar um problema social, esse texto objetiva",
+      "options": [
+        {
+          "text": "discutir propostas de combate às crises ambientais.",
+          "explanation": "O texto não discute propostas; apenas diz que é preciso uma mudança sistêmica e convida a assinar uma petição."
+        },
+        {
+          "text": "promover a adesão a uma campanha contra a poluição.",
+          "explanation": "Correta. Depois de apresentar o problema da poluição plástica, o texto chama o leitor a “fazer parte dessa frente global” e termina com o imperativo “ASSINE A PETIÇÃO!”."
+        },
+        {
+          "text": "alertar a população quanto ao uso excessivo de plásticos.",
+          "explanation": "O texto não alerta sobre o uso excessivo de plástico; diz que a responsabilização de indivíduos não basta."
+        },
+        {
+          "text": "incentivar a criação de movimentos em defesa dos oceanos.",
+          "explanation": "O texto convida a aderir a uma campanha já existente, não a criar novos movimentos."
+        },
+        {
+          "text": "informar sobre a eficácia de ações coletivas para o bem comum.",
+          "explanation": "O texto não informa sobre a eficácia de ações coletivas: apresenta uma campanha e pede adesão a ela."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q16",
+      "source": "ENEM 2026 – Linguagens, questão 16 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "![Infográfico sobre a Lei Rouanet. Desde 1992, quando a lei começou a funcionar, já foram investidos mais de R$ 28,5 bilhões em cerca de 75.000 projetos. Orçamento da Lei Rouanet em 2024: R$ 3 bilhões. Mais de 4.500 projetos patrocinados por ano, por cerca de 4.600 empresas e 11.000 pessoas físicas. De acordo com pesquisa da Fundação Getúlio Vargas (FGV) em 2018, a cada R$ 1 investido em projetos, por meio da Lei Rouanet, R$ 1,59 retornou para a sociedade, considerando toda a cadeia produtiva envolvida. O impacto econômico total (direto e indireto) da Lei Rouanet sobre a economia brasileira desde sua criação foi de R$ 49,8 bilhões.](img/enem/2026/linguagens/q16-1.png)\n\nDisponível em: www.gov.br/cultura. Acesso em: 24 jan. 2024.\n\nAo relacionar informações e dados sobre a Lei Rouanet, esse infográfico objetiva",
+      "options": [
+        {
+          "text": "captar recursos financeiros para projetos culturais.",
+          "explanation": "O infográfico informa resultados; não pede nem busca recursos para projetos."
+        },
+        {
+          "text": "fomentar políticas públicas para o fortalecimento da cultura.",
+          "explanation": "O infográfico mostra números, não propõe nem defende políticas públicas."
+        },
+        {
+          "text": "ampliar o acesso dos cidadãos à cultura por meio de dispositivos legais.",
+          "explanation": "Não há informação sobre acesso dos cidadãos à cultura."
+        },
+        {
+          "text": "regulamentar o financiamento de eventos culturais mediante edital público.",
+          "explanation": "O infográfico não regulamenta nem trata de editais."
+        },
+        {
+          "text": "evidenciar a amplitude dos efeitos positivos de ações de incentivo à cultura.",
+          "explanation": "Correta. Os números (R$ 28,5 bilhões investidos em cerca de 75 mil projetos, R$ 1,59 de retorno para cada R$ 1, impacto de R$ 49,8 bilhões) mostram a dimensão dos efeitos positivos da lei."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-linguagens-q17",
+      "source": "ENEM 2026 – Linguagens, questão 17 (Inep)",
+      "kind": "Objective",
+      "subject": "artes-corpo-tecnologia",
+      "statement": "Nas sociedades urbanas modernas, níveis adequados de atividade física somente são mantidos quando uma forte motivação está continuamente presente; quer dizer, quando o indivíduo percebe os benefícios da atividade física para sua vida, superando as dificuldades para realizar tais ações, e quando as forças sociais oferecem mais elementos facilitadores do que barreiras. A motivação para a prática regular de atividades físicas, visando à saúde e ao bem-estar, é resultante de uma complexa interação de variáveis psicológicas, sociais, ambientais e até genéticas. Enquanto alguns fatores são difíceis de modificar, como a hereditariedade, a escolaridade e o nível socioeconômico, outros são modificáveis por meio de informação, experiências agradáveis, desenvolvimento de habilidades e redução de barreiras que dificultam ou impedem essas mudanças.\n\nNAHAS, Markus V. **Atividade física, saúde e qualidade de vida**: conceitos e sugestões para um estilo de vida ativo. Florianópolis: Ed. do Autor, 2017 (adaptado).\n\nDe acordo com esse texto, a motivação para um estilo de vida ativo, visando à saúde, depende da",
+      "options": [
+        {
+          "text": "vivência pessoal, coletiva e variada de atividades físicas.",
+          "explanation": "O texto não fala em variedade de vivências coletivas; fala em fatores que influenciam a motivação."
+        },
+        {
+          "text": "superação individual de dificuldades ao acesso à atividade física.",
+          "explanation": "O texto diz que a motivação resulta de fatores psicológicos, sociais, ambientais e genéticos, não só da superação individual de dificuldades."
+        },
+        {
+          "text": "sistematização de conhecimentos sobre exercícios físicos na escola.",
+          "explanation": "A escola e a sistematização de conhecimentos não são mencionadas."
+        },
+        {
+          "text": "promoção de mudanças na organização do tempo na sociedade atual.",
+          "explanation": "A organização do tempo na sociedade não é citada como fator."
+        },
+        {
+          "text": "consideração de fatores de ordem socioambiental, biológica e psíquica.",
+          "explanation": "Correta. O texto diz que a motivação decorre de “complexa interação de variáveis psicológicas, sociais, ambientais e até genéticas”, o que equivale a fatores socioambientais, biológicos e psíquicos."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-linguagens-q18",
+      "source": "ENEM 2026 – Linguagens, questão 18 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "Poucas obras surgidas durante a pandemia tiveram tanto impacto quanto a série de quadrinhos Confinada. Todas as semanas, centenas de milhares de leitores acompanhavam o desenrolar das vidas de Fran, a influenciadora digital, e de Ju, a trabalhadora doméstica que se vê coagida a passar a quarentena com a influenciadora. Enquanto Fran dá dicas de saúde e assina contratos de publicidade, Ju faz o trabalho de três e vive seu próprio confinamento, que tem vista para o mar e para a hipocrisia que ela, com espírito crítico e senso de justiça, aos poucos passa a enfrentar.\n\nIdealizada pela mesma dupla criadora do sucesso de Os santos, a série Confinada revela, com humor ferino e trazendo à tona dramas próximos a tantos brasileiros, as engrenagens racistas e classistas da nossa sociedade, mas também apresenta uma geração que decidiu tomar o protagonismo da sua história e criar uma nova realidade.\n\nASSIS, Leandro; OLIVEIRA, Triscila. **Confinada**. São Paulo: Todavia, 2021 (adaptado).\n\nUm trecho que caracteriza esse texto como resenha, por apresentar uma marca de avaliação do autor, é:",
+      "options": [
+        {
+          "text": "“obras surgidas durante a pandemia”.",
+          "explanation": "É uma informação neutra, que apenas situa a época das obras."
+        },
+        {
+          "text": "“Fran dá dicas de saúde”.",
+          "explanation": "É um fato do enredo, não uma avaliação."
+        },
+        {
+          "text": "“seu próprio confinamento”.",
+          "explanation": "Descreve a situação da personagem, sem juízo de valor."
+        },
+        {
+          "text": "“com humor ferino”.",
+          "explanation": "Correta. “Humor ferino” é um adjetivo avaliativo: o autor expressa sua opinião sobre a obra, e é isso que distingue a resenha de um simples resumo."
+        },
+        {
+          "text": "“o protagonismo da sua história”.",
+          "explanation": "Descreve o que a obra mostra sobre uma geração, sem juízo do autor sobre a obra."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q19",
+      "source": "ENEM 2026 – Linguagens, questão 19 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "**A LITERATURA BRASILIENSE NÃO EXISTE. É PURA FICÇÃO.**\n\n```\nNenhum(a) professor(a) ou aluno(a) da\nrede oficial ou da rede particular de\nensino do Distrito Federal será\nobrigado(a), nem por força da lei, a\ncomprar, ler, interpretar ou mesmo\ndecorar nenhum dos poemas que constam\ndeste livro. Só vale se for por amor.\n\n(resposta do autor ao projeto de lei que\ntorna “obrigatório” o ensino de\n“literatura brasiliense” nas escolas)\n\nPobre da literatura que precisa de um\ndecreto para existir.\n\nLiteratura Brasiliense é o Diário Oficial.\n\na poesia é necessária,\nmas não obrigatória.\n\nse obrigatória, deixa de\nser poesia. passa a ser burocracia.\n```\n\nBEHR, Nicolas. **Poesília**: poesia pau brasília. Brasília: L.G.E. Editora, 2010 (adaptado).\n\nEsse poema é construído com base em um gênero do contexto legal para provocar reflexão sobre a",
+      "options": [
+        {
+          "text": "qualidade da produção literária em Brasília.",
+          "explanation": "O poema não avalia a qualidade da produção literária de Brasília."
+        },
+        {
+          "text": "imposição da literatura brasiliense nas escolas.",
+          "explanation": "Correta. O poema imita a linguagem de uma lei (“Nenhum(a) professor(a)… será obrigado(a)”) para criticar o projeto que tornaria obrigatório o ensino da “literatura brasiliense” (“a poesia é necessária, mas não obrigatória”)."
+        },
+        {
+          "text": "importância da formação literária na capital do país.",
+          "explanation": "O poema não defende a formação literária, e sim a liberdade de ler “por amor”."
+        },
+        {
+          "text": "variedade de textos literários brasilienses no contexto escolar.",
+          "explanation": "A variedade de textos no contexto escolar não é discutida."
+        },
+        {
+          "text": "normatização de processos burocráticos nas escolas brasilienses.",
+          "explanation": "A burocracia aparece como metáfora do que a poesia vira quando é obrigatória; o tema é a imposição, não a normatização de processos nas escolas."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q20",
+      "source": "ENEM 2026 – Linguagens, questão 20 (Inep)",
+      "kind": "Objective",
+      "subject": "literatura",
+      "statement": "**TEXTO 1**\n\n**A possíveis leitores**\n\nEste livro é como um livro qualquer. Mas eu ficaria contente se fosse lido apenas por pessoas de alma já formada. Aquelas que sabem que a aproximação, do que quer que seja, se faz gradualmente e penosamente — atravessando inclusive o oposto daquilo que se vai aproximar. Aquelas pessoas que, só elas, entenderão bem devagar que este livro nada tira de ninguém. A mim, por exemplo, o personagem G. H. foi dando pouco a pouco uma alegria difícil; mas chama-se alegria.\n\nLISPECTOR, Clarice. **A paixão segundo G. H.** Rio de Janeiro: Rocco, 2020.\n\n**TEXTO 2**\n\nLi A paixão segundo G. H. em 1987, há vinte e cinco anos, portanto. Foi uma leitura avassaladora. Foi uma descoberta, uma descoberta de amplas e incalculáveis proporções. Para falar dos efeitos da leitura de Clarice Lispector na minha vida, no meu ser, em tudo que sou, não posso me permitir ser parcimonioso no uso das palavras; tenho que usar, necessariamente, expressões que deem pelo menos uma ideia do que eu gostaria de expressar. É por isso que digo uma descoberta de amplas e incalculáveis proporções, porque foi assim, de fato.\n\nARRUDA, Vasco. **G. H. vinte e cinco anos depois**. Disponível em: blogs.opovo.com.br. Acesso em: 18 set. 2025 (adaptado).\n\nOs textos 1 e 2 abordam o livro A paixão segundo G. H., de Clarice Lispector, respectivamente, na perspectiva da autora e na de um leitor. A aproximação entre os textos revela o(a)",
+      "options": [
+        {
+          "text": "visão crítica em relação ao universo ficcional.",
+          "explanation": "Nenhum dos textos critica o universo ficcional do livro."
+        },
+        {
+          "text": "valorização da erudição na experiência leitora.",
+          "explanation": "O leitor do texto 2 fala de emoção e descoberta, não de erudição."
+        },
+        {
+          "text": "caráter de seletividade da literatura como arte.",
+          "explanation": "A seleção de leitores aparece só no texto 1; o texto 2 não mostra seletividade da literatura, mas o efeito da leitura sobre um leitor."
+        },
+        {
+          "text": "dificuldade para a compreensão da linguagem literária.",
+          "explanation": "O leitor do texto 2 relata uma leitura “avassaladora” e uma descoberta, não dificuldade de compreensão."
+        },
+        {
+          "text": "concretização do processo de leitura almejada pela autora.",
+          "explanation": "Correta. A autora quer leitores que vão se aproximando devagar e que o livro lhes traga alegria. O leitor do texto 2 vive uma leitura avassaladora, uma descoberta que o marcou. Ele é o tipo de leitor que ela esperava."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-linguagens-q21",
+      "source": "ENEM 2026 – Linguagens, questão 21 (Inep)",
+      "kind": "Objective",
+      "subject": "gramatica-uso",
+      "statement": "**Lendas e encantarias: cultura paraense expressa na obra de Dona Onete**\n\nBanzeiro, do álbum de mesmo nome, é uma das principais músicas de trabalho de Dona Onete. Regravada pela cantora Daniela Mercury em 2017, a música viralizou.\n\nBanzeiro, de acordo com o Dicionário Caldas Aulete, é uma “série de ondas formadas pela pororoca ou pela passagem de uma embarcação a vapor e que quebra violentamente na praia ou nas margens do rio”. “Pororoca”, por sua vez, é um “fenômeno que ocorre próximo à foz de rios volumosos, como o Amazonas, e que consiste na formação de grandes ondas, que se deslocam com grande estrondo, destruindo tudo o que encontram em seu caminho”.\n\nNa música, Dona Onete convida o público para um banho de chuva, um banho de cheiro, para depois nos jogarmos no banzeiro. A letra traz duas outras expressões que remetem à flora do entorno do Rio Amazonas, como a pataqueira e a priprioca. Ambas as ervas, de acordo com o site da Prefeitura de Belém, fazem parte da flora aromática do mercado Ver-o-Peso, que é composta por 78 espécies, sendo 47 nativas e 31 exóticas.\n\nDisponível em: https://agenciabrasil.ebc.com.br. Acesso em: 25 jan. 2025 (adaptado).\n\nDe acordo com esse texto, a incorporação de elementos da cultura da região Norte do Brasil na obra de Dona Onete contribui para",
+      "options": [
+        {
+          "text": "valorizar a identidade linguística paraense.",
+          "explanation": "Correta. O texto destaca palavras e expressões do universo amazônico paraense (“banzeiro”, “pororoca”, “pataqueira”, “priprioca”) nas letras de Dona Onete, valorizando a identidade linguística do Pará."
+        },
+        {
+          "text": "explorar a influência indígena no folclore brasileiro.",
+          "explanation": "O texto não trata de folclore nem de influência indígena."
+        },
+        {
+          "text": "apresentar os costumes nortistas sob o aspecto místico.",
+          "explanation": "Apesar do título “lendas e encantarias”, o texto trata de palavras e plantas, não de costumes sob aspecto místico."
+        },
+        {
+          "text": "gerar reflexão sobre a variedade linguística daquela região.",
+          "explanation": "O texto apresenta e define os termos, mas não propõe reflexão sobre a variação linguística da região."
+        },
+        {
+          "text": "permitir a promoção da cultura paraense por outros artistas.",
+          "explanation": "A regravação por Daniela Mercury é um fato citado, não aquilo a que a incorporação de elementos regionais contribui."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q22",
+      "source": "ENEM 2026 – Linguagens, questão 22 (Inep)",
+      "kind": "Objective",
+      "subject": "gramatica-uso",
+      "statement": "**CAPÍTULO II**\n\n**DOS PRODUTOS E SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO**\n\nArt. 4º A utilização de produtos ou serviços de tecnologia da informação por crianças e adolescentes tem como fundamentos:\n\nI – a garantia de sua proteção integral;\n\nII – a prevalência absoluta de seus interesses;\n\nIII – a condição peculiar de pessoa em desenvolvimento biopsicossocial;\n\nIV – a segurança contra intimidação, exploração, abuso, ameaça e outras formas de violência;\n\n[...]\n\nVIII – a promoção da educação digital, com foco no desenvolvimento da cidadania e do senso crítico para o uso seguro e responsável da tecnologia; e\n\nIX – a transparência e a responsabilidade no tratamento de dados pessoais de crianças e de adolescentes.\n\nBRASIL. **Lei n. 15 211, de 17 de setembro de 2025**. Estatuto Digital da Criança e do Adolescente (ECA Digital). Disponível em: www.planalto.gov.br. Acesso em: 13 set. 2025 (adaptado).\n\nEsse artigo do Estatuto Digital da Criança e do Adolescente cumpre a função referencial da linguagem ao",
+      "options": [
+        {
+          "text": "regular acessos à internet.",
+          "explanation": "O artigo não regula o acesso à internet; trata dos fundamentos do uso de tecnologia por crianças e adolescentes."
+        },
+        {
+          "text": "determinar princípios legais.",
+          "explanation": "Correta. O artigo apresenta, de forma objetiva e denotativa, os “fundamentos” (proteção integral, prevalência dos interesses da criança etc.) do uso de produtos e serviços de TI. Ele informa princípios legais, e isso caracteriza a função referencial."
+        },
+        {
+          "text": "estabelecer aplicações da lei.",
+          "explanation": "O artigo lista princípios, não estabelece como a lei será aplicada."
+        },
+        {
+          "text": "disciplinar usos das tecnologias.",
+          "explanation": "Disciplinar usos é função da lei como um todo; o artigo apresenta fundamentos."
+        },
+        {
+          "text": "definir regras de conduta virtual.",
+          "explanation": "O artigo não traz regras de conduta, e sim princípios."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q23",
+      "source": "ENEM 2026 – Linguagens, questão 23 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "Em um minúsculo planeta, vive o Pequeno Príncipe Preto. Além dele, existe apenas uma árvore Baobá, sua única companheira. Quando chegam as ventanias, o menino viaja por diferentes planetas.\n\nÉ assim que ele conhece o rei, a raposa e... as crianças do planeta Terra. Nessa jornada, o Pequeno Príncipe Preto espalha o amor, deixando as sementes da Baobá por onde passa, na esperança de que todos cultivem mais a empatia.\n\nO autor criou uma delicada história sobre a importância de valorizarmos quem somos e de onde viemos. E, principalmente, sobre a força dos laços de carinho e afeto. Afinal, como diz o Pequeno Príncipe Preto, juntos e juntas todos ganhamos.\n\nFRANÇA, Rodrigo. **O Pequeno Príncipe Preto**. Rio de Janeiro: Nova Fronteira, 2020 (adaptado).\n\nEsse texto figura na quarta capa de um livro e caracteriza-se por",
+      "options": [
+        {
+          "text": "indicar o nome do autor da obra.",
+          "explanation": "O nome do autor aparece só na referência, e não no texto de quarta capa."
+        },
+        {
+          "text": "comparar a obra a um clássico literário.",
+          "explanation": "O texto não compara a obra a nenhum clássico."
+        },
+        {
+          "text": "destacar aspectos relevantes da obra.",
+          "explanation": "Correta. A quarta capa resume o enredo e destaca o que há de mais atraente na obra (a jornada do menino, a empatia, o valor da identidade e dos laços), para despertar o interesse do leitor."
+        },
+        {
+          "text": "abordar elementos estruturais da narrativa.",
+          "explanation": "O texto conta o enredo, mas não aborda elementos estruturais como narrador, tempo ou espaço."
+        },
+        {
+          "text": "identificar o personagem principal da história.",
+          "explanation": "O personagem é citado, mas não é isso que caracteriza o gênero: uma quarta capa destaca aspectos relevantes da obra."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-linguagens-q24",
+      "source": "ENEM 2026 – Linguagens, questão 24 (Inep)",
+      "kind": "Objective",
+      "subject": "artes-corpo-tecnologia",
+      "statement": "**TEXTO 1**\n\nO mundo estava mudando e Renina Katz sentia que também sua arte precisava de novos desafios. A artista não sentia, porém, atração pelas ideias do movimento concretista paulista ou mesmo pelo neoconcretismo carioca. Ela seguiu sua própria intuição e, nessa fase, o figurativismo, antes tão importante, foi abandonado, mas somente até certo ponto. Ela aderiu a uma arte que chamou certa vez de “relativamente abstrata”: sobrevivem em seus trabalhos imagens que podem ser identificadas por alusões à paisagem.\n\nBITTENCOURT, Elaine. **Renina Katz**. São Paulo: Lazuli, 2008 (adaptado).\n\n**TEXTO 2**\n\n![Litografia em cores de Renina Katz, Dilúvio: composição quase abstrata de faixas e manchas verde-escuras, rosa, laranja, roxas e brancas, com traços diagonais que lembram chuva e alusões a uma paisagem.](img/enem/2026/linguagens/q24-1.png)\n\nKATZ, Renina. **Dilúvio**. Litografia em cores sobre papel, 70 cm × 64,8 cm. Museu de Arte Contemporânea, São Paulo, 1998. Disponível em: https://acervo.mac.usp.br. Acesso em: 14 maio 2026.\n\nOs elementos apresentados na obra Dilúvio, de Renina Katz, expressam o(a)",
+      "options": [
+        {
+          "text": "adesão à arte neoimpressionista alinhada à tendência estética do século XX.",
+          "explanation": "O texto 1 diz que a artista não aderiu aos movimentos concretista e neoconcretista, e não menciona neoimpressionismo."
+        },
+        {
+          "text": "desenho de paisagens representativo de processos de contemplação da natureza.",
+          "explanation": "A obra não é uma paisagem de contemplação. O texto fala em arte “relativamente abstrata”, com apenas alusões à paisagem."
+        },
+        {
+          "text": "dilema evidenciado no confronto entre a rigidez da arte acadêmica e a livre criatividade.",
+          "explanation": "O texto não menciona confronto entre arte acadêmica e criatividade livre."
+        },
+        {
+          "text": "construção abstrata vinculada às camadas de subjetividade estética da década de 1950.",
+          "explanation": "Correta. A litografia usa formas fragmentadas e cores livres, com apenas alusões à paisagem. Isso corresponde ao que o texto 1 chama de arte “relativamente abstrata”, que abandona em parte o figurativismo e traz uma construção abstrata e subjetiva."
+        },
+        {
+          "text": "provocação aos referenciais estéticos da arte figurativa predominante na década de 1990.",
+          "explanation": "O texto não fala em arte figurativa predominante nos anos 1990; diz que a artista abandonou o figurativismo, mas só até certo ponto."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q25",
+      "source": "ENEM 2026 – Linguagens, questão 25 (Inep)",
+      "kind": "Objective",
+      "subject": "literatura",
+      "statement": "**Herbarium**\n\nFiquei rindo para o céu de névoa atrás da malha apertada dos ramos. Virei de bruços e esmigalhei nos dedos os cogumelos tão macios que minha boca começou a se encher d’água. Fui avançando de rastros até o pequeno vale de sombra debaixo da pedra. Ali era mais frio e maiores os cogumelos pingando um líquido viscoso dos seus chapéus inchados. Salvei uma abelhinha das mandíbulas de uma aranha, permiti que a saúva gigante arrebatasse a aranha e a levasse na cabeça como uma trouxa de roupa esperneando, mas recuei quando apareceu o besouro de lábio leporino. Por um instante me vi refletida em seus olhos facetados. Fez meia-volta e se escondeu no fundo da fresta. Levantei a pedra: o besouro tinha desaparecido, mas no tufo raso vi uma folha que nunca encontrara antes, única. Solitária. Mas que folha era aquela? Tinha a forma aguda de uma foice, o verde do dorso com pintas vermelhas irregulares como pingos de sangue. Uma pequena foice ensanguentada — foi no que se transformou o besouro?\n\nTELLES, Lygia Fagundes. **Seminário dos ratos**. São Paulo: Cia. das Letras, 2009.\n\nNesse fragmento, o relato da narradora revela uma singularidade decorrente do(a)",
+      "options": [
+        {
+          "text": "representação de seres criados pela imaginação.",
+          "explanation": "Os seres do trecho (abelha, aranha, saúva, besouro) são reais; o que é fantástico é a ambígua transformação do besouro em foice, e não a representação de seres imaginários."
+        },
+        {
+          "text": "enumeração caótica de animais e de vegetais.",
+          "explanation": "Os elementos aparecem numa sequência de ações, e não como uma lista caótica."
+        },
+        {
+          "text": "descrição poética do microcosmo da floresta.",
+          "explanation": "Correta. A narradora observa em detalhes um mundo minúsculo (cogumelos, insetos, uma folha em forma de foice) com imagens poéticas (“trouxa de roupa esperneando”, “pingos de sangue”)."
+        },
+        {
+          "text": "destaque ao conflito entre presa e predador.",
+          "explanation": "O episódio da aranha e da saúva é só um detalhe, e não o centro do trecho."
+        },
+        {
+          "text": "espanto diante de um ambiente exótico.",
+          "explanation": "A narradora se move com familiaridade pelo lugar; o que causa estranheza é a folha única, não um ambiente exótico."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-linguagens-q26",
+      "source": "ENEM 2026 – Linguagens, questão 26 (Inep)",
+      "kind": "Objective",
+      "subject": "artes-corpo-tecnologia",
+      "statement": "A atleta de salto com vara Fabiana Murer pretendia chegar aos Jogos Olímpicos de Londres com uma marca próxima dos 5 metros. Para isso, ela precisaria melhorar em 15 centímetros seu recorde. Seus treinadores avaliaram que a técnica de seus saltos estava correta, mas que ela precisaria aumentar a velocidade máxima da corrida antes da decolagem.\n\nUm salto científico. **Veja**, n. 47, 2011 (adaptado).\n\nEntre as capacidades físicas importantes para um bom desempenho no salto com vara, a que tem maior relação com a necessidade dessa atleta é o(a)",
+      "options": [
+        {
+          "text": "coordenação motora.",
+          "explanation": "Os treinadores avaliaram que a técnica dos saltos estava correta, portanto a coordenação não é o problema."
+        },
+        {
+          "text": "resistência aeróbia.",
+          "explanation": "A resistência aeróbia é a capacidade de sustentar esforços prolongados; a corrida de impulso é curta e intensa."
+        },
+        {
+          "text": "flexibilidade.",
+          "explanation": "A flexibilidade não está relacionada ao aumento da velocidade da corrida."
+        },
+        {
+          "text": "equilíbrio.",
+          "explanation": "O equilíbrio não é o fator limitante, já que a técnica está correta."
+        },
+        {
+          "text": "força.",
+          "explanation": "Correta. Aumentar a velocidade máxima numa corrida curta depende de produzir mais força (potência) muscular, sobretudo nas pernas. É a capacidade que mais se relaciona com a necessidade da atleta."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-linguagens-q27",
+      "source": "ENEM 2026 – Linguagens, questão 27 (Inep)",
+      "kind": "Objective",
+      "subject": "artes-corpo-tecnologia",
+      "statement": "**TEXTO 1**\n\nCom curadoria do brasileiro Adriano Pedrosa, a 60ª edição da exposição internacional Bienal de Arte de Veneza trouxe o tema Estrangeiros por toda a parte. A obra de arte na fachada do pavilhão central do evento foi a pintura dos artistas Huni Kuin (Mahku), da Amazônia, “um povo que já foi tratado como estrangeiro no próprio território”, como diz uma das artistas daquele trabalho.\n\nSANTOS, Ítana. **Professora expõe arte no pavilhão central da Bienal de Veneza**. Disponível em: https://comunica.ufu.br. Acesso em: 5 maio 2024 (adaptado).\n\n**TEXTO 2**\n\n![Fotografia da fachada colorida do pavilhão central da Bienal de Veneza, coberta pela pintura dos artistas Huni Kuin (Mahku), com padrões geométricos, peixes e figuras em cores vivas e o letreiro “la Biennale”.](img/enem/2026/linguagens/q27-1.png)\n\nMAHKU. **Pintura da fachada com mais de 700 m² do Pavilhão central da Bienal de Veneza, 2024**. Disponível em: https://comunica.ufu.br. Acesso em: 5 maio 2024 (adaptado).\n\nA presença da obra dos artistas do povo Huni Kuin, na Bienal de Arte de Veneza de 2024, é relevante por",
+      "options": [
+        {
+          "text": "divulgar ações para a proteção do meio ambiente e a preservação das florestas tropicais.",
+          "explanation": "O texto não aborda proteção ambiental nem florestas."
+        },
+        {
+          "text": "destacar a influência da arte italiana sobre a produção artística da cultura Mahku.",
+          "explanation": "Ocorre o contrário: a pintura Huni Kuin ocupa a fachada do pavilhão principal, dando visibilidade à arte indígena, e não à italiana."
+        },
+        {
+          "text": "visibilizar a arte indígena em um contexto tradicionalmente eurocêntrico.",
+          "explanation": "Correta. O tema da Bienal era “Estrangeiros por toda a parte”, e um povo “tratado como estrangeiro no próprio território” teve sua pintura na fachada do pavilhão central de um evento europeu. A obra dá visibilidade à arte indígena num contexto tradicionalmente eurocêntrico."
+        },
+        {
+          "text": "representar uma inovação na produção artística de grandes dimensões.",
+          "explanation": "As grandes dimensões são só uma característica da obra; sua relevância está na visibilidade dada à arte indígena."
+        },
+        {
+          "text": "incentivar a interferência da pintura indígena na paisagem urbana.",
+          "explanation": "A obra está na fachada do pavilhão de uma Bienal, e o texto não fala em interferência da pintura indígena na paisagem urbana."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-linguagens-q28",
+      "source": "ENEM 2026 – Linguagens, questão 28 (Inep)",
+      "kind": "Objective",
+      "subject": "literatura",
+      "statement": "**Esboço de Eva**\n\n```\nDeito-me sob o azul desta tenda.\nLuz sobre prata é o sol — por entre a fenda —\nbordando o chão\nem ponto de cruz e fogo com as linhas de sua mão —\ncandeia ardente onde me inundo,\nitinerário de espelhos sobre o mundo.\n“Ó vaidade! Causa primeira!”\nQuem pôs diante de mim\neste fogo-espelho para que eu me arda inteira e me faça\nbela assim?\n\n[...]\n\nSer dona de seu destino\ne cantar o próprio hino,\nisto somente exijo\nà mulher que ora dirijo.\nNeste escolhido rumo,\nO amor serve de prumo.\n\nE assim vou: escrevendo-me nos dias que nascem,\ndescrevendo-me nas noites que morrem;\nSendo a mãe que os filhos vela\ne sendo os filhos que dormem;\nA semente que gera o início\ne o fim que a semente gera,\nsendo o útero quase-vício\ne o embrião que espera.\nMeu nome grito bem alto, para que eu mesma não o negue:\n\nSou EVA. Seguindo a Eva que ainda me segue.\n```\n\nFREITAS, Lenilde. In: LIMA, Ricardo. V. **Roteiro da poesia brasileira anos 80**. São Paulo: Global, 2010 (fragmento).\n\nNesse fragmento, ao resgatar a imagem mítica de Eva, o eu lírico apresenta-se como símbolo do feminino que reflete a",
+      "options": [
+        {
+          "text": "expectativa da realização afetiva.",
+          "explanation": "O amor é citado (“o amor serve de prumo”), mas não é o centro do trecho."
+        },
+        {
+          "text": "idealização da maternidade.",
+          "explanation": "A maternidade aparece (“sendo a mãe que os filhos vela”), mas junto de outras imagens, entre elas a de ser também a filha."
+        },
+        {
+          "text": "conquista da soberania.",
+          "explanation": "Correta. O eu lírico se define como mulher “dona de seu destino”, que canta “o próprio hino” e grita o próprio nome, símbolo da conquista de soberania e autonomia."
+        },
+        {
+          "text": "esperança em relação ao futuro.",
+          "explanation": "O trecho trata do presente e da autoafirmação do eu lírico, não de esperança em relação ao futuro."
+        },
+        {
+          "text": "renovação do conceito de vaidade.",
+          "explanation": "A vaidade é mencionada no verso “Ó vaidade! Causa primeira!”, mas o poema não renova esse conceito; o que ele afirma é a autonomia."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-linguagens-q29",
+      "source": "ENEM 2026 – Linguagens, questão 29 (Inep)",
+      "kind": "Objective",
+      "subject": "literatura",
+      "statement": "MATHIAS (declamando, sempre acompanhado de guitarras) –\n\n```\nMeu coração tem um sereno jeito\nE as minhas mãos o golpe duro e presto,\nDe tal maneira que, depois de feito,\nDesencontrado eu mesmo me contesto.\n\nSe trago as mãos distantes do meu peito,\nÉ que há distância entre intenção e gesto.\nE se meu coração nas mãos estreito,\nMe assombra a súbita impressão de incesto.\n\nQuando me encontro no calor da luta\nOstento a aguda empunhadura à proa,\nMas o meu peito se desabotoa.\n\nE se a sentença se anuncia bruta,\nMais que depressa a mão cega executa\nPois que senão o coração perdoa.\n```\n\nCHICO BUARQUE; GUERRA, Ruy. **Calabar**: o elogio da traição. Rio de Janeiro: Civilização Brasileira, 1979.\n\nPassagem do drama Calabar, ambientado no século XVII, o soneto ecoa também sinais do contexto político da década de 1970, simbolicamente representado pelo eu lírico, ao",
+      "options": [
+        {
+          "text": "incentivar o espírito de resistência.",
+          "explanation": "O eu lírico é quem executa a sentença; ele não estimula a resistência."
+        },
+        {
+          "text": "imaginar a presença de inimigos.",
+          "explanation": "O soneto trata do conflito interior de quem executa a pena, não de imaginar inimigos."
+        },
+        {
+          "text": "buscar um estado de paz social.",
+          "explanation": "Nada no soneto busca um estado de paz social; ele fala de golpe, empunhadura e sentença bruta."
+        },
+        {
+          "text": "defender a soberania nacional.",
+          "explanation": "O poema não trata de soberania nacional."
+        },
+        {
+          "text": "dissimular práticas de repressão.",
+          "explanation": "Correta. O eu lírico se diz de coração terno, mas com “o golpe duro e presto”, e executa a sentença “bruta” com a mão cega porque “o coração perdoa”. Ele esconde a violência sob a sensibilidade, e isso ecoa o modo como a repressão da ditadura se dissimulava."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-linguagens-q30",
+      "source": "ENEM 2026 – Linguagens, questão 30 (Inep)",
+      "kind": "Objective",
+      "subject": "gramatica-uso",
+      "statement": "**A internet vai nos enlouquecer?**\n\nEu tenho uma lembrança clara de um tempo que mais parece uma realidade paralela, mas que arrisco ser 2004.\n\nNesse passado distante, uma amiga tinha voltado de uma viagem ao Japão e contava, abismada: “Você acredita que eles ficam o tempo todo com o celular na mão? No metrô, nas filas, nas lojas. Eles mal conversam entre si, não enxergam o que está ao redor, só olham para a tela do celular”.\n\nMinha sensação na hora foi de choque e curiosidade. Também um pouco de pena, por tudo que eles estavam perdendo ao ficarem presos ao telefone. Carreguei, durante alguns anos, a curiosidade sobre o que será que acontece dentro de um celular a ponto de você deixar de olhar para a vida real; mas, como você pode imaginar, não demorou até ser substituída por “ok, já entendi, chegamos lá”.\n\nA verdade é que os efeitos da conexão vinte e quatro horas por dia ainda são um mistério para a humanidade. Você pode até acreditar na previsão de que, no futuro, a ideia de estarmos conectados o tempo todo parecerá tão absurda quanto a de fumar em um avião, mas me parece que já estamos em uma emergência, sem máscaras de oxigênio caindo sobre nós.\n\nCERIBELLI, Marcela. **Aurora**: o despertar da mulher exausta. Rio de Janeiro: Harper Collins, 2024 (adaptado).\n\nA metáfora presente no trecho “me parece que já estamos em uma emergência, sem máscaras de oxigênio caindo sobre nós” é utilizada pela autora para",
+      "options": [
+        {
+          "text": "revelar a incerteza sobre as consequências da vida conectada.",
+          "explanation": "Correta. A metáfora da emergência “sem máscaras de oxigênio caindo” vem logo depois de a autora dizer que os efeitos da conexão constante “ainda são um mistério”. O recurso revela a incerteza sobre as consequências da vida conectada."
+        },
+        {
+          "text": "retratar as mudanças de percepção sobre as tecnologias.",
+          "explanation": "A mudança de percepção é contada na anedota de 2004, mas não é o que a metáfora expressa."
+        },
+        {
+          "text": "lamentar o isolamento causado pelo cotidiano virtual.",
+          "explanation": "O isolamento é descrito no relato da amiga; a metáfora trata da incerteza sobre os efeitos."
+        },
+        {
+          "text": "reprovar o uso excessivo do celular pelos japoneses.",
+          "explanation": "A cena do Japão é uma lembrança pessoal; a autora conclui “já entendi, chegamos lá”, sem reprovar os japoneses."
+        },
+        {
+          "text": "questionar o afastamento das pessoas da realidade.",
+          "explanation": "O afastamento da realidade aparece no relato, não na metáfora."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q31",
+      "source": "ENEM 2026 – Linguagens, questão 31 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "Último país a abolir formalmente o trabalho escravo, o Brasil atualmente concentra o segundo contingente de população negra do mundo, ficando atrás apenas da Nigéria.\n\nO legado do passado escravista, aliado à omissão histórica do Estado brasileiro em face das desigualdades raciais e étnicas, produziu uma gama de iniquidades resultantes do racismo, do preconceito e da discriminação racial.\n\nA cor ou raça dos indivíduos funciona como um diferencial na distribuição de direitos e oportunidades. Ressalta-se a situação das mulheres negras que, ao longo do século 20, mantiveram-se, no campo do trabalho e da remuneração, em desvantagem tanto em relação aos brancos, homens e mulheres, quanto em relação aos homens negros. Além disso, os poucos negros e negras que conseguem ascender socialmente não estão imunes à discriminação racial.\n\nTodos os indicadores sociais atestam que recaem sobre a parcela negra dos brasileiros inúmeras mazelas sociais, violência e violação de direitos. As desigualdades e discriminações de natureza racial são evidentes no cotidiano e comprovadas por variadas estatísticas.\n\n**Política Nacional de Promoção da Igualdade Racial**. Disponível em: www.gov.br/saude. Acesso em: 2 set. 2025 (adaptado).\n\nPara sustentar a ideia de que no Brasil o racismo é historicamente estrutural, esse texto",
+      "options": [
+        {
+          "text": "apresenta um panorama social relacionado à população negra.",
+          "explanation": "Correta. O texto reúne informações sobre a população negra (segundo maior contingente do mundo), a história escravista e as desigualdades de renda, trabalho e violência para sustentar que o racismo é estrutural."
+        },
+        {
+          "text": "utiliza argumentos de autoridade em relação à população negra.",
+          "explanation": "O texto não cita especialistas nem outros argumentos de autoridade; apoia-se em dados e fatos."
+        },
+        {
+          "text": "contrasta as condições de vida da população negra em épocas distintas.",
+          "explanation": "O texto liga o passado escravista às desigualdades atuais, mas não contrasta condições de vida em épocas distintas."
+        },
+        {
+          "text": "compara a situação da população negra brasileira com a de outro país.",
+          "explanation": "A Nigéria aparece apenas como dado populacional, não como termo de comparação da situação social."
+        },
+        {
+          "text": "enfatiza a ausência de políticas oficiais direcionadas à população negra.",
+          "explanation": "O texto cita a omissão histórica do Estado, mas o foco é mostrar as desigualdades, e o próprio texto vem de uma política de promoção da igualdade racial."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q32",
+      "source": "ENEM 2026 – Linguagens, questão 32 (Inep)",
+      "kind": "Objective",
+      "subject": "gramatica-uso",
+      "statement": "**Plurais, diversos e afins**\n\nHá cerca de um mês, ajudei a organizar um Fórum Nacional para Revisores de Texto e dele participei. O nome assim, no plural masculino, já andava me alfinetando. Mas tive chance de comentar isso na mesa de que tomei parte, depois de apurar os dados: eram 82% de revisoras de texto ali, inscritas naquele evento. Sabemos que essa é uma profissão sem regulamentação, de baixo reconhecimento e muito feminizada — coisas que costumam andar meio juntas no Brasil. Era um fórum para revisoras e para revisores. O neutro que me desculpe, mas são essas profissionais que trabalham nos bastidores da edição, da produção de textos, livros, revistas ou em instituições públicas. No entanto, se nomearmos um evento no feminino, o que acontece? Os revisores se sentirão excluídos? É de se ver.\n\nRIBEIRO, Ana Elisa. **Nossa língua & outras encrencas**: crônicas. São Paulo: Parábola, 2023.\n\nDe acordo com esse texto, o uso do feminino no nome de um evento acadêmico poderia causar estranhamento em função da",
+      "options": [
+        {
+          "text": "transgressão à norma-padrão.",
+          "explanation": "Correta. Pela norma-padrão, o masculino plural serve para grupos mistos (“revisores”). Por isso nomear no feminino um evento para revisoras e revisores soaria como transgressão, e é isso que causaria estranhamento."
+        },
+        {
+          "text": "imprecisão na marca de gênero.",
+          "explanation": "O problema apontado não é imprecisão, é a regra que usa o masculino para grupos mistos."
+        },
+        {
+          "text": "exclusão de profissionais homens.",
+          "explanation": "A exclusão dos homens é a pergunta retórica da autora (“Os revisores se sentirão excluídos?”), não a causa do estranhamento."
+        },
+        {
+          "text": "adoção de um posicionamento técnico.",
+          "explanation": "A autora fala de convenção linguística e social, não de posicionamento técnico."
+        },
+        {
+          "text": "construção de ironia sobre o pronome neutro.",
+          "explanation": "A frase “O neutro que me desculpe” é uma ironia pontual, não a causa do estranhamento."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q33",
+      "source": "ENEM 2026 – Linguagens, questão 33 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "Usar as redes sociais, participar de videoconferências, assistir a filmes em plataformas, mandar fotos para os amigos e fazer uso cotidiano da inteligência artificial. Pessoas, governos e empresas dependem cada vez mais de tecnologias de informação e comunicação.\n\nO que nem todo mundo vê é que o aumento da demanda por esses serviços traz impactos ao meio ambiente. Segundo a Agência Internacional de Energia, cerca de 7% da eletricidade consumida no mundo é atualmente usada por essa infraestrutura. O consumo mundial pode aumentar em poucos anos em relação a 2022, quando foi de 460 terawatt-hora (TWh). Cada pergunta simples respondida por uma ferramenta de inteligência artificial, por exemplo, consome dez vezes mais energia que uma pesquisa similar feita em um buscador. Para combater essa tendência, algumas propostas incluem elevar a eficiência energética das máquinas e priorizar o uso de energias renováveis em data centers.\n\nO alto consumo de água pelas infraestruturas de inteligência artificial também preocupa. A maioria dos grandes data centers do mundo utiliza refrigeração líquida para equipamentos de grande porte. Um chatbot, por exemplo, consumiu em média uma garrafa de meio litro de água para cerca de 10 a 15 respostas de tamanho médio.\n\nDisponível em: https://agenciabrasil.ebc.com.br. Acesso em: 24 set. 2025 (adaptado).\n\nAo abordar as atividades cotidianas dos usuários da internet, esse texto",
+      "options": [
+        {
+          "text": "alerta para os riscos associados à exploração ambiental.",
+          "explanation": "Correta. O texto parte de atividades cotidianas (redes sociais, vídeos, IA) para mostrar o consumo de energia e de água que elas exigem, alertando para os riscos ao meio ambiente."
+        },
+        {
+          "text": "aponta para a necessidade de data centers mais potentes.",
+          "explanation": "O texto propõe eficiência energética e energias renováveis nos data centers, não máquinas mais potentes."
+        },
+        {
+          "text": "critica o excesso de perguntas em plataformas de inteligência artificial.",
+          "explanation": "O texto cita o gasto de energia por pergunta, mas não critica o excesso de perguntas."
+        },
+        {
+          "text": "evidencia a preferência das empresas pelo uso de energias renováveis.",
+          "explanation": "O uso de energias renováveis aparece como proposta, não como preferência já adotada pelas empresas."
+        },
+        {
+          "text": "descreve o crescimento de tecnologias de informação e comunicação.",
+          "explanation": "O crescimento das tecnologias é o ponto de partida, mas o foco do texto são os impactos ambientais."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q34",
+      "source": "ENEM 2026 – Linguagens, questão 34 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "**Alunas criam app que ajuda pessoas com Alzheimer**\n\nCerca de 1,2 milhão de brasileiros sofrem da doença de Alzheimer, segundo o Ministério da Saúde. Incurável, a enfermidade apresenta sintomas que se agravam ao longo do tempo, mas que podem ser controlados e retardados se a doença for diagnosticada precocemente. Com o acesso à informação correta, a família pode desempenhar um papel decisivo para identificar a doença e, assim, melhorar a qualidade de vida do paciente.\n\nPensando nisso, quatro estudantes de uma escola desenvolveram um aplicativo que auxilia os familiares nos cuidados dos portadores da doença. Batizada de HelpAlz, a ferramenta foi criada por alunas com idades entre 13 e 16 anos e reúne informações para a realização de um diagnóstico precoce.\n\nA ideia que originou o aplicativo surgiu da experiência pessoal de uma das estudantes. “Minha bisavó tem Alzheimer, então, quando estávamos conversando sobre criar um app que tivesse um impacto social, pensei na lacuna que existe nessa área. Não havia nada voltado para as famílias, só para os pacientes, mas que era falho, já que eles acabam perdendo a habilidade de usar o app com o tempo”, conta uma das desenvolvedoras.\n\nDisponível em: www.cartacapital.com.br. Acesso em: 26 nov. 2021 (adaptado).\n\nAo apresentar o contexto de desenvolvimento do aplicativo, esse texto destaca como característica inovadora o(a)",
+      "options": [
+        {
+          "text": "divulgação de dados científicos sobre o Alzheimer.",
+          "explanation": "Os dados sobre o Alzheimer só contextualizam; a inovação é o aplicativo."
+        },
+        {
+          "text": "impacto para a resolução de um problema de saúde pública.",
+          "explanation": "O aplicativo é apresentado como solução para as famílias, mas o texto não diz que resolve um problema de saúde pública."
+        },
+        {
+          "text": "contribuição para a assertividade do diagnóstico de Alzheimer.",
+          "explanation": "O app “reúne informações” que ajudam no diagnóstico precoce, mas o texto não fala em tornar o diagnóstico mais assertivo."
+        },
+        {
+          "text": "suporte para o acompanhamento de pacientes com Alzheimer.",
+          "explanation": "Correta. O texto destaca que não havia nada voltado para as famílias; o HelpAlz oferece suporte a quem acompanha e cuida do paciente."
+        },
+        {
+          "text": "facilidade de uso por pacientes familiarizados com a tecnologia.",
+          "explanation": "O texto diz que os pacientes “acabam perdendo a habilidade de usar o app”, ou seja, o oposto."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q35",
+      "source": "ENEM 2026 – Linguagens, questão 35 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "Diferentes tipos de uso de telas afetam de forma distinta o cérebro e o comportamento de jovens adultos, aponta uma nova pesquisa realizada por uma universidade na Austrália. O estudo revelou que assistir à TV e jogar videogame estão associados ao aumento do foco, enquanto o uso de redes sociais provoca queda na atenção e mudanças negativas no humor.\n\nDe acordo com a neurocientista responsável pelo estudo, até mesmo uma exposição curta — de apenas três minutos — às telas foi suficiente para provocar alterações em humor, energia, tensão, foco e felicidade entre os participantes, todos com idades entre 18 e 25 anos. “Essas descobertas sugerem que tipos interativos de entretenimento realmente deixam o cérebro mais envolvido”, explica a pesquisadora. Nos testes, os jogos demonstraram melhorar o foco e estimular maior esforço cognitivo. Já as redes sociais provocaram o efeito contrário: os voluntários relataram menor concentração, o que foi confirmado pela redução da atividade cerebral registrada.\n\nPor fim, a equipe da universidade ressalta que o tempo de tela não deve ser visto apenas de forma negativa. Além de proporcionar lazer e relaxamento, a tecnologia pode favorecer conexões sociais e melhorar resultados educacionais. “O importante é ter consciência de como cada tipo de atividade impacta o cérebro. As telas não são o problema em si, mas precisamos fazer escolhas que realmente funcionem para cada jovem”, conclui a neurocientista.\n\nBASTOS, Nicoly. Disponível em: www.cnnbrasil.com.br. Acesso em: 21 set. 2025 (adaptado).\n\nEm relação ao uso de telas por parte dos jovens, a reflexão desenvolvida nesse texto defende o(a)",
+      "options": [
+        {
+          "text": "hábito de assistir a programas de TV.",
+          "explanation": "A TV melhora o foco, mas o texto não defende assistir a programas como hábito."
+        },
+        {
+          "text": "socialização por meio de jogos digitais.",
+          "explanation": "O texto cita jogos, mas como melhora do foco, não da socialização."
+        },
+        {
+          "text": "equilíbrio no uso das tecnologias digitais.",
+          "explanation": "Correta. O texto afirma que o tempo de tela “não deve ser visto apenas de forma negativa” e que é preciso “ter consciência de como cada tipo de atividade impacta o cérebro”, fazendo escolhas. Defende o equilíbrio no uso das tecnologias."
+        },
+        {
+          "text": "emprego de tecnologias em práticas pedagógicas.",
+          "explanation": "O texto menciona que a tecnologia pode melhorar resultados educacionais, mas isso não é o que ele defende."
+        },
+        {
+          "text": "prática de atividades de maior demanda cognitiva.",
+          "explanation": "Os jogos exigem mais esforço cognitivo, mas o texto não recomenda priorizá-los; defende escolhas conscientes."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-linguagens-q36",
+      "source": "ENEM 2026 – Linguagens, questão 36 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "![Cartaz azul-turquesa do MDHC: “ELIMINE EXPRESSÕES CAPACITISTAS DO SEU VOCABULÁRIO:” seguido da lista “se fazer de surdo; parece que é cego; dar uma de João sem braço; deu mancada.” e de “ESSAS SÃO SÓ ALGUMAS EXPRESSÕES. Tá com dúvida? Pesquise! Seja consciente e enfrente o capacitismo.”](img/enem/2026/linguagens/q36-1.png)\n\nDisponível em: www.instagram.com/mdhcbrasil. Acesso em: 18 set. 2025 (adaptado).\n\nA postagem veiculada pelas redes sociais de um órgão governamental tem como objetivo combater um problema social ao",
+      "options": [
+        {
+          "text": "indicar formas de se referir a pessoas com deficiência.",
+          "explanation": "A postagem não indica como se referir às pessoas com deficiência: lista expressões que devem ser eliminadas."
+        },
+        {
+          "text": "alertar sobre falas pejorativas relativas a deficiências.",
+          "explanation": "Correta. O cartaz mostra expressões do dia a dia (“se fazer de surdo”, “parece que é cego”, “dar uma de João sem braço”, “deu mancada”) e pede que sejam eliminadas, alertando que falas assim são pejorativas em relação às deficiências."
+        },
+        {
+          "text": "orientar sobre a comunicação com pessoas com deficiência.",
+          "explanation": "O cartaz trata do vocabulário em geral, não de como se comunicar com pessoas com deficiência."
+        },
+        {
+          "text": "incentivar o debate sobre a comunicação inclusiva.",
+          "explanation": "A postagem convida a pesquisar e se conscientizar, mas não propõe um debate."
+        },
+        {
+          "text": "apontar a origem de comportamentos capacitistas.",
+          "explanation": "A postagem não explica a origem do capacitismo."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q37",
+      "source": "ENEM 2026 – Linguagens, questão 37 (Inep)",
+      "kind": "Objective",
+      "subject": "artes-corpo-tecnologia",
+      "statement": "**TEXTO 1**\n\n![Pintura a óleo Palhacinhos na gangorra, de Portinari (1957): dois meninos vestidos de palhaço, com gorros vermelhos pontudos e roupas brancas com remendos coloridos, brincam numa gangorra sobre terra batida, com campo, montanhas, lua clara e duas pipas no chão.](img/enem/2026/linguagens/q37-1.png)\n\nPORTINARI, Candido. **Palhacinhos na gangorra**. Óleo sobre tela, 54 cm × 85 cm, 1957. Disponível em: www.portinari.org.br. Acesso em: 6 mar. 2026.\n\n**TEXTO 2**\n\n![Pintura a óleo Futebol, de Portinari (1935): crianças jogam bola num campo de terra vermelha, com uma cruz, um cemitério murado e uma casa ao fundo, jumentos e troncos cortados no chão.](img/enem/2026/linguagens/q37-2.png)\n\nPORTINARI, Candido. **Futebol**. Óleo sobre tela, 97 cm × 130 cm, 1935. Disponível em: www.portinari.org.br. Acesso em: 6 mar. 2026.\n\nPalhacinhos na gangorra (1957) e Futebol (1935) são obras de Portinari que têm em comum a representação",
+      "options": [
+        {
+          "text": "de vivências infantojuvenis marcadas por liberdade e simplicidade.",
+          "explanation": "Correta. Nas duas telas há brincadeira de infância: crianças em uma gangorra e meninos jogando bola em terra batida. As cenas são simples e livres."
+        },
+        {
+          "text": "de estéticas relacionadas ao contexto artístico-cultural impressionista.",
+          "explanation": "Portinari é um pintor modernista brasileiro; as telas não seguem a estética impressionista."
+        },
+        {
+          "text": "da padronização da fisionomia de crianças e jovens brasileiros.",
+          "explanation": "As figuras são distintas entre si, não padronizadas."
+        },
+        {
+          "text": "do conflito entre figurativismo e abstracionismo sintético.",
+          "explanation": "As duas obras são figurativas; não há conflito com o abstracionismo."
+        },
+        {
+          "text": "da paisagem característica do interior do país.",
+          "explanation": "A paisagem é só pano de fundo; o que as obras têm em comum é a representação de crianças e jovens brincando."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q38",
+      "source": "ENEM 2026 – Linguagens, questão 38 (Inep)",
+      "kind": "Objective",
+      "subject": "gramatica-uso",
+      "statement": "Você já pensou num mundo sem linguagem? Provavelmente não. Pois tente fazê-lo agora e verá que tudo que consegue é imaginar formas alternativas de linguagem, tal é a sua importância na vida humana. Considere qualquer atividade conjunta numa sociedade simples, como trocar as aves que você caçou pelos frutos que o vizinho colheu. É possível exercê-la sem linguagem? Você dirá sim se por linguagem entende apenas a fala e a escrita. Mas dirá não se por linguagem entende qualquer forma de comunicação.\n\nTentar imaginar a vida humana sem linguagem não é um exercício ocioso. Através dele aprendemos que por linguagem podemos entender muitas coisas e que costumamos privilegiar algumas delas no uso cotidiano do termo. Por que fazemos isso? Preferência arbitrária? Intuição? Fidelidade ao senso comum? Convém nos indagarmos um pouco em busca de uma resposta.\n\nO elo comum entre os que disseram sim e os que disseram não à pergunta com que iniciamos este capítulo é uma crença na importância da comunicação para a vida social. As divergências surgem quando se indaga até que ponto comunicação e linguagem são a mesma coisa. Afirmá-lo é salientar as semelhanças entre várias formas de comunicação. Negá-lo é salientar as suas diferenças. Mas seria esta, como parecem pretender os nossos julgamentos, uma questão de tudo ou nada?\n\nMAIA, Eleonora. A. M. **No reino da fala**: a linguagem e seus sons. São Paulo: Ativa, 1985 (adaptado).\n\nNesse texto, a sequência de interrogações sugere a intenção da autora de",
+      "options": [
+        {
+          "text": "discutir sobre a linguagem, revelando as respostas ao final do texto.",
+          "explanation": "O texto não revela respostas no final; ele termina com mais uma pergunta (“uma questão de tudo ou nada?”)."
+        },
+        {
+          "text": "incitar a reflexão sobre o tema, levantando divergências entre opiniões.",
+          "explanation": "Correta. As perguntas levam o leitor a pensar no que é linguagem e mostram que há opiniões divergentes (“os que disseram sim e os que disseram não”)."
+        },
+        {
+          "text": "demonstrar dúvida, procurando respostas por meio do diálogo com o leitor.",
+          "explanation": "A autora conduz o leitor com perguntas retóricas; não demonstra dúvida pessoal nem procura respostas num diálogo."
+        },
+        {
+          "text": "construir um conceito, discorrendo sobre as diversas funções da linguagem.",
+          "explanation": "O texto não constrói um conceito nem discorre sobre as funções da linguagem."
+        },
+        {
+          "text": "formular sua argumentação, realçando o valor das perguntas para o diálogo.",
+          "explanation": "O objetivo das perguntas não é realçar o valor delas para o diálogo, e sim provocar a reflexão sobre o tema."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q39",
+      "source": "ENEM 2026 – Linguagens, questão 39 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "![Cartaz do programa Rodovida: “Desacelerar é cuidar das crianças. Transporte com segurança”. Um homem sorridente segura um grande velocímetro amarelo com o ponteiro em cerca de 40 km/h; ao lado, outro homem sorri para um bebê numa cadeirinha de carro. Rodapé: “DESACELERE. SEU BEM MAIOR É A VIDA.”](img/enem/2026/linguagens/q39-1.png)\n\nDisponível em: www.gov.br/transportes. Acesso em: 25 set. 2025 (adaptado).\n\nNesse cartaz de campanha, a associação entre os elementos verbais e os não verbais objetiva",
+      "options": [
+        {
+          "text": "conscientizar sobre limites de velocidade.",
+          "explanation": "Correta. A frase “Desacelerar é cuidar das crianças”, o velocímetro (ponteiro em cerca de 40 km/h) e o lema “DESACELERE. SEU BEM MAIOR É A VIDA” se combinam para conscientizar sobre a velocidade."
+        },
+        {
+          "text": "visibilizar regras de condução de crianças.",
+          "explanation": "A cadeirinha aparece na imagem, mas a mensagem principal é desacelerar, não regras de transporte de crianças."
+        },
+        {
+          "text": "estimular a redução do estresse no trânsito.",
+          "explanation": "A campanha fala em segurança e velocidade, não em estresse no trânsito."
+        },
+        {
+          "text": "incentivar o uso de equipamentos de proteção.",
+          "explanation": "O equipamento de proteção (cadeirinha) é secundário na mensagem."
+        },
+        {
+          "text": "estabelecer uma baixa velocidade para carros de passeio.",
+          "explanation": "O cartaz sensibiliza para diminuir a velocidade; não estabelece um limite para carros de passeio."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "key": "enem-2026-linguagens-q40",
+      "source": "ENEM 2026 – Linguagens, questão 40 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "A inteligência artificial (IA) é cada vez mais usada na produção de textos. Mas isso também está se tornando um problema, especialmente em ambientes acadêmicos, em que autenticidade e originalidade são fatores essenciais. Assim, também cresce a demanda por detectores de textos gerados por IA, o que exige cuidados por professores, pesquisadores e editores. A função principal dos detectores de textos gerados por IA é analisar vários recursos linguísticos, como estrutura de frases, escolha de palavras e elementos estilísticos. Essas ferramentas geralmente empregam algoritmos de aprendizado de máquina treinados em grandes conjuntos de dados para reconhecer padrões típicos de textos produzidos por IA. A precisão desses detectores, no entanto, pode variar dependendo da complexidade do texto, da língua e da sofisticação da IA que o gerou.\n\nPIMENTEL, André S. Disponível em: https://g1.globo.com. Acesso em: 24 set. 2025 (adaptado).\n\nDe acordo com essa reportagem, uma tecnologia que identifica textos produzidos por inteligência artificial é caracterizada por reconhecer",
+      "options": [
+        {
+          "text": "erros de grafia.",
+          "explanation": "Os detectores analisam estrutura de frases, escolha de palavras e estilo, não erros de grafia."
+        },
+        {
+          "text": "padrões de escrita.",
+          "explanation": "Correta. O texto diz que esses programas usam algoritmos “para reconhecer padrões típicos de textos produzidos por IA”."
+        },
+        {
+          "text": "marcas de originalidade.",
+          "explanation": "Os detectores não procuram marcas de originalidade; a originalidade é só uma preocupação do meio acadêmico."
+        },
+        {
+          "text": "níveis de adequação linguística.",
+          "explanation": "O texto cita a complexidade e a língua apenas como fatores que afetam a precisão, não como o que é reconhecido."
+        },
+        {
+          "text": "jargões do ambiente acadêmico.",
+          "explanation": "O texto cita o ambiente acadêmico só como contexto; os detectores não reconhecem jargões."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "key": "enem-2026-linguagens-q41",
+      "source": "ENEM 2026 – Linguagens, questão 41 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "A palavra televisão vem do grego tele, que significa longe, e do latim visio, visão. A televisão foi concebida originalmente como um dispositivo que nos permite ver de longe. Mas logo nos permitirá sermos vistos de longe. Como previu George Orwell na obra 1984, a televisão nos verá enquanto a estamos vendo. Depois de assistir a toda a filmografia de Tarantino, talvez tenhamos esquecido a maior parte. Mas plataformas de streaming, ou quem quer que possua o algoritmo de televisão, conhecerão nosso tipo de personalidade e como manipular nossas emoções. Esses dados poderiam permitir a essas plataformas escolher filmes para nós com misteriosa precisão, mas também lhes possibilitariam tomar por nós as decisões mais importantes na vida — como o que estudar, onde trabalhar ou com quem se casar.\n\nHARARI, Yuval N. **21 lições para o século 21**. São Paulo: Cia. das Letras, 2018 (adaptado).\n\nNesse texto, uma reflexão sobre a possibilidade de mudança no papel da televisão baseia-se na",
+      "options": [
+        {
+          "text": "utilização de um dispositivo para conectar as pessoas.",
+          "explanation": "O texto afirma que a televisão passará a observar quem assiste, não que ela conecta pessoas."
+        },
+        {
+          "text": "comparação entre o alcance da televisão e do cinema.",
+          "explanation": "Cinema aparece só como exemplo (filmografia de Tarantino), sem comparar o alcance dos dois meios."
+        },
+        {
+          "text": "aplicação de uma tecnologia para influenciar as pessoas.",
+          "explanation": "Correta. O autor prevê que a televisão (com algoritmos) nos vigiará, conhecerá nossa personalidade e poderá manipular emoções e decisões. A mudança do papel da TV está em usar a tecnologia para influenciar as pessoas."
+        },
+        {
+          "text": "expansão da diversidade de plataformas de entretenimento.",
+          "explanation": "Citar plataformas de streaming não expressa expansão da diversidade de plataformas."
+        },
+        {
+          "text": "ampliação das opções de atividades formativas para a população.",
+          "explanation": "Não se fala em atividades formativas, e sim em plataformas que podem decidir pelas pessoas."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "key": "enem-2026-linguagens-q42",
+      "source": "ENEM 2026 – Linguagens, questão 42 (Inep)",
+      "kind": "Objective",
+      "subject": "artes-corpo-tecnologia",
+      "statement": "**A história das mulheres no esporte e o reflexo no mercado de trabalho**\n\nNos primeiros Jogos Olímpicos da Era Moderna, em Atenas (1896), o seu idealizador até reconhecia que as mulheres deveriam ter uma educação esportiva e chegava a incentivar a competição entre elas, mas para ele os jogos eram coisa de homens por motivos culturais, antropológicos. Somente em Paris (1900) ocorreu a primeira participação feminina permitida, que deu visibilidade às mulheres. Porém, mesmo competindo em apenas duas modalidades — o tênis e o golfe, por serem “bonitos” e não precisarem de contato físico —, não ganhavam as coroas de oliveira. Elas eram consideradas participantes extraoficiais, então só recebiam um certificado de participação. Com o passar do tempo, o Comitê Olímpico Internacional (COI) foi aos poucos permitindo que as mulheres participassem de outras modalidades, mas apenas as que evitavam contato físico. Até que, em 1917, uma francesa chamada Alice Milliat criou a Federação Esportiva Feminina Internacional a fim de permitir que mulheres competissem no atletismo. Em 1936, nos jogos de Berlim, a participação feminina teve um enorme sucesso de público, chamando a atenção do COI. A partir desse momento, as mulheres foram consideradas oficialmente atletas olímpicas.\n\nFAVARATO, Grazziela. Disponível em: www.fitnessbrasil.com.br. Acesso em: 6 fev. 2025 (adaptado).\n\nDe acordo com esse texto, a participação das mulheres nos primeiros Jogos Olímpicos da Era Moderna revela barreiras de natureza",
+      "options": [
+        {
+          "text": "legal.",
+          "explanation": "O texto não aponta impedimentos legais, e sim valores culturais (“coisa de homens por motivos culturais, antropológicos”)."
+        },
+        {
+          "text": "física.",
+          "explanation": "A restrição a modalidades “sem contato físico” vem de preconceito, não de limitações físicas das mulheres."
+        },
+        {
+          "text": "emocional.",
+          "explanation": "Não se menciona barreira emocional."
+        },
+        {
+          "text": "sócio-histórica.",
+          "explanation": "Correta. Os obstáculos vêm de valores culturais e de normas históricas (“coisa de homens”, modalidades “bonitas”, participação extraoficial), isto é, de barreiras sócio-históricas."
+        },
+        {
+          "text": "técnico-profissional.",
+          "explanation": "O texto não trata de limitações técnicas ou profissionais."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q43",
+      "source": "ENEM 2026 – Linguagens, questão 43 (Inep)",
+      "kind": "Objective",
+      "subject": "gramatica-uso",
+      "statement": "**TEXTO 1**\n\nDe manhã acordávamos cedinho e era tudo muito frio e muito bonito. Eu usava aquele casaco azul bem antigo que a minha mãe me deu, e que tinha um tecido bem macio tipo veludo que eu adorava tanto. Matabichávamos devagar. Os mais velhos falavam devagar. Combinaram ir à caça. A minha irmã riu, baixinho, e não disse a ninguém, mas eu sei que ela viu a maneira como eu olhava para a Micaela. É que a Micaela era muito bonita.\n\nONDJAKI. **Os da minha rua**. Rio de Janeiro: Língua Geral, 2007.\n\n**TEXTO 2**\n\nUsa-se “pequeno-almoço” em Portugal, “café da manhã” no Brasil e “mata-bicho” (com hífen) em Angola. Quanto ao verbo que significa “tomar o mata-bicho”, ou “tomar o pequeno-almoço/café da manhã”, registram-se duas grafias: mata-bichar (Vocabulário ortográfico do português, do ILTEC) e matabichar (Vocabulário ortográfico da língua portuguesa, da Porto Editora, e Dicionário Houaiss).\n\nDisponível em: https://ciberduvidas.iscte-jul.pt. Acesso em: 5 maio 2024 (adaptado).\n\nApesar de terem propósitos comunicativos distintos, ambos os textos apresentam a variedade angolana da língua portuguesa, marcada pelo(a)",
+      "options": [
+        {
+          "text": "uso de neologismo.",
+          "explanation": "Não há criação de palavra nova: “mata-bicho” e “matabichar” são vocábulos já existentes no português de Angola."
+        },
+        {
+          "text": "linguagem figurada.",
+          "explanation": "A linguagem do texto 1 é simples e direta, e o texto 2 é informativo; nenhum deles se marca por figuras de linguagem."
+        },
+        {
+          "text": "organização sintática.",
+          "explanation": "A sintaxe dos textos não é o traço da variedade angolana que o enunciado destaca."
+        },
+        {
+          "text": "padrão ortográfico lusófono.",
+          "explanation": "O texto 2 mostra, na verdade, que há grafias divergentes entre vocabulários, e não um padrão ortográfico comum."
+        },
+        {
+          "text": "emprego de vocábulo específico.",
+          "explanation": "Correta. O texto 1 usa “matabichar” (tomar o mata-bicho) e o texto 2 explica o termo angolano. Ambos mostram a variedade angolana por um vocábulo específico."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "key": "enem-2026-linguagens-q44",
+      "source": "ENEM 2026 – Linguagens, questão 44 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "**Pesquisadoras revelam os desafios das mulheres para fazer ciência**\n\nA ideia de produzir uma pesquisa hermética, inacessível para o público que a patrocina e desfruta de suas eventuais contribuições, foi uma realidade da ciência até o início da Era Moderna. Falando para si e seus pares, a “ciência pura” e “fora de qualquer intervenção do mundo social”, como apontou o sociólogo francês Pierre Bourdieu, expandiu seu circuito de comunicação com o surgimento das publicações científicas.\n\nApesar de ter ampliado a rede de contatos dos cientistas, a distribuição do capital científico nunca foi equânime entre os gêneros. As mulheres permaneceram excluídas do acesso à educação formal por muito tempo. Tempo suficiente para afetar a representatividade delas até os dias atuais.\n\nComo meta para o desenvolvimento sustentável, a Assembleia Geral da Organização das Nações Unidas (ONU) definiu o dia 11 de fevereiro como o Dia Internacional das Mulheres e Meninas na Ciência, buscando incentivar o acesso e a participação feminina de forma igualitária. Mas, ainda assim, apenas 30% das estudantes que ingressam na universidade escolhem carreiras relacionadas ao STEM — sigla em inglês para ciência, tecnologia, engenharia e matemática.\n\nSAID, Tabita. Disponível em: https://jornal.usp.br. Acesso em: 24 out. 2021 (adaptado).\n\nPara comprovar sua tese de que há desigualdade de gênero na área de pesquisa científica, a autora destaca o(a)",
+      "options": [
+        {
+          "text": "afirmação de um sociólogo francês sobre ciência.",
+          "explanation": "A fala de Bourdieu sobre a “ciência pura” é só um ponto de partida; ela não trata de gênero."
+        },
+        {
+          "text": "desconhecimento das carreiras de STEM pelas meninas.",
+          "explanation": "O texto não fala em desconhecimento das carreiras de STEM pelas meninas, e sim em baixa escolha por elas."
+        },
+        {
+          "text": "produção de pesquisas de circulação restrita até o início da Era Moderna.",
+          "explanation": "A ciência circulava de forma restrita até a Era Moderna, mas isso não demonstra desigualdade de gênero."
+        },
+        {
+          "text": "apresentação de meta da ONU para o desenvolvimento sustentável.",
+          "explanation": "Correta. Para sustentar a tese, a autora apresenta a meta da ONU (Dia Internacional das Mulheres e Meninas na Ciência) e mostra que, “ainda assim”, só 30% das universitárias escolhem carreiras em STEM."
+        },
+        {
+          "text": "desestímulo à oferta de carreiras tecnológicas na universidade.",
+          "explanation": "O texto não fala em desestímulo da oferta de carreiras tecnológicas nas universidades."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "key": "enem-2026-linguagens-q45",
+      "source": "ENEM 2026 – Linguagens, questão 45 (Inep)",
+      "kind": "Objective",
+      "subject": "interpretacao-generos",
+      "statement": "![Charge de Reinaldo Figueiredo: um homem de terno e gravata sorri para um robô e diz “E aí? Tudo bem?”. O robô responde: “A minha resposta será usada no treinamento de alguma inteligência artificial?”](img/enem/2026/linguagens/q45-1.png)\n\nFIGUEIREDO, Reinaldo. **Piauí**, n. 271, 20 jun. 2025.\n\nEssa charge ironiza o comportamento humano ao",
+      "options": [
+        {
+          "text": "defender o treinamento de máquinas.",
+          "explanation": "A charge não defende o treinamento de máquinas; mostra que a máquina questiona o uso dos dados."
+        },
+        {
+          "text": "depreciar a pergunta do homem à máquina.",
+          "explanation": "Não se deprecia a pergunta do homem; é uma saudação comum."
+        },
+        {
+          "text": "sugerir uma capacitação de inteligência artificial.",
+          "explanation": "A charge não sugere capacitar a inteligência artificial."
+        },
+        {
+          "text": "apresentar um diálogo entre um homem e um robô.",
+          "explanation": "A charge de fato apresenta um diálogo entre homem e robô, mas isso descreve a cena, e não a ironia."
+        },
+        {
+          "text": "expor a preocupação da máquina com o uso de dados.",
+          "explanation": "Correta. O homem cumprimenta o robô (“E aí? Tudo bem?”) e o robô, em vez de responder, pergunta se a resposta dele servirá para treinar alguma IA. A ironia está em a máquina demonstrar a preocupação com o uso dos dados que o ser humano costuma fornecer sem questionar."
+        }
+      ],
+      "correct": "E"
+    }
+  ]
+}
